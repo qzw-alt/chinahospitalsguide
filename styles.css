@@ -2970,16 +2970,27 @@ ins.adsbygoogle {
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         max-width: 100%;
-        /* 关键：少了这两行，table 会被压到容器宽度，列挤在一起读不了
-           （实测 /australia 的表格 403px 内容被塞进 292px）。
-           max-content 让表格按内容自然宽度展开，超出部分横向滚动查看。 */
-        width: max-content;
         min-width: 100%;
+        /* 表格比视口宽是常态（实测 /australia 的 403px 内容塞进 292px，
+           右边一列数字被裁成 "AUD $40K-$70"）。内容确实能横向滚动，但
+           移动端默认不画滚动条，用户只会以为数据本身就是残缺的。
+           下面几行把滚动条画出来，让它一眼可见。 */
+        scrollbar-width: thin;
+        scrollbar-color: rgba(30, 60, 114, 0.35) transparent;
+    }
+    table::-webkit-scrollbar,
+    .table-wrap::-webkit-scrollbar {
+        -webkit-appearance: none;
+        height: 6px;
+    }
+    table::-webkit-scrollbar-thumb,
+    .table-wrap::-webkit-scrollbar-thumb {
+        background: rgba(30, 60, 114, 0.35);
+        border-radius: 3px;
     }
     .table-wrap table {
         display: table;
         min-width: 100%;
-        width: auto;
     }
 
     /* Make pre/code blocks scrollable */
