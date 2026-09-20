@@ -1,0 +1,161 @@
+---
+layout: base.njk
+permalink: "hospital-access-report-2026/index.html"
+title: "China Hospital Access Report 2026"
+description: "An open description of the hospital directory we work from: where the coverage sits, which specialties it is deepest in, what we deliberately leave out, and the full dataset as a free CSV."
+canonical: "https://chinahospitalsguide.com/hospital-access-report-2026/"
+ogTitle: "China Hospital Access Report 2026"
+ogDescription: "Where our hospital directory actually sits, which specialties it runs deep in, and the fields we refuse to publish because we cannot source them. Raw CSV available."
+# Counts live in eleventyComputed because frontmatter strings are NOT interpolated —
+# a literal {{ accessReport.total }} in `title:` ships to the browser verbatim. Keeping
+# the numbers computed means the page can never contradict the directory it describes
+# when a hospital is added.
+eleventyComputed:
+  title: "{{ accessReport.total }} Chinese Hospitals Across {{ accessReport.cityTotal }} Cities | China Hospital Access Report 2026"
+  ogDescription: "Where our {{ accessReport.total }}-hospital directory actually sits, which specialties it runs deep in, and the fields we refuse to publish because we cannot source them."
+pageStyle: |
+  body { background: #f8f9fa; color: #243044; }
+  .ar-hero { padding: 150px 20px 64px; background: linear-gradient(135deg, #17345f 0%, #2a5298 100%); color: white; text-align: center; }
+  .ar-hero h1 { color: white; font-size: clamp(1.75rem, 4vw, 2.7rem); line-height: 1.15; max-width: 900px; margin: 0 auto 16px; }
+  .ar-hero p { color: rgba(255,255,255,.9); max-width: 760px; margin: 0 auto 20px; font-size: 1.04rem; line-height: 1.7; }
+  .ar-hero .ar-meta { display: inline-block; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: 8px 18px; font-size: .86rem; font-weight: 600; }
+  .ar-shell { max-width: 1040px; margin: 0 auto; padding: 44px 20px 64px; }
+  .ar-crumb { max-width: 1040px; margin: 0 auto; padding: 24px 20px 0; font-size: .86rem; color: #8893a0; }
+  .ar-crumb a { color: #2a5298; text-decoration: none; }
+  .ar-note { background: #fff; border-radius: 16px; padding: 26px 30px; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin-bottom: 32px; }
+  .ar-note h2 { color: #1e3c72; font-size: 1.15rem; margin: 0 0 10px; }
+  .ar-note p { color: #4a5568; line-height: 1.75; margin: 0 0 10px; font-size: .97rem; }
+  .ar-note p:last-child { margin-bottom: 0; }
+  .ar-h2 { color: #1e3c72; font-size: 1.5rem; margin: 52px 0 8px; }
+  .ar-lead { color: #4a5568; line-height: 1.75; margin: 0 0 22px; font-size: 1rem; }
+  .ar-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 18px; }
+  .ar-fact { background: #fff; border-radius: 14px; padding: 22px; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 6px 18px rgba(15,23,42,.05); }
+  .ar-fact .n { color: #2a5298; font-size: 1.9rem; font-weight: 800; line-height: 1.1; }
+  .ar-fact .l { color: #66758a; font-size: .88rem; margin-top: 6px; line-height: 1.5; }
+  table.ar-t { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 20px rgba(15,23,42,.05); font-size: .88rem; }
+  table.ar-t th { background: #1e3c72; color: #fff; text-align: left; padding: 12px 14px; font-weight: 600; }
+  table.ar-t td { padding: 11px 14px; border-bottom: 1px solid #edf1f7; color: #3d4a5c; }
+  table.ar-t tr:last-child td { border-bottom: 0; }
+  table.ar-t tr:nth-child(even) td { background: #fafbfd; }
+  table.ar-t td.h { color: #1e3c72; font-weight: 600; }
+  .ar-dl { background: linear-gradient(135deg, #17345f 0%, #2a5298 100%); color: #fff; border-radius: 18px; padding: 32px; text-align: center; margin: 36px 0; }
+  .ar-dl h3 { color: #fff; margin: 0 0 10px; font-size: 1.2rem; }
+  .ar-dl p { color: rgba(255,255,255,.88); margin: 0 auto 20px; max-width: 620px; line-height: 1.7; font-size: .95rem; }
+  .ar-dl a { display: inline-block; background: #ff6b6b; color: #fff; padding: 14px 30px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+  .ar-cta { background: #fff; border-radius: 18px; padding: 34px; text-align: center; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 10px 26px rgba(15,23,42,.06); margin-top: 40px; }
+  .ar-cta h2 { color: #1e3c72; margin: 0 0 12px; }
+  .ar-cta p { color: #4a5568; max-width: 620px; margin: 0 auto 22px; line-height: 1.7; }
+  .ar-cta a { display: inline-block; background: #ff6b6b; color: #fff; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+  .ar-bar { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+  .ar-bar .nm { flex: 0 0 260px; color: #243044; font-size: .92rem; }
+  .ar-bar .tr { flex: 1; background: #eef2f8; border-radius: 999px; height: 22px; overflow: hidden; }
+  .ar-bar .fl { height: 100%; background: linear-gradient(90deg, #2a5298, #4a7fd4); border-radius: 999px; }
+  .ar-bar .vv { flex: 0 0 74px; text-align: right; color: #2a5298; font-weight: 700; font-size: .92rem; }
+  @media (max-width: 720px) {
+      .ar-hero { padding: 128px 20px 52px; }
+      .ar-bar .nm { flex: 0 0 150px; }
+      table.ar-t { font-size: .8rem; }
+      table.ar-t th, table.ar-t td { padding: 9px 8px; }
+  }
+---
+
+<div class="ar-crumb"><a href="/">Home</a> › <a href="/hospitals.html">Hospitals</a> › Hospital Access Report 2026</div>
+
+<header class="ar-hero">
+    <h1>China Hospital Access Report 2026</h1>
+    <p>We maintain a working directory of the Chinese hospitals international patients actually travel to. This is an open description of that directory — where the depth sits, how we built it, and what we deliberately leave out.</p>
+    <span class="ar-meta">{{ accessReport.total }} hospitals · {{ accessReport.cityTotal }} cities · records dated {{ accessReport.coverage.firstRecorded }} – {{ accessReport.coverage.lastRecorded }}</span>
+</header>
+
+<main class="ar-shell">
+
+    <div class="ar-note">
+        <h2>What this is — and what it is not</h2>
+        <p>This is <strong>not a ranking of hospital quality</strong>, and it is not an audit of Chinese hospitals. We have no authority to certify anyone's clinical outcomes or accreditation status, and we are not going to imply we do.</p>
+        <p>Every figure below is a statement <strong>about our own directory</strong> — what we cover, how it is distributed, and how we classify it. That is something we can speak to with certainty. Where a row cites a hospital's position, it reproduces a ranking someone else published or carries a descriptive note from our own records; it is never a judgement we produced.</p>
+        <p>We are an independent coordination service. We take no commission from any hospital, which is the only reason an open description of this directory is worth reading.</p>
+    </div>
+
+    <h2 class="ar-h2" id="geography">Finding 1 — Most of what we cover sits in three cities</h2>
+    <p class="ar-lead">Of the {{ accessReport.total }} hospitals in our directory, <strong>{{ accessReport.top3Pct | round }}% sit in Beijing, Shanghai or Guangzhou</strong>, and the remaining {{ accessReport.cityTotal - 3 }} cities hold the rest between them. This describes our coverage, not China's healthcare system — but it is also a warning about us: if your search starts and ends with Beijing, you are looking at a narrower slice than we actually cover.</p>
+    <div class="ar-facts">
+        {% for c in accessReport.cities.slice(0, 6) %}
+        <div class="ar-fact">
+            <div class="n">{{ c.count }}</div>
+            <div class="l">{{ c.city }} — {{ c.pct | round }}% of the directory</div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <h2 class="ar-h2" id="specialties">Finding 2 — Cancer is the deepest specialty in our directory</h2>
+    <p class="ar-lead">This counts the specialty tags <em>we assigned</em> to each hospital; comprehensive hospitals that carry no specialty tag are excluded from these figures. It says what our directory is built around, not what China does best:</p>
+    {% for cl in accessReport.clusters %}
+    <div class="ar-bar">
+        <span class="nm">{{ cl.label }}</span>
+        <span class="tr"><span class="fl" style="width: {{ (cl.count / accessReport.total * 100) | round }}%"></span></span>
+        <span class="vv">{{ cl.count }}</span>
+    </div>
+    {% endfor %}
+    <p class="ar-lead" style="margin-top:22px">Cancer-related specialties appear on {{ accessReport.clusters[0].count }} of {{ accessReport.total }} hospitals — ahead of every other group, and a third more than cardiology in second place. That matches what we see in practice: oncology is the single most common reason international patients contact us.</p>
+
+    <h2 class="ar-h2" id="routed">Finding 3 — The same few centres keep coming up</h2>
+    <p class="ar-lead">This is a statement about <em>our own referral logic</em>, not about quality. It is the raw output of what our condition shortlists actually recommend, aggregated:</p>
+    <table class="ar-t">
+        <thead><tr><th>Hospital</th><th>City</th><th>Appears in our shortlists for</th></tr></thead>
+        <tbody>
+        {% for h in accessReport.mostRouted %}
+            <tr><td class="h">{{ h.name }}</td><td>{{ h.city }}</td><td>{{ h.conditions.length }} of {{ accessReport.conditionCount }} conditions</td></tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    <p class="ar-lead" style="margin-top:16px">Two cancer centres top the list. If you are researching a cancer diagnosis, the practical shortlist in China is shorter than you might expect — which is useful to know before you start emailing hospitals.</p>
+
+    <h2 class="ar-h2" id="omitted">What we deliberately leave out</h2>
+    <p class="ar-lead">This is the part of the report we would ask you to judge us on. Three fields that international patients care about most are <strong>absent from both this page and the CSV</strong>, because we cannot stand behind them:</p>
+    <div class="ar-note">
+        <p><strong>Accreditation status (JCI and similar).</strong> We hold notes on which hospitals have been accredited internationally, gathered from the open web when this directory was assembled. Those notes are not a verified accreditation register, most have not been re-checked in months, and accreditation in China lapses. Publishing "no" beside a named hospital would be asserting a fact about that hospital which we cannot support. The field is out until it is sourced row by row against the accrediting body's own directory.</p>
+        <p><strong>Clinical outcomes.</strong> Success rates, infection rates, complication rates, survival data. We have no reliable source for these in China and will not approximate them. Be sceptical of anyone comparing Chinese hospitals on outcomes without showing where the numbers came from — they usually came from marketing.</p>
+        <p><strong>Surgeon-level data.</strong> Volume per surgeon, training, published results. This is the level at which a real decision is made and the level at which public data essentially does not exist.</p>
+        <p>We would rather publish a short list of things we can defend than a long list we cannot. If you are writing about medical travel to China, please hold other sources to the same question: where did this number come from, and when was it last checked?</p>
+    </div>
+
+    <h2 class="ar-h2" id="data">The full dataset</h2>
+    <p class="ar-lead">All {{ accessReport.total }} hospitals, grouped by city. Ordered by city, then name — sort it yourself in the CSV.</p>
+    <table class="ar-t">
+        <thead>
+            <tr><th>Hospital</th><th>City</th><th>Position (as recorded)</th><th>Specialties</th><th>As recorded</th></tr>
+        </thead>
+        <tbody>
+        {% for r in accessReport.rows %}
+            <tr>
+                <td class="h">{{ r.name }}{% if r.nameZh %}<br><span style="color:#8893a0;font-weight:400;font-size:.82rem">{{ r.nameZh }}</span>{% endif %}</td>
+                <td>{{ r.city }}</td>
+                <td>{{ r.rank }}</td>
+                <td>{{ r.specialties }}</td>
+                <td>{{ r.lastRecorded }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="ar-dl">
+        <h3>Download the dataset</h3>
+        <p>CSV, {{ accessReport.total }} rows. Free to use with attribution to China Hospitals Guide. If you are writing about medical travel to China, take the numbers and cite them.</p>
+        <a href="/downloads/china-top-hospitals-2026.csv" download>Download CSV →</a>
+    </div>
+
+    <h2 class="ar-h2" id="methods">Methodology</h2>
+    <div class="ar-note">
+        <p><strong>Selection.</strong> The directory covers {{ accessReport.total }} hospitals across {{ accessReport.cityTotal }} cities. Inclusion requires national Grade 3A designation — China's highest hospital tier — plus a national specialty ranking or an international department listed by the hospital itself. All {{ accessReport.coverage.grade3a }} hospitals in the table are Grade 3A by design; it is an entry filter, not a differentiator.</p>
+        <p><strong>Fields and provenance.</strong> Name, city, district, position, specialties and website were recorded from each hospital's own site and from published national rankings. The <em>position</em> column is our record of a hospital's standing: where a published national ranking covers that specialty we reproduce its rank, and where it does not we carry a short descriptive note instead. Neither is a judgement we made. Record dates run from {{ accessReport.coverage.firstRecorded }} to {{ accessReport.coverage.lastRecorded }}, and each row carries its own date, because a directory assembled over months is not uniformly fresh. Where an older date sits beside a fact you are relying on, treat it as a lead to check rather than a settled answer.</p>
+        <p><strong>What this edition does not attempt.</strong> Clinical outcomes, surgeon-level data and accreditation status — see the section above for why. We would rather be visibly incomplete than quietly wrong.</p>
+        <p><strong>Corrections.</strong> If a hospital's position or details have changed — or if you are a hospital and any row here is wrong — write to <a href="mailto:contact@chinahospitalsguide.com">contact@chinahospitalsguide.com</a> and we will correct and re-date the row. We would rather publish a correction than carry a stale claim.</p>
+    </div>
+
+    <div class="ar-cta">
+        <h2>Researching care in China?</h2>
+        <p>Tell us your diagnosis, scans and timing. We will match you against this directory, compare likely costs, and outline the next practical step — free, no commitment, and no commission from any hospital.</p>
+        <a href="/contact-new.html?source=access-report-2026">Start a free case review →</a>
+    </div>
+
+</main>
