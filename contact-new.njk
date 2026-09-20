@@ -264,23 +264,23 @@ schema: |
                     </div>
                     <div class="form-step" data-step="1">
                     <div class="form-group">
-                        <label>Full Name <span>*</span></label>
+                        <label for="firstname">Full Name <span>*</span></label>
                         <input type="text" id="firstname" name="firstname" required placeholder="John Smith">
                     </div>
 
                     <div class="form-row">
                         <div class="form-group">
-                            <label>Email <span>*</span></label>
+                            <label for="email">Email <span>*</span></label>
                             <input type="email" id="email" name="email" required placeholder="john@example.com">
                         </div>
                         <div class="form-group">
-                            <label>Email / Phone / WhatsApp / Telegram</label>
+                            <label for="phone">Email / Phone / WhatsApp / Telegram</label>
                             <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900">
                         </div>
                     </div>
 
                     <div class="form-group">
-                        <label>Country <span>*</span></label>
+                        <label for="country">Country <span>*</span></label>
                         <select id="country" name="country" required>
                             <option value="">Select your country...</option>
                             <option value="United States">United States</option>
@@ -304,7 +304,7 @@ schema: |
                     </div>
 
                     <div class="form-group">
-                        <label>Medical Condition / Treatment Needed <span>*</span></label>
+                        <label for="treatment_category">Medical Condition / Treatment Needed <span>*</span></label>
                         <select id="treatment_category" name="treatment_category" required>
                             <option value="">Select treatment type...</option>
                             <option value="Cancer Treatment / Oncology">Cancer Treatment / Oncology</option>
@@ -327,7 +327,7 @@ schema: |
                     <div class="form-step" data-step="2">
                     <div class="form-row lead-row">
                         <div class="form-group">
-                            <label>Expected Timeline</label>
+                            <label for="timeline">Expected Timeline</label>
                             <select id="timeline" name="timeline">
                                 <option value="">Select timeline...</option>
                                 <option value="ASAP">ASAP</option>
@@ -338,7 +338,7 @@ schema: |
                             </select>
                         </div>
                         <div class="form-group">
-                            <label>Diagnosis Status</label>
+                            <label for="diagnosis_status">Diagnosis Status</label>
                             <select id="diagnosis_status" name="diagnosis_status">
                                 <option value="">Select status...</option>
                                 <option value="Diagnosed">Diagnosed</option>
@@ -350,7 +350,7 @@ schema: |
                     </div>
 
                     <div class="form-group">
-                        <label>Describe Your Medical Situation <span>*</span></label>
+                        <label for="medical_details">Describe Your Medical Situation <span>*</span></label>
                         <textarea id="medical_details" name="medical_details" required placeholder="Describe your condition, what you need, your timeline, and whether you already paid for a package."></textarea>
                     </div>
                     </div>

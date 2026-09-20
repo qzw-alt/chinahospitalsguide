@@ -2970,10 +2970,16 @@ ins.adsbygoogle {
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         max-width: 100%;
+        /* 关键：少了这两行，table 会被压到容器宽度，列挤在一起读不了
+           （实测 /australia 的表格 403px 内容被塞进 292px）。
+           max-content 让表格按内容自然宽度展开，超出部分横向滚动查看。 */
+        width: max-content;
+        min-width: 100%;
     }
     .table-wrap table {
         display: table;
         min-width: 100%;
+        width: auto;
     }
 
     /* Make pre/code blocks scrollable */
