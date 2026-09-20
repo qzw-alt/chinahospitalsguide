@@ -26,14 +26,6 @@
 /en /  301
 /en/ /  301
 # Draft/testing pages — redirect to homepage to avoid 404s
-/MARIA-RIOS-PIPELINE-CHECKLIST /  301
-/MARIA-RIOS-PIPELINE-CHECKLIST/ /  301
-/draft-final-round-maria-and-tangdu /  301
-/draft-final-round-maria-and-tangdu/ /  301
-/draft-inquiry-tangdu-maria-rios /  301
-/draft-inquiry-tangdu-maria-rios/ /  301
-/draft-followup-maria-sinosend-link /  301
-/draft-followup-maria-sinosend-link/ /  301
 /hospital-directory-comparison /hospitals.html  301
 /hospital-directory-comparison/ /hospitals.html  301
 /hospital-directory-premium-399 /pricing.html  301
@@ -43,6 +35,7 @@
 /blog/lasik-eye-surgery-china-2026/ /blog/lasik-eye-surgery-china-2026.html 301
 /blog/plastic-surgery-china-guide-2026/ /blog/plastic-surgery-china-guide-2026.html 301
 /blog/fuzhou-orthopedic-hospital-rankings-2026/ /blog/fuzhou-orthopedic-hospital-rankings-2026.html 301
+/blog/fuzhou-orthopedic-hospital-ranking.html /blog/fuzhou-orthopedic-hospital-rankings-2026.html 301
 # Additional trailing-slash redirects for all blog posts
 /blog/china-vs-usa-medical-costs-2026/ /blog/china-vs-usa-medical-costs-2026.html 301
 /blog/ivf-cost-china-2026/ /blog/ivf-cost-china-2026.html 301
@@ -98,23 +91,15 @@
 # Hospital directory pages redirect to pricing
 /hospital-directory-basic-49/ /pricing.html 301
 /hospital-directory-basic-49 /pricing.html 301
-# Draft pages that still show in GSC
-/draft-final-round-maria-and-tangdu/ / 301
-/draft-final-round-maria-and-tangdu / 301
-/draft-inquiry-tangdu-maria-rios/ / 301
-/draft-inquiry-tangdu-maria-rios / 301
-/draft-followup-maria-sinosend-link/ / 301
-/draft-followup-maria-sinosend-link / 301
 # Fix sitemap URL format mismatch — July 29-30 posts built as directories, not .html
 /blog/2026-07-29-china-tcm-five-year-plan-2026-2030-international-patients.html /blog/2026-07-29-china-tcm-five-year-plan-2026-2030-international-patients/ 301
 /blog/2026-07-30-china-biotech-merck-76-innovative-drugs-record-pipeline-2026.html /blog/2026-07-30-china-biotech-merck-76-innovative-drugs-record-pipeline-2026/ 301
 # Panel page
 /panel.html / 301
-# checklist
-/MARIA-RIOS-PIPELINE-CHECKLIST / 301
 # Stories legacy redirects
 /stories /stories/ 301
 /stories.html /stories/ 301
+/real-stories.html /stories/ 301
 # Blog listing pages
 /blog/2/ /blog/ 301
 /blog/3/ /blog/ 301
