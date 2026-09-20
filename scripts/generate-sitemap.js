@@ -92,6 +92,10 @@ const SKIP_FILES_EXACT = new Set([
   'stories.html',          // meta-refresh redirect to /stories/
   'template-news-article.html',
   'course.html',           // deleted from source; stale HTML only
+  // 已 301 的旧版页面（90 天零曝光）。列在 sitemap 里等于自相矛盾：
+  // sitemap 说"来收录我"，_redirects 说"跳走"。
+  'dental-tourism-china-guide.html',
+  'ivf-fertility-treatment-china.html',
 ]);
 
 // Files to skip by name substring (customer reports with variable suffixes)
@@ -188,8 +192,12 @@ let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
 xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
 
 for (const { url, lastmod } of urls) {
+  // Cloudflare Pages 用 /foo 提供 foo.html 的内容，并且会把 .html 形式 308 掉。
+  // sitemap 里直接写无后缀版本，Google 抓取时就不必先吃一次重定向。
+  // 只在输出这一步转换：上面的去重和 priority/changefreq 判断都依赖原始的 .html 形式。
+  const locUrl = url.endsWith('.html') ? url.slice(0, -'.html'.length) : url;
   xml += '  <url>\n';
-  xml += `    <loc>${BASE}${url}</loc>\n`;
+  xml += `    <loc>${BASE}${locUrl}</loc>\n`;
   xml += `    <lastmod>${lastmod}</lastmod>\n`;
   xml += `    <changefreq>${getChangefreq(url)}</changefreq>\n`;
   xml += `    <priority>${getPriority(url)}</priority>\n`;

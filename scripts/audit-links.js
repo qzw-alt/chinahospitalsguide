@@ -44,20 +44,32 @@ function exactPath(sitePath) {
   return current;
 }
 
+// Cloudflare Pages 用 /foo 提供 foo.html 的内容，所以构建产物里的链接是无后缀的，
+// 这里要顺带试一次 .html，否则整站链接会被误判成死链。
+// 大小写仍然严格匹配 —— 那是本脚本存在的意义。
 function targetExists(sitePath) {
   const asDir = sitePath.endsWith('/');
-  const p = exactPath(asDir ? sitePath + 'index.html' : sitePath);
-  if (!p) return false;
-  let stat;
-  try {
-    stat = fs.statSync(p);
-  } catch (err) {
-    return false;
-  }
-  if (stat.isFile()) return true;
-  if (stat.isDirectory()) {
-    const index = exactPath((asDir ? sitePath : sitePath + '/') + 'index.html');
-    return index ? fs.statSync(index).isFile() : false;
+  const candidates = asDir
+    ? [sitePath + 'index.html']
+    : [sitePath, sitePath + '.html'];
+
+  for (const candidate of candidates) {
+    const p = exactPath(candidate);
+    if (p) {
+      try {
+        if (fs.statSync(p).isFile()) return true;
+      } catch (err) {
+        // 继续试下一个候选
+      }
+    }
+    const index = exactPath(candidate.replace(/\/?$/, '/') + 'index.html');
+    if (index) {
+      try {
+        if (fs.statSync(index).isFile()) return true;
+      } catch (err) {
+        // 继续试下一个候选
+      }
+    }
   }
   return false;
 }
