@@ -1,7 +1,76 @@
 const fs = require('fs');
 const path = require('path');
+const { execSync } = require('child_process');
 
 const BASE = 'https://chinahospitalsguide.com';
+
+// ── lastmod ──────────────────────────────────────────────────────────────
+// A <lastmod> of the build date tells Google nothing: every URL changes at
+// once on every deploy. Use the last commit that touched the page's SOURCE
+// instead. One `git log` call builds the whole map — per-file `git log`
+// would be ~300 subprocesses.
+function buildGitDates() {
+  const map = new Map();
+  let out;
+  try {
+    out = execSync('git log --pretty=format:COMMIT:%cI --name-only --no-merges', {
+      encoding: 'utf8',
+      maxBuffer: 128 * 1024 * 1024,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+  } catch (e) {
+    console.warn('sitemap: git history unavailable, lastmod falls back to file mtime');
+    return null;
+  }
+  let cur = null;
+  for (const line of out.split('\n')) {
+    if (line.startsWith('COMMIT:')) { cur = line.slice(7, 17); continue; }  // YYYY-MM-DD
+    const p = line.trim();
+    if (!p || !cur) continue;
+    if (!map.has(p)) map.set(p, cur);   // newest commit first, so first wins
+  }
+  return map;
+}
+
+// Pages produced by a paginated template have no source file of their own.
+// Date them off the template plus the data that feeds it.
+const FAMILY_SOURCES = [
+  { prefix: '/hospitals/',   sources: ['hospital.njk', 'api/v1/hospitals.json'] },
+  { prefix: '/treatments/',  sources: ['treatment.njk'] },
+  { prefix: '/conditions/',  sources: ['condition.njk', '_data/conditions.js', '_data/conditionGroups.js'] },
+  { prefix: '/specialties/', sources: ['specialty.njk', '_data/specialties.js'] },
+  { prefix: '/cost-guides/', sources: ['cost-guide.njk', '_data/costGuides.js'] },
+];
+
+// Candidate source paths for a built page, most specific first.
+function sourceCandidates(sitePath) {
+  const rel = sitePath.replace(/^\//, '');
+  const out = [];
+  if (rel.endsWith('/index.html')) {
+    const dir = rel.slice(0, -'/index.html'.length);
+    out.push(`${dir}/index.html`, `${dir}.njk`, `${dir}.md`, `${dir}.html`);
+  } else {
+    out.push(rel, rel.replace(/\.html$/, '.njk'), rel.replace(/\.html$/, '.md'));
+  }
+  for (const fam of FAMILY_SOURCES) {
+    if (sitePath.startsWith(fam.prefix)) out.push(...fam.sources);
+  }
+  return out;
+}
+
+const gitDates = buildGitDates();
+
+function lastmodFor(sitePath, fallback) {
+  if (gitDates) {
+    let best = null;
+    for (const src of sourceCandidates(sitePath)) {
+      const d = gitDates.get(src);
+      if (d && (!best || d > best)) best = d;
+    }
+    if (best) return best;
+  }
+  return fallback.toISOString().slice(0, 10);
+}
 
 // Top-level directories that are internal, dead, or otherwise non-indexable.
 // Nothing under these belongs in the public sitemap. Checked at every level.
@@ -101,7 +170,7 @@ for (const p of rawPages) {
   // pagination pages live at /blog/<n>/ — thin duplicates, never index
   if (/^\/blog\/\d+\/$/.test(url)) continue;
 
-  candidates.push({ url, lastmod: p.mtime.toISOString().slice(0, 10) });
+  candidates.push({ url, lastmod: lastmodFor(p.path, p.mtime) });
 }
 
 // 2. Dedupe: when both foo.html and foo/ exist (old .html + new trailing-slash),

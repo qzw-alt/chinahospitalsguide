@@ -17,6 +17,10 @@ function processDir(dir) {
       // Skip 404 and redirect pages
       if (e.name === '404.html' || html.includes('http-equiv="refresh"')) continue;
 
+      // Skip directories disallowed in robots.txt. A Disallow'd page can never be
+      // crawled, so injecting "index, follow" onto it is a flat contradiction.
+      if (path.relative('_site', full).split(path.sep)[0] === 'api') continue;
+
       // Inject after charset or viewport meta
       const robotsMeta = '\n    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">';
       if (html.includes('<meta charset="UTF-8">')) {

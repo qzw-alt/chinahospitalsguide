@@ -32,7 +32,7 @@ function processDir(dir) {
           minified++;
         }
       } catch (err) {
-        console.error(`Skip (parse error): ${path.relative('_site', full)}`);
+        console.error(`Skip (parse error): ${path.relative('_site', full)} — ${err.message.split('\n')[0]}`);
         errors++;
       }
     }

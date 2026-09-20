@@ -6,11 +6,11 @@ pagination:
   alias: hospital
 permalink: "/hospitals/{{ hospital.id }}/index.html"
 eleventyComputed:
-  title: "{{ hospital.name }} in {{ hospital.city }}, China | Prices, Rank & Contact 2026"
-  description: "{{ hospital.name }} ({{ hospital.name_zh }}) in {{ hospital.city }}, China — rank, specialties, procedures, prices and contact for international patients. {{ hospital.rank }}."
+  title: "{{ hospital.name }} | {{ hospital.city }} Hospital Guide 2026"
+  description: "{{ hospital.name }} in {{ hospital.city }}, China — rank, specialties, procedures and prices for international patients. {{ hospital.rank }}"
   canonical: "https://chinahospitalsguide.com/hospitals/{{ hospital.id }}/"
-  ogTitle: "{{ hospital.name }} in {{ hospital.city }}, China | 2026"
-  ogDescription: "{{ hospital.city }} hospital for international patients: rank, procedures, prices and contact."
+  ogTitle: "{{ hospital.name }} | {{ hospital.city }} Hospital Guide 2026"
+  ogDescription: "{{ hospital.name }} in {{ hospital.city }}, China — rank, procedures, prices and contact for international patients."
 activeNav: hospitals
 pageStyle: |
   .h-hero { padding:120px 20px 70px; background:linear-gradient(135deg, rgba(12,24,48,.92), rgba(30,60,114,.92)), url('/images/china-hospital.jpg') center/cover no-repeat; color:#fff; }
