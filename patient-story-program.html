@@ -7,12 +7,24 @@
     <meta name="description" content="Join our Patient Story Program. Receive free medical coordination services in exchange for sharing your treatment journey. Limited to 3 patients.">
     <link rel="canonical" href="https://chinahospitalsguide.com/patient-story-program.html">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+    <!-- Fonts：本页用内联样式、不引用 styles.css，所以 @font-face 就地声明。
+         路径用绝对地址，页面在根目录部署时解析为 /assets/fonts/。 -->
     <style>
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 300 700;
+            font-display: swap;
+            src: url('/assets/fonts/inter.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Playfair Display';
+            font-style: normal;
+            font-weight: 600 700;
+            font-display: swap;
+            src: url('/assets/fonts/playfair-display.woff2') format('woff2');
+        }
+
         :root {
             --primary: #1a5f4a;
             --primary-light: #2d8a6e;

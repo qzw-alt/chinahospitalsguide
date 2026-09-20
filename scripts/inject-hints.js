@@ -1,13 +1,13 @@
 const fs = require('fs');
 const path = require('path');
 
+// 字体已自托管（@font-face 声名在 styles.css 里），这里不再注入 Google Fonts：
+// 那会让移动端首屏多走两次第三方 DNS+TLS（fonts.googleapis.com → fonts.gstatic.com），
+// 是 LCP 5.4s 的主要成因。
 const hints = `
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="dns-prefetch" href="//www.googletagmanager.com">
     <link rel="dns-prefetch" href="//pagead2.googlesyndication.com">
-    <link rel="preload" href="/styles.css" as="style">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">`;
+    <link rel="preload" href="/styles.css" as="style">`;
 
 function injectHints(dir) {
   const entries = fs.readdirSync(dir, { withFileTypes: true });
@@ -17,7 +17,8 @@ function injectHints(dir) {
       if (!entry.name.startsWith('_')) injectHints(full);
     } else if (entry.name.endsWith('.html')) {
       let html = fs.readFileSync(full, 'utf8');
-      if (html.includes('fonts.googleapis.com')) continue; // already has font link
+      // 判据从"有没有字体链接"改成"有没有这些提示"，否则本脚本会在每次构建时重复注入
+      if (html.includes('rel="preload" href="/styles.css"')) continue; // 已有提示
       html = html.replace('</title>', '</title>' + hints);
       fs.writeFileSync(full, html);
       console.log('Injected:', full);

@@ -42,6 +42,9 @@ module.exports = function(eleventyConfig) {
 
   // Passthrough copy: static assets that don't need processing
   eleventyConfig.addPassthroughCopy("styles.css");
+  // 自托管字体（@font-face 在 styles.css）。只发布 fonts 子目录：
+  // assets/logo 下那 10 个文件全站无人引用，没必要跟着上线。
+  eleventyConfig.addPassthroughCopy("assets/fonts");
   eleventyConfig.addPassthroughCopy("ga4-events.js");
   eleventyConfig.addPassthroughCopy("images");
   // Referenced as og:image and as schema logo/image by ~280 pages. Never copied before,

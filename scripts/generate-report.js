@@ -524,9 +524,8 @@ function generateHtmlReport(results, keywords, city, budget, opts) {
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>${esc(titlePrefix)} — China Hospitals Guide</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<!-- 不自托管字体：报告是离线交付给患者的单文件，用系统字体栈渲染更稳妥，
+     免得对方断网或墙掉 fonts.googleapis.com 时退化成衬线默认字体。 -->
 <style>
   :root{--primary:#1a3a6b;--secondary:#2a5298;--accent:#e85d5d;--accent-light:#ff8e8e;--text:#2d3748;--text-light:#718096;--bg:#f7fafc;}
   *{margin:0;padding:0;box-sizing:border-box;}
