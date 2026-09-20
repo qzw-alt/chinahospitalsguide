@@ -289,11 +289,36 @@ pageStyle: |
           .hospital-card.hidden {
               display: none;
           }
+          .hospital-image-wrap {
+              position: relative;
+              height: 180px;
+              overflow: hidden;
+          }
           .hospital-image {
               width: 100%;
               height: 180px;
               object-fit: cover;
               display: block;
+          }
+          /* One shared scrim over every city photo, so twelve different shots
+             read as a single set instead of twelve unrelated snapshots. */
+          .hospital-image-wrap::after {
+              content: '';
+              position: absolute;
+              inset: 0;
+              background: linear-gradient(to bottom, rgba(12, 24, 48, 0.04) 40%, rgba(12, 24, 48, 0.82) 100%);
+              pointer-events: none;
+          }
+          .hospital-image-label {
+              position: absolute;
+              left: 16px;
+              bottom: 11px;
+              z-index: 1;
+              color: #fff;
+              font-size: 1.02rem;
+              font-weight: 700;
+              letter-spacing: 0.01em;
+              text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
           }
           .hospital-image-placeholder {
               width: 100%;
@@ -863,17 +888,32 @@ schema: |
                 return;
             }
 
+            // One photo per city; every hospital in that city shares it. These are
+            // Wikimedia Commons files (credits: /image-credits.html) except Qionghai.
             var cityImages = {
-                'Beijing': 'images/hospitals/beijing-city.jpg',
-                'Shanghai': 'images/hospitals/shanghai-city.jpg',
-                'Guangzhou': 'images/hospitals/guangzhou-city.jpg'
+                'Beijing':   'images/hospitals/beijing-city.jpg',
+                'Shanghai':  'images/hospitals/shanghai-city.jpg',
+                'Guangzhou': 'images/hospitals/guangzhou-city.jpg',
+                'Shenzhen':  'images/hospitals/shenzhen-city.jpg',
+                'Hangzhou':  'images/hospitals/hangzhou-city.jpg',
+                "Xi'an":     'images/hospitals/xian-city.jpg',
+                'Chengdu':   'images/hospitals/chengdu-city.jpg',
+                'Tianjin':   'images/hospitals/tianjin-city.jpg',
+                'Jinan':     'images/hospitals/jinan-city.jpg',
+                'Nanjing':   'images/hospitals/nanjing-city.jpg',
+                'Foshan':    'images/hospitals/foshan-city.jpg',
+                'Qionghai':  'images/hospitals/qionghai-city.jpg'
             };
 
             grid.innerHTML = filtered.map(function(h) {
                 var imageHtml = '';
                 if (cityImages[h.city]) {
-                    imageHtml = '<img class="hospital-image" src="' + cityImages[h.city] + '" alt="' + h.city + '" loading="lazy">';
+                    imageHtml = '<div class="hospital-image-wrap">' +
+                        '<img class="hospital-image" src="' + cityImages[h.city] + '" alt="' + h.city + ', China" loading="lazy">' +
+                        '<span class="hospital-image-label">' + h.city + '</span>' +
+                        '</div>';
                 } else {
+                    // Fallback for a city whose photo is not in place yet.
                     var colors = ['#1e3c72','#2a5298','#17345f','#345d9e','#4169b6'];
                     var color = colors[Math.abs(hashCode(h.id || h.name)) % colors.length];
                     imageHtml = '<div class="hospital-image-placeholder" style="background:' + color + '">🏥 ' + h.city + '</div>';

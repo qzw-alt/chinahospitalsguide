@@ -1,0 +1,98 @@
+{
+  "beijing": {
+    "city": "Beijing",
+    "file": "beijing-city.jpg",
+    "author": "Yang Liu",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_CBD_sunset_-_Flickr.jpg"
+  },
+  "shanghai": {
+    "city": "Shanghai",
+    "file": "shanghai-city.jpg",
+    "author": "Ermell",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline_waterfront_pudong_5166168_69_70.jpg"
+  },
+  "guangzhou": {
+    "city": "Guangzhou",
+    "file": "guangzhou-city.jpg",
+    "author": "Dairui Chen (tallnut)",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg"
+  },
+  "shenzhen": {
+    "city": "Shenzhen",
+    "file": "shenzhen-city.jpg",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20201112_The_skyline_at_Shenzhen_Bay.jpg"
+  },
+  "hangzhou": {
+    "city": "Hangzhou",
+    "file": "hangzhou-city.jpg",
+    "author": "MasaneMiyaPA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20201012%E4%BB%8E%E9%92%B1%E5%A1%98%E6%B1%9F%E6%B1%9F%E9%9D%A2%E4%B8%8A%E7%A9%BA%E8%A7%82%E7%9C%8B%E9%92%B1%E6%B1%9F%E6%96%B0%E5%9F%8E_2.jpg"
+  },
+  "xian": {
+    "city": "Xi'an",
+    "file": "xian-city.jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xi%27an_Bell_Tower_-_54075117224.jpg"
+  },
+  "chengdu": {
+    "city": "Chengdu",
+    "file": "chengdu-city.jpg",
+    "author": "书剑飘零",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E6%88%90%E9%83%BD%E9%81%A5%E6%9C%9B%E9%9B%AA%E5%B1%B1_Chengdu_skyline_with_a_view_of_Mount_Siguniang.jpg"
+  },
+  "tianjin": {
+    "city": "Tianjin",
+    "file": "tianjin-city.jpg",
+    "author": "kele_jb1984",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%82%AB%E5%BD%A9%E6%B4%A5%E9%97%A811Tianjin_Eye_and_Haihe_River.jpg"
+  },
+  "jinan": {
+    "city": "Jinan",
+    "file": "jinan-city.jpg",
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:China_Jinan_Panorama-20150520-RM-105038.jpg"
+  },
+  "nanjing": {
+    "city": "Nanjing",
+    "file": "nanjing-city.jpg",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zifeng_Tower,_Nanjing.jpg"
+  },
+  "foshan": {
+    "city": "Foshan",
+    "file": "foshan-city.jpg",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Foshan_Zu_Miao_2012.11.20_15-41-28.jpg"
+  },
+  "qionghai": {
+    "city": "Qionghai / Boao, Hainan",
+    "file": "qionghai-city.jpg",
+    "author": "China Hospitals Guide",
+    "license": "In-house",
+    "licenseUrl": "",
+    "source": ""
+  }
+}
