@@ -19,13 +19,23 @@
     (function () {
         var p = new URLSearchParams(location.search);
         if (p.get('paid') !== '1' || typeof gtag !== 'function') return;
+        // The payButton macro already reports the purchase itself and then redirects
+        // here with the order id, so a tx means the revenue is on the books already.
+        // Without this guard every embedded-button payment would be counted twice.
+        if (p.get('tx')) return;
         // Keys match the itemId the payButton macro reports for the same product, so the
         // in-page and return-trip paths attribute to one GA4 item instead of two.
+        // l1/l2/l3 are the pre-2026-09-18 tier names: a return URL left over in the
+        // PayPal dashboard from that era still arrives as ?tier=L2, and before these
+        // aliases it matched nothing and the payment vanished from GA4 revenue.
         var tiers = {
             'acceptance-check': { value: 199, name: 'Hospital Acceptance Check' },
             'mdt-review': { value: 499, name: 'MDT Review' },
             'full-journey': { value: 649, name: 'Full Journey Management' },
-            'full-journey-upgrade': { value: 450, name: 'Full Journey Management — Upgrade' }
+            'full-journey-upgrade': { value: 450, name: 'Full Journey Management — Upgrade' },
+            'l1': { value: 49, name: 'Hospital Shortlist (legacy price)' },
+            'l2': { value: 149, name: 'Hospital Acceptance Check (legacy price)' },
+            'l3': { value: 399, name: 'Full Journey Management (legacy price)' }
         };
         var id = (p.get('tier') || '').trim().toLowerCase();
         var t = tiers[id];

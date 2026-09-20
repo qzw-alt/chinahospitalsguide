@@ -31,6 +31,14 @@
                 if (typeof gtag === 'function') {
                     gtag('event', 'purchase', { send_to: 'G-RVYZENK472', currency: 'USD', value: {{ amount }}, transaction_id: data.orderID, items: [{ item_id: '{{ itemId }}', item_name: '{{ itemName }}', quantity: 1, price: {{ amount }}, currency: 'USD' }] });
                 }
+                // Send the buyer to the intake prompt ourselves. The Hosted Button's own
+                // return URL lives in the PayPal dashboard and may never have been set —
+                // without this redirect a paying customer lands back here with nothing to
+                // do next and no idea we are waiting on their details. Passing tx lets
+                // thank-you.html know this purchase was already reported above, so the
+                // revenue event is not counted twice.
+                var tx = data && data.orderID ? '&tx=' + encodeURIComponent(data.orderID) : '';
+                window.location.href = '/thank-you.html?paid=1&tier={{ itemId }}' + tx;
             } }).render("#" + hostId);
         } else if (window._ppFailed) {
             el.innerHTML = '<a href="https://www.paypal.com/ncp/payment/{{ buttonId }}" target="_blank" rel="noopener" style="display:inline-block;background:#0070ba;color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:700;font-size:0.95em;">Pay ${{ amount }} with PayPal &#8594;</a>';

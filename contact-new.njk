@@ -174,6 +174,22 @@ pageStyle: |
               from { opacity: 0; transform: translateY(10px); }
               to { opacity: 1; transform: translateY(0); }
           }
+          /* Progressive enhancement. These CSS values are the no-JS state: the whole
+             form on one page with a working Submit button. The 3-step wizard only
+             exists once showStep() writes inline display values, so if the script is
+             blocked or throws, the visitor still gets a form they can submit instead
+             of a hidden Submit and no way forward. */
+          .form-step {
+              display: block;
+          }
+          #submitBtn {
+              display: inline-block;
+          }
+          #stepNext,
+          #stepBack,
+          #stepIndicator {
+              display: none;
+          }
 schema: |
   [
   {
@@ -228,11 +244,21 @@ schema: |
         <div class="case-grid">
             <div class="case-panel">
                 <h2>Case review form</h2>
+                <noscript>
+                    <div style="margin-bottom:20px;padding:14px 16px;background:#f0f6ff;border:1px solid #cfe0f5;border-radius:10px;color:#1e3c72;font-size:0.92rem;line-height:1.6;">
+                        <p style="margin:0 0 6px;font-weight:700;">All the questions are on this page — scroll to the bottom and press &ldquo;Submit Case Review&rdquo;.</p>
+                        <p style="margin:0;">JavaScript is switched off in this browser, so the form shows in full instead of one step at a time. If anything stops you, contact us directly: <a href="mailto:{{ site.email }}" style="color:#1e3c72;font-weight:600;">{{ site.email }}</a> &middot; <a href="https://wa.me/{{ site.whatsapp }}" style="color:#1D9E47;font-weight:600;" target="_blank" rel="noopener">WhatsApp</a> &middot; <a href="https://t.me/chinahospitalguide" style="color:#0088cc;font-weight:600;" target="_blank" rel="noopener">Telegram</a> &middot; WeChat: <strong>chinahospitalguide</strong></p>
+                    </div>
+                </noscript>
+                <div id="formNotice" style="display:none;margin-bottom:20px;padding:14px 16px;background:#f0f6ff;border:1px solid #cfe0f5;border-radius:10px;color:#1e3c72;font-size:0.92rem;line-height:1.6;">
+                    <p style="margin:0 0 6px;font-weight:700;">All the questions are on this page — scroll to the bottom and press &ldquo;Submit Case Review&rdquo;.</p>
+                    <p style="margin:0;">If anything stops you, contact us directly: <a href="mailto:{{ site.email }}" style="color:#1e3c72;font-weight:600;">{{ site.email }}</a> &middot; <a href="https://wa.me/{{ site.whatsapp }}" style="color:#1D9E47;font-weight:600;" target="_blank" rel="noopener">WhatsApp</a> &middot; <a href="https://t.me/chinahospitalguide" style="color:#0088cc;font-weight:600;" target="_blank" rel="noopener">Telegram</a> &middot; WeChat: <strong>chinahospitalguide</strong></p>
+                </div>
                 <form id="consultForm" action="https://formspree.io/{{ site.formspree.caseReview }}" method="POST">
                     <input type="hidden" name="_subject" value="New Case Review — China Hospitals Guide">
                     <input type="hidden" name="form_type" value="case_review">
                     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-                    <div style="display:flex;gap:8px;margin-bottom:20px;align-items:center;flex-wrap:wrap;">
+                    <div id="stepIndicator" style="gap:8px;margin-bottom:20px;align-items:center;flex-wrap:wrap;">
                         <span id="stepNum" style="font-weight:700;color:#1e3c72;font-size:0.85rem;background:#eef4fb;padding:6px 12px;border-radius:999px;">Step 1 of 3</span>
                         <span id="stepLabel" style="font-size:0.9rem;color:#4b5565;">Your basics</span>
                     </div>
@@ -437,9 +463,9 @@ schema: |
                     </div>
 
                     <div style="display:flex;gap:12px;align-items:center;margin-top:24px;flex-wrap:wrap;">
-                        <button type="button" id="stepBack" class="submit-btn" style="background:#fff;color:#1e3c72;border:2px solid #1e3c72;display:none;">← Back</button>
+                        <button type="button" id="stepBack" class="submit-btn" style="background:#fff;color:#1e3c72;border:2px solid #1e3c72;">← Back</button>
                         <button type="button" id="stepNext" class="submit-btn">Continue →</button>
-                        <button type="submit" class="submit-btn" id="submitBtn" style="display:none;">Submit Case Review</button>
+                        <button type="submit" class="submit-btn" id="submitBtn">Submit Case Review</button>
                     </div>
                     <p class="privacy-note">Your information is used only to review your case and recommend or deliver the correct service path.</p>
                     <div id="formError" role="alert" style="display:none;margin-top:16px;padding:16px 18px;background:#fdecea;border:1px solid #f5c6c0;border-radius:10px;color:#b3261e;font-size:0.95rem;">
@@ -571,7 +597,7 @@ schema: |
                 });
             }
         }
-        prefillFromQuery();
+        try { prefillFromQuery(); } catch (err) { /* query params are a nicety, never a blocker */ }
 
         // Fires once on first edit — separates "never started" from "started then abandoned".
         var formStarted = false;
@@ -590,10 +616,25 @@ schema: |
         var stepNext = document.getElementById('stepNext');
         var stepNum = document.getElementById('stepNum');
         var stepLabel = document.getElementById('stepLabel');
+        var stepIndicator = document.getElementById('stepIndicator');
         var STEP_LABELS = ['Your basics', 'Your case details', 'Records & how we can help'];
+
+        // Falls back to the single-page form that the CSS already renders: every step
+        // visible, Submit available. Used when the wizard cannot start, so we never
+        // strand a visitor with hidden steps and no way to send their case.
+        function usePlainForm() {
+            steps.forEach(function(s) { s.style.display = ''; });
+            if (submitBtn) submitBtn.style.display = '';
+            if (stepNext) stepNext.style.display = 'none';
+            if (stepBack) stepBack.style.display = 'none';
+            if (stepIndicator) stepIndicator.style.display = 'none';
+            var notice = document.getElementById('formNotice');
+            if (notice) notice.style.display = 'block';
+        }
         function showStep(i) {
             stepIdx = i;
             steps.forEach(function(s, k) { s.style.display = k === i ? 'block' : 'none'; });
+            if (stepIndicator) stepIndicator.style.display = 'flex';
             if (stepNum) stepNum.textContent = 'Step ' + (i + 1) + ' of ' + steps.length;
             if (stepLabel) stepLabel.textContent = STEP_LABELS[i] || '';
             if (stepBack) stepBack.style.display = i === 0 ? 'none' : 'inline-block';
@@ -617,7 +658,7 @@ schema: |
                 if (t && t.tagName !== 'TEXTAREA' && t.type !== 'submit') { e.preventDefault(); stepNext.click(); }
             }
         });
-        showStep(0);
+        try { showStep(0); } catch (err) { usePlainForm(); }
 
         form.addEventListener('submit', function(e) {
             e.preventDefault();
