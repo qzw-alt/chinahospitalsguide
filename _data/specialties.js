@@ -43,10 +43,10 @@ const specialties = [
     name: 'Neurosurgery',
     tags: ['neurosurgery'],
     intro: "Tiantan Hospital in Beijing is China's #1 neurosurgery center and among the world's highest-volume brain surgery hospitals, handling complex tumor, vascular and skull-base cases. Huashan Hospital in Shanghai is the south's leading counterpart.",
-    priceNote: 'Case-specific; start with a specialist second opinion from $149',
+    priceNote: 'Case-specific; start with a specialist second opinion from $199',
     faq: [
       { q: 'Which hospital is best for brain surgery in China?', a: 'Tiantan Hospital in Beijing is China\'s #1 neurosurgery center and a world leader in brain tumor and skull-base surgery. Huashan Hospital in Shanghai is #2 nationally and a top center for cerebrovascular and functional neurosurgery.' },
-      { q: 'How do I get a second opinion on brain surgery from a Chinese hospital?', a: 'You can upload your existing scans and records for a written specialist second opinion from a Grade 3A neurosurgery consultant — no travel required, delivered in about 4–7 business days, from $149.' }
+      { q: 'How do I get a second opinion on brain surgery from a Chinese hospital?', a: 'You can upload your existing scans and records for a written specialist second opinion from a Grade 3A neurosurgery consultant — no travel required, delivered in about 4–7 business days, from $199.' }
     ]
   },
   {
@@ -54,7 +54,7 @@ const specialties = [
     name: 'Neurology',
     tags: ['neurology'],
     intro: "For stroke, Parkinson's, epilepsy and complex neurological diagnosis, Tiantan and Huashan hospitals lead China in neurology, alongside Xijing Hospital in Xi'an and Dongzhimen Hospital's integrated TCM neurology.",
-    priceNote: 'Diagnostic work-up from $150 (MRI); specialist second opinion from $149',
+    priceNote: 'Diagnostic work-up from $150 (MRI); specialist second opinion from $199',
     faq: [
       { q: 'Which hospital is best for neurology in China?', a: 'Tiantan Hospital and Huashan Hospital are China\'s top neurology centers for stroke, epilepsy and movement disorders. Xijing Hospital in Xi\'an is a top-5 neurosurgery and neurology center in the west.' },
       { q: 'Can I get diagnosed in China for a neurological condition?', a: 'Yes. A coordinated MRI starts from about $150 and is often scheduled within 24–48 hours, with a specialist neurology consultation and English report. This is a common first step before committing to treatment.' }
@@ -76,10 +76,10 @@ const specialties = [
     name: 'Pediatrics',
     tags: ['pediatrics', 'childrens-health'],
     intro: "Beijing Children's Hospital is China's #1 pediatrics center, treating complex congenital, cardiac and hematological conditions in children. Shenzhen Maternity & Child Healthcare Hospital is a leading southern counterpart.",
-    priceNote: 'Case-specific; specialist second opinion from $149',
+    priceNote: 'Case-specific; specialist second opinion from $199',
     faq: [
       { q: 'Which is the best children\'s hospital in China?', a: 'Beijing Children\'s Hospital is China\'s #1 pediatrics center and a national referral hub for complex childhood conditions. Shenzhen Maternity & Child Healthcare Hospital is a top alternative in the south.' },
-      { q: 'Can my child get a second opinion from a Chinese specialist?', a: 'Yes. We arrange written specialist second opinions from Grade 3A pediatric consultants — no travel required, delivered in about 4–7 business days, from $149.' }
+      { q: 'Can my child get a second opinion from a Chinese specialist?', a: 'Yes. We arrange written specialist second opinions from Grade 3A pediatric consultants — no travel required, delivered in about 4–7 business days, from $199.' }
     ]
   },
   {
@@ -98,7 +98,7 @@ const specialties = [
     name: 'Traditional Chinese Medicine',
     tags: ['tcm'],
     intro: "Longhua, Dongzhimen and Shuguang are China's leading TCM hospitals, integrating acupuncture and herbal medicine with modern oncology, neurology and fertility care — increasingly sought by international patients as a complement to conventional treatment.",
-    priceNote: 'Consultation and treatment are case-specific; second opinion from $149',
+    priceNote: 'Consultation and treatment are case-specific; second opinion from $199',
     faq: [
       { q: 'Which is the best TCM hospital in China?', a: 'Longhua Hospital and Dongzhimen Hospital are widely ranked among China\'s top TCM hospitals. The First Affiliated Hospital of Guangzhou University of Chinese Medicine is the south\'s leading TCM center.' },
       { q: 'Can TCM be combined with conventional treatment in China?', a: 'Yes. China\'s top TCM hospitals routinely combine acupuncture and herbal medicine with modern oncology, neurology and fertility protocols, and several are JCI-accredited or hold Grade 3A classification with international departments.' }
@@ -109,10 +109,10 @@ const specialties = [
     name: 'ENT (Otolaryngology)',
     tags: ['ent'],
     intro: "Beijing Tongren Hospital is China's #1 ENT center, treating complex ear, nose, throat and head-and-neck cases alongside its top-ranked ophthalmology department.",
-    priceNote: 'Case-specific; specialist second opinion from $149',
+    priceNote: 'Case-specific; specialist second opinion from $199',
     faq: [
       { q: 'Which hospital is best for ENT in China?', a: 'Beijing Tongren Hospital is China\'s #1 ENT and otolaryngology center, with nationally leading head-and-neck and hearing programs.' },
-      { q: 'How do I get an ENT second opinion in China?', a: 'Upload your existing scans and records for a written second opinion from a Grade 3A ENT consultant — delivered in about 4–7 business days, from $149, no travel required.' }
+      { q: 'How do I get an ENT second opinion in China?', a: 'Upload your existing scans and records for a written second opinion from a Grade 3A ENT consultant — delivered in about 4–7 business days, from $199, no travel required.' }
     ]
   },
   {
@@ -120,7 +120,7 @@ const specialties = [
     name: 'Urology & Nephrology',
     tags: ['urology', 'kidney-disease'],
     intro: "Shanghai Changhai Hospital and Nanfang Hospital lead urology and kidney disease care in China, covering prostate surgery, kidney stone treatment and renal disease management.",
-    priceNote: 'Case-specific; start with imaging from $150 or a second opinion from $149',
+    priceNote: 'Case-specific; start with imaging from $150 or a second opinion from $199',
     faq: [
       { q: 'Which hospital is best for urology in China?', a: 'Shanghai Changhai Hospital and Nanfang Hospital in Guangzhou are among China\'s leading urology and nephrology centers, handling prostate, kidney stone and renal disease cases for international patients.' },
       { q: 'Can I get kidney disease evaluated in China?', a: 'Yes. Imaging from $150 and specialist nephrology consultations are available at Grade 3A hospitals, often scheduled within days. A case review helps you decide whether to travel.' }
@@ -153,10 +153,10 @@ const specialties = [
     name: 'Hematology',
     tags: ['hematology'],
     intro: "Peking University People's Hospital is China's leading hematology center, known for bone marrow transplantation and the treatment of leukemia, lymphoma and blood disorders.",
-    priceNote: 'Case-specific; specialist second opinion from $149',
+    priceNote: 'Case-specific; specialist second opinion from $199',
     faq: [
       { q: 'Which hospital is best for blood disorders in China?', a: 'Peking University People\'s Hospital in Beijing is China\'s leading hematology center and a major bone marrow transplantation hub.' },
-      { q: 'Can I get a second opinion on a blood condition from a Chinese hospital?', a: 'Yes. A written second opinion from a Grade 3A hematology consultant is available from $149, delivered in about 4–7 business days without travel.' }
+      { q: 'Can I get a second opinion on a blood condition from a Chinese hospital?', a: 'Yes. A written second opinion from a Grade 3A hematology consultant is available from $199, delivered in about 4–7 business days without travel.' }
     ]
   },
   {
@@ -175,7 +175,7 @@ const specialties = [
     name: 'Infectious Disease',
     tags: ['infectious-disease'],
     intro: "Tangdu Hospital in Xi'an combines a top infectious-disease program with leading thoracic surgery, handling complex and travel-related infections for international patients.",
-    priceNote: 'Case-specific; specialist second opinion from $149',
+    priceNote: 'Case-specific; specialist second opinion from $199',
     faq: [
       { q: 'Which hospital treats infectious disease in China?', a: 'Tangdu Hospital in Xi\'an runs a leading infectious-disease program alongside its #1 thoracic surgery center, and treats complex infections for international patients.' },
       { q: 'Can I get a travel-related infection evaluated in China?', a: 'Yes. Grade 3A hospitals offer infectious-disease consultations and testing, often with fast turnaround. A case review helps you choose the right center.' }
@@ -186,10 +186,10 @@ const specialties = [
     name: 'Thoracic Surgery',
     tags: ['thoracic-surgery'],
     intro: "Tangdu Hospital in Xi'an is China's #1 thoracic surgery center, handling lung, esophageal and chest-wall surgery at very high volumes.",
-    priceNote: 'Case-specific; specialist second opinion from $149',
+    priceNote: 'Case-specific; specialist second opinion from $199',
     faq: [
       { q: 'Which hospital is best for thoracic surgery in China?', a: 'Tangdu Hospital in Xi\'an is ranked #1 in thoracic surgery in China, handling high volumes of lung and esophageal surgery.' },
-      { q: 'How do I get a thoracic surgery second opinion in China?', a: 'Upload your existing CT scans and records for a written second opinion from a Grade 3A thoracic surgery consultant — delivered in about 4–7 business days, from $149.' }
+      { q: 'How do I get a thoracic surgery second opinion in China?', a: 'Upload your existing CT scans and records for a written second opinion from a Grade 3A thoracic surgery consultant — delivered in about 4–7 business days, from $199.' }
     ]
   },
   {

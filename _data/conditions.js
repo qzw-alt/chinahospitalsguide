@@ -125,12 +125,12 @@ const conditions = [
     diagnosis: "Diagnosis uses MRI (often with contrast and advanced sequences), CT and, when needed, biopsy. A coordinated 3.0T MRI can usually be arranged within 24–48 hours.",
     treatment: "Treatment spans microsurgical resection, radiosurgery (Gamma Knife), radiotherapy and, for some tumors, targeted therapy. Awake craniotomy and intraoperative MRI are available at leading centers.",
     typicalCosts: [
-      { procedure: 'Brain tumor surgery', price: 'case-specific', note: 'second opinion from $149' }
+      { procedure: 'Brain tumor surgery', price: 'case-specific', note: 'second opinion from $199' }
     ],
     topHospitals: ['tiantan-hospital', 'huashan-hospital'],
     faq: [
       { q: 'Which hospital is best for brain tumor surgery in China?', a: 'Tiantan Hospital in Beijing is China\'s #1 neurosurgery center and a world leader in brain tumor surgery. Huashan Hospital in Shanghai is #2 nationally and excels in cerebrovascular and functional neurosurgery.' },
-      { q: 'How much does brain tumor surgery cost in China?', a: 'Brain tumor surgery is priced per case based on tumor location, complexity and approach. Start with a written second opinion from $149 to get a realistic plan and cost estimate.' }
+      { q: 'How much does brain tumor surgery cost in China?', a: 'Brain tumor surgery is priced per case based on tumor location, complexity and approach. Start with a written second opinion from $199 to get a realistic plan and cost estimate.' }
     ]
   },
   {
@@ -205,12 +205,12 @@ const conditions = [
     diagnosis: "Diagnosis uses EEG, video-EEG monitoring and high-resolution MRI to localize seizure onset.",
     treatment: "Treatment ranges from medication to epilepsy surgery (resection or VNS/DBS) for drug-resistant cases.",
     typicalCosts: [
-      { procedure: 'Epilepsy surgery', price: 'case-specific', note: 'second opinion from $149' }
+      { procedure: 'Epilepsy surgery', price: 'case-specific', note: 'second opinion from $199' }
     ],
     topHospitals: ['tiantan-hospital', 'huashan-hospital'],
     faq: [
       { q: 'Which hospital is best for epilepsy surgery in China?', a: 'Tiantan Hospital and Huashan Hospital are China\'s leading centers for epilepsy evaluation and surgery.' },
-      { q: 'Can I get a second opinion on epilepsy surgery in China?', a: 'Yes. A written second opinion from a Grade 3A neurosurgery consultant is available from $149, delivered in about 4–7 business days without travel.' }
+      { q: 'Can I get a second opinion on epilepsy surgery in China?', a: 'Yes. A written second opinion from a Grade 3A neurosurgery consultant is available from $199, delivered in about 4–7 business days without travel.' }
     ]
   },
   {
