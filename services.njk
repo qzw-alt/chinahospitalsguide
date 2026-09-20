@@ -136,6 +136,7 @@ pageStyle: |
               }
           }
 schema: |
+  [
   {
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -149,29 +150,30 @@ schema: |
   },
   "dateModified": "2026-05-02",
   "url": "https://chinahospitalsguide.com/services.html"
+  },
+  {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Services",
+      "description": "Services - China Hospitals Guide 2026",
+      "image": "https://chinahospitalsguide.com/og-image.webp",
+      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "publisher": {
+          "@type": "Organization",
+          "name": "China Hospitals Guide",
+          "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" }
+      },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/services.html" }
+  },
+  {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Services" }
+      ]
   }
-  {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Services",
-          "description": "Services - China Hospitals Guide 2026",
-          "image": "https://chinahospitalsguide.com/og-image.webp",
-          "author": { "@type": "Organization", "name": "China Hospitals Guide" },
-          "publisher": {
-              "@type": "Organization",
-              "name": "China Hospitals Guide",
-              "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" }
-          },
-          "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/services.html" }
-      }
-  {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/" },
-              { "@type": "ListItem", "position": 2, "name": "Services" }
-          ]
-      }
+  ]
 ---
 <section class="page-hero">
         <h1>What we help with before you travel</h1>

@@ -175,6 +175,7 @@ pageStyle: |
               to { opacity: 1; transform: translateY(0); }
           }
 schema: |
+  [
   {
   "@context": "https://schema.org",
   "@type": "ContactPage",
@@ -188,29 +189,30 @@ schema: |
   },
   "dateModified": "2026-05-02",
   "url": "https://chinahospitalsguide.com/contact-new.html"
+  },
+  {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Start Your Case Review",
+      "description": "Start Your Case Review - China Hospitals Guide 2026",
+      "image": "https://chinahospitalsguide.com/og-image.webp",
+      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "publisher": {
+          "@type": "Organization",
+          "name": "China Hospitals Guide",
+          "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" }
+      },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/contact-new.html" }
+  },
+  {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Start Your Case Review" }
+      ]
   }
-  {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Start Your Case Review",
-          "description": "Start Your Case Review - China Hospitals Guide 2026",
-          "image": "https://chinahospitalsguide.com/og-image.webp",
-          "author": { "@type": "Organization", "name": "China Hospitals Guide" },
-          "publisher": {
-              "@type": "Organization",
-              "name": "China Hospitals Guide",
-              "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" }
-          },
-          "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/contact-new.html" }
-      }
-  {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/" },
-              { "@type": "ListItem", "position": 2, "name": "Start Your Case Review" }
-          ]
-      }
+  ]
 ---
 <section class="case-hero">
         <h1>Start your case review</h1>

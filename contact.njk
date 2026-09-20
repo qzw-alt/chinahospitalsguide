@@ -99,6 +99,7 @@ pageStyle: |
               }
           }
 schema: |
+  [
   {
   "@context": "https://schema.org",
   "@type": "ContactPage",
@@ -112,29 +113,30 @@ schema: |
   },
   "dateModified": "2026-05-02",
   "url": "https://chinahospitalsguide.com/contact.html"
+  },
+  {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Contact",
+      "description": "Contact - China Hospitals Guide 2026",
+      "image": "https://chinahospitalsguide.com/og-image.webp",
+      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "publisher": {
+          "@type": "Organization",
+          "name": "China Hospitals Guide",
+          "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" }
+      },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/contact.html" }
+  },
+  {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Contact" }
+      ]
   }
-  {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Contact",
-          "description": "Contact - China Hospitals Guide 2026",
-          "image": "https://chinahospitalsguide.com/og-image.webp",
-          "author": { "@type": "Organization", "name": "China Hospitals Guide" },
-          "publisher": {
-              "@type": "Organization",
-              "name": "China Hospitals Guide",
-              "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" }
-          },
-          "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/contact.html" }
-      }
-  {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/" },
-              { "@type": "ListItem", "position": 2, "name": "Contact" }
-          ]
-      }
+  ]
 ---
 <section class="contact-hero">
         <h1>Talk to us in the way that fits your situation</h1>

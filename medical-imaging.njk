@@ -41,6 +41,7 @@ pageStyle: |
       .img-shell { padding: 48px 20px; }
   }
 schema: |
+  [
   {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
@@ -50,7 +51,7 @@ schema: |
     "description": "MRI, CT scan and specialist second opinions at China's Grade 3A hospitals — often within 24-48 hours, with certified English reports and DICOM files.",
     "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/medical-imaging.html" }
-  }
+  },
   {
     "@context": "https://schema.org",
     "@type": "OfferCatalog",
@@ -60,7 +61,7 @@ schema: |
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CT Scan Coordination", "description": "CT of one region at a Grade 3A hospital with bilingual escort, English report and DICOM files." }, "price": "180", "priceCurrency": "USD", "url": "https://chinahospitalsguide.com/medical-imaging.html" },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Specialist Second Opinion", "description": "Written review of your existing scans by a Grade 3A hospital consultant. No travel required." }, "price": "149", "priceCurrency": "USD", "url": "https://chinahospitalsguide.com/medical-imaging.html" }
     ]
-  }
+  },
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -71,6 +72,7 @@ schema: |
       { "@type": "Question", "name": "How much does an MRI cost in China vs the US or UK?", "acceptedAnswer": { "@type": "Answer", "text": "A coordinated MRI at a Chinese Grade 3A hospital starts from about $150 (hospital fee plus coordination). In the US, a self-pay MRI often runs $1,200-3,000, and in the UK private scans typically run £350-750." } }
     ]
   }
+  ]
 ---
 <section class="img-hero">
     <h1>Skip the Months-Long Wait.<br>Get Scanned in Days.</h1>
