@@ -124,3 +124,15 @@ reports/
 # Patient records and unpublished drafts — PHI, must never be committed or published
 patients/
 drafts/
+
+# Internal ops — pricing strategy, keyword DB, outreach templates, tool state
+planning/
+references/
+templates/
+internal-research-notes/
+figma-friends-circle/
+.claude/
+.clawhub/
+.openclaw/
+BLOG-PUBLISHING-SOP.md
+*.bak
