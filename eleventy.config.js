@@ -87,6 +87,13 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.ignores.add("internal-research-notes/");
   eleventyConfig.ignores.add("scripts/");
 
+  // Patient records and drafts are never site content. Eleventy's default
+  // useGitIgnore already excludes gitignored directories, but that is the only
+  // thing between a patients/ tree and the live site — pin it here too so
+  // dropping the .gitignore entry can't silently publish PHI.
+  eleventyConfig.ignores.add("patients/");
+  eleventyConfig.ignores.add("drafts/");
+
   // HTML files without frontmatter are auto-passthrough-copied (not skipped)
   // 2026-07-26: news/ and treatments/ deleted (CTR destruction, duplicate content).
   // stories/ and zh/ remain as directory passthrough.

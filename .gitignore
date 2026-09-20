@@ -121,3 +121,6 @@ data/
 config/
 # Customer reports (generated)
 reports/
+# Patient records and unpublished drafts — PHI, must never be committed or published
+patients/
+drafts/
