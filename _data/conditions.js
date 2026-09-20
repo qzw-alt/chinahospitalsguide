@@ -233,16 +233,59 @@ const conditions = [
     slug: 'lasik',
     name: 'LASIK & Vision Correction',
     category: 'ophthalmology',
-    overview: "China's top eye centers perform among the world's highest LASIK volumes. Beijing Tongren Hospital is China's #1 ophthalmology hospital, and Zhongshan Ophthalmic Center performs 20,000+ refractive surgeries a year.",
+    overview: "China's top eye centres perform among the world's highest volumes of laser vision correction. Zhongshan Ophthalmic Center in Guangzhou ranks #1 nationally for ophthalmology in the Fudan ranking and performs 20,000+ refractive surgeries a year, with Beijing Tongren Hospital (#2) leading in the north.",
+    quickAnswer: "LASIK in China typically costs $1,100–$1,800 per eye — about $2,200–$3,600 for both eyes, roughly half of US pricing. Quotes in China are always given per eye, so compare like with like when you read a price. Zhongshan Ophthalmic Center in Guangzhou ranks #1 in China for ophthalmology and performs 20,000+ refractive surgeries a year; Beijing Tongren Hospital ranks #2. Surgery is a same-day outpatient procedure, and a typical trip covers evaluation, surgery and a first follow-up in 5–7 days.",
+    candidates: {
+      good: [
+        'Age 18 or over with a stable prescription — a change of less than 0.50D in the past 12 months',
+        'Myopia roughly -1.00D to -12.00D, hyperopia +1.00D to +6.00D, or astigmatism up to ±6.00D',
+        'Corneal thickness adequate for the planned procedure — most centres look for 480–500μm or more',
+        'No active eye disease, corneal scarring or severe dry eye',
+        'Able to stay in China for 5–7 days and attend a first follow-up before flying home'
+      ],
+      notIdeal: [
+        'Under 18, or a prescription that is still changing',
+        'Very high myopia or thin corneas — ICL or another approach is usually assessed instead',
+        'Severe dry eye, active eye infection or corneal scarring',
+        'Pregnant or breastfeeding at the time of surgery',
+        'Unable to avoid swimming, contact sports or eye rubbing in the first weeks of recovery'
+      ]
+    },
     diagnosis: "Diagnosis includes corneal topography, pachymetry and refraction to confirm candidacy.",
     treatment: "Treatment includes LASIK, SMILE and other laser vision correction techniques, typically as a same-day outpatient procedure.",
     typicalCosts: [
-      { procedure: 'LASIK (both eyes)', price: '$1,200–$2,800', note: 'vs $4,000+ in the US' }
+      { procedure: 'LASIK (per eye)', price: '$1,100–$1,800', note: 'both eyes typically $2,200–$3,600' },
+      { procedure: 'SMILE (per eye)', price: '$2,200–$2,800', note: 'no corneal flap; usually priced above LASIK' },
+      { procedure: 'PRK (per eye)', price: '$950–$1,300', note: 'surface ablation; preferred for thin corneas' }
     ],
-    topHospitals: ['beijing-tongren-hospital', 'aier-eye-hospital', 'tianjin-eye-hospital', 'zhongshan-sixth-hospital'],
+    timeline: [
+      { step: 'Arrival and assessment', duration: 'Day 1', detail: 'Hotel check-in, initial consultation and the full scan set — manifest refraction, corneal topography and tomography, pachymetry, pupil measurement, dry-eye assessment and a dilated fundus exam.' },
+      { step: 'Surgeon evaluation and consent', duration: 'Day 2–3', detail: 'The surgeon reviews your scans, confirms candidacy, agrees which technique suits your eyes, and takes surgical consent.' },
+      { step: 'Surgery', duration: 'Day 2–3', detail: 'Both eyes are typically treated in one session as a same-day outpatient procedure under topical anaesthetic drops. No general anaesthetic and no overnight hospital stay.' },
+      { step: 'First follow-up and travel clearance', duration: 'Day 4', detail: 'The surgeon checks flap or lenticule position and the corneal surface. Most surgeons prefer 2–3 days of observation before you fly.' },
+      { step: 'Early recovery', duration: 'Days 2–7', detail: 'Antibiotic and anti-inflammatory drops, sunglasses outdoors. No eye make-up, swimming, eye rubbing or contact sports.' },
+      { step: 'Return to functional vision', duration: 'Weeks 2–4', detail: 'Most patients reach functional vision for driving and work. Drop frequency is gradually reduced and dry eye is monitored.' },
+      { step: 'Stabilisation', duration: 'Months 3–6', detail: 'Vision stabilises and the final prescription is confirmed. Any enhancement is evaluated, and care is handed back to your own ophthalmologist at home.' }
+    ],
+    topHospitals: ['zhongshan-ophthalmic-center', 'beijing-tongren-hospital', 'aier-eye-hospital', 'tianjin-eye-hospital'],
+    priceAnchor: '$1,100–$1,800 per eye',
+    // Per-eye ranges, from the named-hospital table published in /blog/lasik-smile-surgery-china.html.
+    hospitalPrices: {
+      note: 'Indicative ranges for international self-pay patients, shown per eye, including standard pre-operative evaluation and initial follow-up. Surgeon seniority, prescription complexity and laser platform affect the final quote — always request a written itemised quote before committing.',
+      columns: ['LASIK (per eye)', 'SMILE (per eye)', 'PRK (per eye)'],
+      rows: [
+        { hospital_id: 'zhongshan-ophthalmic-center', values: ['$1,100–$1,500', '$2,150–$2,700', '$900–$1,300'] },
+        { hospital_id: 'beijing-tongren-hospital', values: ['$1,400–$1,800', '$2,500–$3,000', '$1,100–$1,500'] },
+        { hospital_id: 'aier-eye-hospital', values: ['$1,100–$1,500', '$2,200–$2,800', '$950–$1,300'] }
+      ]
+    },
     faq: [
-      { q: 'How much does LASIK cost in China?', a: 'LASIK typically runs $1,200–$2,800 for both eyes in China, versus $4,000+ in the US. Price depends on the hospital and laser platform.' },
-      { q: 'Which hospital is best for LASIK in China?', a: 'Beijing Tongren Hospital is China\'s #1 ophthalmology hospital. Zhongshan Ophthalmic Center in Guangzhou performs 20,000+ refractive surgeries a year.' }
+      { q: 'How much does LASIK cost in China?', a: 'Quotes in China are per eye. LASIK typically runs $1,100–$1,800 per eye — about $2,200–$3,600 for both eyes — versus $4,000+ for both eyes in the US. SMILE generally costs more at $2,200–$2,800 per eye, and PRK less at $950–$1,300 per eye. The final quote depends on the hospital, surgeon seniority and the laser platform.' },
+      { q: 'Which hospital is best for LASIK in China?', a: 'Zhongshan Ophthalmic Center, Sun Yat-sen University in Guangzhou ranks #1 in China for ophthalmology in the Fudan Hospital Specialty Reputation Ranking and performs 20,000+ refractive surgeries a year. Beijing Tongren Hospital ranks #2 and is the leading option in the north.' },
+      { q: 'How long do I need to stay in China for LASIK?', a: 'Plan for 5–7 days in a single trip: assessment and scans on day 1, surgery on day 2–3, and a first follow-up with travel clearance on day 4. Flying within 24 hours of surgery is discouraged, and most surgeons prefer 2–3 days of observation first.' },
+      { q: 'Am I a suitable candidate for LASIK?', a: 'Most Chinese eye hospitals look for age 18 or over with a prescription stable for 12 months, myopia of roughly -1.00D to -12.00D, adequate corneal thickness (typically 480–500μm or more), and no active eye disease or severe dry eye. Candidacy is confirmed by a pre-operative assessment that takes 2–3 hours.' },
+      { q: 'Can I fly home after LASIK in China?', a: 'Yes, once your surgeon clears you. Flying within 24 hours of the procedure is generally discouraged — most surgeons prefer 2–3 days of observation and a first follow-up before you travel.' },
+      { q: 'What is the difference between LASIK, SMILE and PRK?', a: 'LASIK creates a corneal flap with a femtosecond laser and reshapes the cornea underneath; SMILE removes a thin lenticule through a 2–4mm incision, which means no flap and less dry eye; PRK is surface ablation with no flap at all, preferred for thin corneas. Your corneal thickness, prescription and dry-eye status decide which is suitable.' }
     ]
   },
   {
@@ -255,7 +298,7 @@ const conditions = [
     typicalCosts: [
       { procedure: 'Cataract surgery', price: '$800–$1,500', note: 'per eye; premium IOLs more' }
     ],
-    topHospitals: ['beijing-tongren-hospital', 'zhongshan-sixth-hospital', 'tianjin-eye-hospital'],
+    topHospitals: ['zhongshan-ophthalmic-center', 'beijing-tongren-hospital', 'tianjin-eye-hospital'],
     faq: [
       { q: 'How much does cataract surgery cost in China?', a: 'Cataract surgery typically runs $800–$1,500 per eye in China, with premium lenses costing more.' },
       { q: 'Which hospital is best for cataract surgery in China?', a: 'Beijing Tongren Hospital and Zhongshan Ophthalmic Center in Guangzhou are top cataract centers, with Tianjin Eye Hospital a strong northern option.' }
@@ -402,15 +445,32 @@ conditions.forEach(function (c) {
   // obvious commercial intent and the price is what earns the click; the plain
   // "Top Hospitals & Prices" suffix said nothing. Three conditions quote
   // "case-specific" rather than a number — leave the curated seoTitle alone there.
+  //
+  // priceAnchor exists because Chinese ophthalmology quotes per eye. A bare range in
+  // a title tag reads as "both eyes", which halves the apparent price and sets the
+  // patient up to feel misled at the hospital. Conditions quoted per eye must say so.
   var firstPrice = (c.typicalCosts && c.typicalCosts[0] && c.typicalCosts[0].price) || '';
   var hasPrice = /\d/.test(firstPrice);
+  var anchor = c.priceAnchor || firstPrice;
   var base = c.seoTitle;
-  if (hasPrice && (base + ': ' + firstPrice).length > 62) base = base.replace(/\s+2026$/, '');
-  c.titleTag = hasPrice ? (base + ': ' + firstPrice) : base;
+  if (hasPrice && (base + ': ' + anchor).length > 62) base = base.replace(/\s+2026$/, '');
+  c.titleTag = hasPrice ? (base + ': ' + anchor) : base;
 
   c.metaDesc = hasPrice
-    ? c.name + ' in China from ' + firstPrice + ' at verified Grade 3A hospitals. Compare top hospitals and get a free case review.'
+    ? c.name + ' in China from ' + anchor + ' at verified Grade 3A hospitals. Compare top hospitals and get a free case review.'
     : c.name + ' in China: compare Grade 3A hospitals, treatment options and costs. Free case review for international patients.';
+
+  // Optional per-hospital comparison table. Shape: { columns: [...], rows: [{ hospital_id, values: [...] }] }
+  // Rows whose hospital is not in the directory are dropped rather than rendered without a link.
+  if (c.hospitalPrices && c.hospitalPrices.rows) {
+    c.hospitalPrices = {
+      note: c.hospitalPrices.note,
+      columns: c.hospitalPrices.columns,
+      rows: c.hospitalPrices.rows.map(function (r) {
+        return { hospital: byId[r.hospital_id], values: r.values };
+      }).filter(function (r) { return r.hospital; })
+    };
+  }
 });
 
 module.exports = conditions;

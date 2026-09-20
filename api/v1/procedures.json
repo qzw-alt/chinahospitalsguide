@@ -343,15 +343,15 @@
           "last_verified": "2026-09-18"
         },
         {
-          "hospital_id": "zhongshan-sixth-hospital",
+          "hospital_id": "zhongshan-ophthalmic-center",
           "department": "Ophthalmology / Refractive Surgery",
           "price_range_usd": {
             "low": 1200,
             "high": 2800
           },
-          "notes": "Zhongshan Ophthalmic Center — 20,000+ refractive surgeries per year",
+          "notes": "China's #1 ophthalmology center (Fudan ranking); 20,000+ refractive surgeries per year",
           "source": "Published 2026 LASIK cost guide",
-          "last_verified": "2026-09-18"
+          "last_verified": "2026-09-20"
         },
         {
           "hospital_id": "tianjin-eye-hospital",
@@ -391,15 +391,15 @@
           "last_verified": "2026-09-18"
         },
         {
-          "hospital_id": "zhongshan-sixth-hospital",
+          "hospital_id": "zhongshan-ophthalmic-center",
           "department": "Ophthalmology",
           "price_range_usd": {
             "low": 800,
             "high": 1500
           },
-          "notes": "High-volume cataract center",
+          "notes": "High-volume cataract center; China's #1 ophthalmology center (Fudan ranking)",
           "source": "Published 2026 cost comparison",
-          "last_verified": "2026-09-18"
+          "last_verified": "2026-09-20"
         },
         {
           "hospital_id": "tianjin-eye-hospital",

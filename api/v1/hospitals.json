@@ -1531,7 +1531,7 @@
         "ent",
         "cardiology"
       ],
-      "rank": "#1 Ophthalmology in China",
+      "rank": "#2 Ophthalmology in China (Fudan ranking)",
       "phone": "010-58266699",
       "website": "http://www.trhosp.com.cn",
       "international": true,
@@ -1554,11 +1554,56 @@
         ],
         "last_verified": "2026-04-06",
         "notes": [
-          "#1 ophthalmology ranking widely documented",
+          "Ophthalmology rank corrected to #2 on 2026-09-20 against the Fudan Hospital Specialty Reputation Ranking (2022 edition); this record's other fields were not re-checked and the verified date is unchanged",
           "ENT department also nationally recognized"
         ]
       },
       "address": "北京市东城区东交民巷1号（西区）",
+      "grade_3a": true
+    },
+    {
+      "id": "zhongshan-ophthalmic-center",
+      "name": "Zhongshan Ophthalmic Center, Sun Yat-sen University",
+      "name_zh": "中山大学中山眼科中心",
+      "city": "Guangzhou",
+      "district": "Yuexiu",
+      "airport_info": "45-60min from Guangzhou Baiyun International Airport",
+      "tags": [
+        "ophthalmology",
+        "lasik",
+        "cataract"
+      ],
+      "rank": "#1 Ophthalmology in China (Fudan ranking)",
+      "phone": "020-66607666",
+      "website": "http://www.gzzoc.org.cn",
+      "international": true,
+      "jci": false,
+      "trust": {
+        "score": 0.88,
+        "level": "high",
+        "verified_fields": [
+          "name",
+          "city",
+          "district",
+          "rank",
+          "address",
+          "phone",
+          "website"
+        ],
+        "data_source": "dual_source",
+        "cross_validated": [
+          "official_website",
+          "public_ranking"
+        ],
+        "last_verified": "2026-09-20",
+        "notes": [
+          "Ranked #1 in ophthalmology in the Fudan Hospital Specialty Reputation Ranking (2022 edition)",
+          "Phone and both campus addresses confirmed on the hospital's own patient guide page",
+          "Runs two campuses: Yuexiu (先烈南路54号) and Zhujiang New Town; appointment-only for outpatients",
+          "JCI status not verified — blank does not mean the hospital lacks accreditation"
+        ]
+      },
+      "address": "广州市越秀区先烈南路54号（区庄院区）",
       "grade_3a": true
     },
     {

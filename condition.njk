@@ -39,6 +39,36 @@ pageStyle: |
   .cd-cost .proc { font-weight: 600; color: #1e3c72; flex: 1 1 220px; }
   .cd-cost .price { color: #2e7d32; font-weight: 700; white-space: nowrap; }
   .cd-cost .note { color: #8893a0; font-size: .85rem; flex: 1 1 100%; }
+  .cd-quick { background: linear-gradient(135deg, #eef4fb 0%, #e6eefb 100%); border-left: 4px solid #2a5298; border-radius: 14px; padding: 22px 26px; margin-bottom: 20px; }
+  .cd-quick h2 { color: #1e3c72; font-size: .82rem; margin: 0 0 10px; text-transform: uppercase; letter-spacing: .06em; }
+  .cd-quick p { color: #2b3a52; line-height: 1.75; margin: 0; font-size: 1rem; }
+  .cd-cand { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .cd-cand h3 { color: #2a5298; font-size: .95rem; margin: 0 0 10px; }
+  .cd-cand ul { margin: 0; padding-left: 20px; }
+  .cd-cand li { color: #4a5568; line-height: 1.7; margin-bottom: 7px; font-size: .96rem; }
+  .cd-cand li:last-child { margin-bottom: 0; }
+  .cd-tl { list-style: none; margin: 4px 0 0; padding: 0; counter-reset: step; }
+  .cd-tl li { position: relative; padding: 0 0 20px 52px; counter-increment: step; }
+  .cd-tl li:last-child { padding-bottom: 0; }
+  .cd-tl li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%; background: #1e3c72; color: #fff; display: flex; align-items: center; justify-content: center; font-size: .78rem; font-weight: 700; }
+  .cd-tl .tstep { font-weight: 700; color: #1e3c72; font-size: 1rem; }
+  .cd-tl .tdur { display: inline-block; margin-left: 8px; background: #eef4fb; color: #2a5298; border-radius: 999px; padding: 2px 10px; font-size: .78rem; font-weight: 600; }
+  .cd-tl .tdetail { color: #4a5568; line-height: 1.7; margin-top: 5px; font-size: .95rem; }
+  .cd-hp-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .cd-hp { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 560px; }
+  .cd-hp th { text-align: left; color: #1e3c72; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; padding: 10px 12px; border-bottom: 2px solid #dbe4f0; white-space: nowrap; }
+  .cd-hp td { padding: 12px; border-bottom: 1px solid #edf1f7; color: #4a5568; vertical-align: top; }
+  .cd-hp tbody tr:last-child td { border-bottom: 0; }
+  .cd-hp td a { color: #2a5298; font-weight: 600; text-decoration: none; }
+  .cd-hp td a:hover { text-decoration: underline; }
+  .cd-hp .hpv { color: #2e7d32; font-weight: 600; white-space: nowrap; }
+  .cd-hp-note { font-size: .8rem; color: #8893a0; margin: 14px 0 0; line-height: 1.6; }
+  @media (max-width: 700px) {
+      .cd-hp { min-width: 440px; font-size: .86rem; }
+      .cd-hp th, .cd-hp td { padding: 9px 8px; }
+      .cd-hp th { font-size: .72rem; }
+  }
+  @media (max-width: 700px) { .cd-cand { grid-template-columns: 1fr; } }
   .sp-faq { max-width: 860px; margin: 0 auto; }
   .sp-faq-item { background: #fff; border-radius: 16px; padding: 24px 26px; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin-bottom: 16px; }
   .sp-faq-item h3 { color: #1e3c72; font-size: 1.05rem; margin-bottom: 10px; }
@@ -66,6 +96,9 @@ pageStyle: |
       "url": {{ ("https://chinahospitalsguide.com/conditions/" + condition.slug + "/") | dump | safe }},
       "headline": {{ (condition.name + " Treatment in China 2026") | dump | safe }},
       "description": {{ condition.overview | dump | safe }},
+      {%- if condition.quickAnswer %}
+      "abstract": {{ condition.quickAnswer | dump | safe }},
+      {%- endif %}
       "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": {{ ("https://chinahospitalsguide.com/conditions/" + condition.slug + "/") | dump | safe }} },
       "about": { "@type": "MedicalCondition", "name": {{ condition.name | dump | safe }} }
@@ -124,6 +157,37 @@ pageStyle: |
 <div class="sp-crumb"><a href="/">Home</a> › <a href="/hospitals.html">Hospitals</a> › <a href="/conditions/{{ condition.slug }}/">{{ condition.name }}</a></div>
 
 <main class="sp-shell">
+    {% if condition.quickAnswer %}
+    <section class="cd-quick">
+        <h2>Quick answer</h2>
+        <p>{{ condition.quickAnswer }}</p>
+    </section>
+    {% endif %}
+
+    {% if condition.candidates %}
+    <section class="cd-sec">
+        <h2>Who this is for</h2>
+        <div class="cd-cand">
+            {% if condition.candidates.good %}
+            <div>
+                <h3>Typically a good fit if</h3>
+                <ul>
+                    {% for item in condition.candidates.good %}<li>{{ item }}</li>{% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+            {% if condition.candidates.notIdeal %}
+            <div>
+                <h3>May not be suitable if</h3>
+                <ul>
+                    {% for item in condition.candidates.notIdeal %}<li>{{ item }}</li>{% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+        </div>
+    </section>
+    {% endif %}
+
     <section class="cd-sec">
         <h2>Diagnosis</h2>
         <p>{{ condition.diagnosis }}</p>
@@ -133,6 +197,20 @@ pageStyle: |
         <h2>Treatment Options</h2>
         <p>{{ condition.treatment }}</p>
     </section>
+
+    {% if condition.timeline %}
+    <section class="cd-sec">
+        <h2>What the Treatment Involves</h2>
+        <ol class="cd-tl">
+            {% for t in condition.timeline %}
+            <li>
+                <span class="tstep">{{ t.step }}</span>{% if t.duration %}<span class="tdur">{{ t.duration }}</span>{% endif %}
+                <div class="tdetail">{{ t.detail }}</div>
+            </li>
+            {% endfor %}
+        </ol>
+    </section>
+    {% endif %}
 
     {% if condition.typicalCosts.length %}
     <section class="cd-sec">
@@ -145,6 +223,31 @@ pageStyle: |
         </div>
         {% endfor %}
         <p style="font-size:.8rem;color:#8893a0;margin:12px 0 0;">Prices are reference ranges; final quotes come from the hospital after case review.</p>
+    </section>
+    {% endif %}
+
+    {% if condition.hospitalPrices and condition.hospitalPrices.rows.length %}
+    <section class="cd-sec">
+        <h2>What Each Hospital Charges</h2>
+        <div class="cd-hp-wrap">
+            <table class="cd-hp">
+                <thead>
+                    <tr>
+                        <th>Hospital</th>
+                        {% for col in condition.hospitalPrices.columns %}<th>{{ col }}</th>{% endfor %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in condition.hospitalPrices.rows %}
+                    <tr>
+                        <td><a href="/hospitals/{{ r.hospital.id }}/">{{ r.hospital.name }}</a></td>
+                        {% for v in r.values %}<td class="hpv">{{ v }}</td>{% endfor %}
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <p class="cd-hp-note">{{ condition.hospitalPrices.note or "Indicative ranges for international self-pay patients. The final quote depends on your case and hospital — always request a written itemised quote before committing." }}</p>
     </section>
     {% endif %}
 
