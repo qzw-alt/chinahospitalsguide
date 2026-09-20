@@ -40,7 +40,18 @@ pageStyle: |
           }
           .why-this-exists p { margin-bottom: 14px; }
           .why-this-exists p:last-child { margin-bottom: 0; }
-          .why-this-exists .highlight { color: var(--primary); font-weight: 600; }
+          /* The global .highlight is a block-level callout (15px padding, left border,
+             20px margin). Painted on an inline <span> that padding makes a band twice
+             the line height, which collides with the lines above and below it. Re-scope
+             it to an inline chip here. */
+          .why-this-exists .highlight {
+              color: var(--primary);
+              font-weight: 600;
+              background: #e3f2fd;
+              padding: 1px 7px;
+              border-left: 0;
+              border-radius: 3px;
+          }
           .why-this-exists .tagline { font-weight: 700; font-size: 1.1rem; color: #1e3c72; margin-bottom: 20px; }
           .pricing-shell,
           .pricing-band {
