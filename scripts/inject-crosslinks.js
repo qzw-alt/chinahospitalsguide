@@ -279,6 +279,35 @@ function pillarLinkHTML(slug) {
   return `\n<li><a href="${PILLAR_HREF}" style="font-weight:700;color:#1e3c72">📖 ${anchor}</a></li>`;
 }
 
+// ── Deep visa guide: every article, treatment and condition page links to it ──
+// That cluster ("china medical visa", Bangladesh-dominant) has real search demand
+// and the site had zero visibility in it. Anchors rotate by slug so ~250 inbound
+// links don't all match verbatim.
+const VISA_SLUG = 'china-medical-visa-guide-2026';
+const VISA_HREF = `/blog/${VISA_SLUG}.html`;
+const VISA_ANCHORS = [
+  'Which Visa Do You Need for Treatment in China?',
+  'China Visa for Treatment: M, S2 and Visa-Free Explained',
+  'Visa for Hospital Treatment in China — Requirements, Fees & Documents',
+  'China Medical Visa Guide: What the Consulate Will Ask For',
+];
+
+function visaLinkHTML(slug) {
+  let h = 0;
+  for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) >>> 0;
+  const anchor = VISA_ANCHORS[h % VISA_ANCHORS.length];
+  return `\n<li><a href="${VISA_HREF}">🛂 ${anchor}</a></li>`;
+}
+
+// Don't add a second link where the page already links to the guide in its body.
+function hasVisaLink(filePath) {
+  try {
+    return fs.readFileSync(filePath, 'utf8').includes(VISA_SLUG);
+  } catch {
+    return false;
+  }
+}
+
 // ── Helpers ──
 
 function getTitle(filePath) {
@@ -417,6 +446,7 @@ function processBlog(slug) {
     const link = makeConditionLinkHTML(cond);
     if (link) items.push(link);
   }
+  if (!hasVisaLink(fp)) items.push(visaLinkHTML(slug));
 
   const ok = injectRelatedBlock(fp, items.join(''));
   if (ok) console.log(`Crosslinks: /blog/${slug} → ${items.length} related links`);
@@ -426,20 +456,22 @@ function processTreatment(name) {
   const fp = path.join('_site', name);
   if (!fs.existsSync(fp)) return;
   const blogs = treatmentToBlogs[name];
-  if (!blogs || !blogs.length) return;
-  const items = pillarLinkHTML(name) + blogs.map((b) => makeRelatedLinkHTML(b, blogDir)).join('');
+  const visa = hasVisaLink(fp) ? '' : visaLinkHTML(name);
+  if ((!blogs || !blogs.length) && !visa) return;
+  const items = pillarLinkHTML(name) + (blogs || []).map((b) => makeRelatedLinkHTML(b, blogDir)).join('') + visa;
   const ok = injectRelatedBlock(fp, items);
-  if (ok) console.log(`Crosslinks: /${name} → ${blogs.length} related links`);
+  if (ok) console.log(`Crosslinks: /${name} → ${(blogs || []).length} related links`);
 }
 
 function processCondition(slug) {
   const fp = path.join('_site', 'conditions', slug, 'index.html');
   if (!fs.existsSync(fp)) return;
   const blogs = conditionToBlogs[slug];
-  if (!blogs || !blogs.length) return;
-  const items = pillarLinkHTML(slug) + blogs.slice(0, 6).map((b) => makeRelatedLinkHTML(b, blogDir)).join('');
+  const visa = hasVisaLink(fp) ? '' : visaLinkHTML(slug);
+  if ((!blogs || !blogs.length) && !visa) return;
+  const items = pillarLinkHTML(slug) + (blogs || []).slice(0, 6).map((b) => makeRelatedLinkHTML(b, blogDir)).join('') + visa;
   const ok = injectRelatedBlock(fp, items);
-  if (ok) console.log(`Crosslinks: /conditions/${slug}/ → ${Math.min(blogs.length, 6)} related links`);
+  if (ok) console.log(`Crosslinks: /conditions/${slug}/ → ${Math.min((blogs || []).length, 6)} related links`);
 }
 
 // ── Entry point ──
