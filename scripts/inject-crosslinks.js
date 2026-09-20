@@ -165,6 +165,103 @@ const treatmentNames = {
   'car-t-therapy.html': 'CAR-T Cell Therapy in China',
 };
 
+// ── Condition pages (/conditions/<slug>/) ──
+// These are the conversion-optimized money pages (price ranges, hospital lists,
+// FAQ, "Start Free Case Review" CTA). They currently form a closed cluster: their
+// only inbound links come from each other and the /conditions/ hub, which is why
+// Google gives them almost no visibility. Ranking blog articles get weight — this
+// routes it into the money pages.
+const conditionsData = require('../_data/conditions.js');
+const conditionInfo = {};
+for (const c of conditionsData) {
+  conditionInfo[c.slug] = {
+    name: c.name,
+    price: (c.typicalCosts && c.typicalCosts[0] && c.typicalCosts[0].price) || '',
+  };
+}
+
+// Blog slug → condition slug. Only map where the blog is genuinely about that
+// condition; unmatched blogs simply get no condition link.
+const blogToConditions = {
+  // Eye
+  'lasik-eye-surgery-china-2026': 'lasik',
+  'lasik-smile-surgery-china': 'lasik',
+  'cataract-surgery-china': 'cataract',
+  'ophthalmology-china-volume-expertise': 'cataract',
+  // Orthopedic
+  'knee-replacement-surgery-china-2026': 'knee-replacement',
+  'knee-replacement-cost-china': 'knee-replacement',
+  'orthopedic-surgery-china-2026': 'knee-replacement',
+  'china-orthopedic-hospital-rankings-2026': 'knee-replacement',
+  'fuzhou-orthopedic-hospital-rankings-2026': 'knee-replacement',
+  '3d-printed-implants-china': 'knee-replacement',
+  '2026-08-13-chinese-3d-printed-pelvic-implant-lahore-pakistan': 'knee-replacement',
+  'hip-replacement-cost-china': 'hip-replacement',
+  'spine-surgery-cost-china': 'spine-surgery',
+  // Cancer
+  'cancer-treatment-china-2026': 'lung-cancer',
+  'cancer-treatment-cost-china': 'lung-cancer',
+  'best-cancer-hospitals-china-2026': 'lung-cancer',
+  'lung-cancer-treatment-china-2026': 'lung-cancer',
+  'proton-therapy-china-2026': 'lung-cancer',
+  '2026-08-06-ivonescimab-egfr-lung-cancer-fda-decision-november-2026': 'lung-cancer',
+  '2026-09-03-foreigners-china-cancer-treatment-medical-tourism': 'lung-cancer',
+  'liver-treatment-china': 'liver-cancer',
+  'hepatobiliary-surgery-china-wu-mengchao': 'liver-cancer',
+  '2026-08-10-tinengotinib-bile-duct-cancer-fgfr2-resistance-china': 'liver-cancer',
+  '2026-08-09-leads-biolabs-opamtistomig-mss-crc-ind-china': 'colorectal-cancer',
+  'cervical-cancer-treatment-china-2026': 'cervical-cancer',
+  // Heart
+  'heart-failure-treatment-china-2026': 'heart-failure',
+  // Neuro
+  'deep-brain-stimulation-china-2026': 'parkinsons-disease',
+  'epilepsy-treatment-china': 'epilepsy',
+  'neurosurgery-brain-tumor-china-2026': 'brain-tumor',
+  // Cardiac
+  'cardiac-bypass-surgery-china-2026': 'coronary-artery-disease',
+  'heart-surgery-cost-china': 'coronary-artery-disease',
+  'best-cardiac-surgery-hospitals-china-2026': 'coronary-artery-disease',
+  'china-vs-singapore-heart-surgery-cost': 'coronary-artery-disease',
+  // CAR-T
+  'car-t-therapy-china-2026': 'car-t-therapy',
+  'car-t-therapy-hospitals-china-2026': 'car-t-therapy',
+  'car-t-clinical-trials-china-2026': 'car-t-therapy',
+  'car-t-cost-china-2026': 'car-t-therapy',
+  'car-t-lymphoma-china-cost': 'car-t-therapy',
+  'car-t-multiple-myeloma-china': 'car-t-therapy',
+  'car-t-indonesia-vietnam-china': 'car-t-therapy',
+  'solid-tumor-car-t-china': 'car-t-therapy',
+  '2026-08-07-in-vivo-car-t-liver-cancer-cellorigin-walvax-gpc3': 'car-t-therapy',
+  '2026-08-17-gastric-cancer-car-t-satri-cel-china': 'car-t-therapy',
+  '2026-08-31-solid-tumor-car-t-first-international-patient-china': 'car-t-therapy',
+  // Fertility
+  'ivf-cost-china-2026': 'ivf',
+  'ivf-fertility-treatment-china-2026': 'ivf',
+  'ivf-fertility-treatment-china': 'ivf',
+  'ivf-china-2026-complete-guide': 'ivf',
+  'giving-birth-china-american-parents': 'ivf',
+  'endometriosis-surgery-china-2026': 'ivf',
+  // Dental
+  'dental-implants-china': 'dental-implants',
+  'dental-tourism-china-2026': 'dental-implants',
+  'dental-tourism-china-guide': 'dental-implants',
+  'all-on-four-dental-implants-china': 'dental-implants',
+};
+
+function makeConditionLinkHTML(slug) {
+  const info = conditionInfo[slug];
+  if (!info) return '';
+  if (!fs.existsSync(path.join('_site', 'conditions', slug, 'index.html'))) return '';
+  const price = info.price ? ` — ${info.price}` : '';
+  return `\n<li><a href="/conditions/${slug}/">🩺 ${info.name} in China${price}</a></li>`;
+}
+
+// Invert the map so each condition page links back to the articles about it.
+const conditionToBlogs = {};
+for (const [blog, cond] of Object.entries(blogToConditions)) {
+  (conditionToBlogs[cond] = conditionToBlogs[cond] || []).push(blog);
+}
+
 // ── Pillar page: every article links up to the "start here" guide ──
 // Anchor text is rotated by slug so ~100 inbound links don't all match verbatim.
 const PILLAR_HREF = '/medical-tourism-guide.html';
@@ -315,6 +412,11 @@ function processBlog(slug) {
   }
   const treat = blogToTreatments[slug];
   if (treat) items.push(makeTreatmentLinkHTML(treat));
+  const cond = blogToConditions[slug];
+  if (cond) {
+    const link = makeConditionLinkHTML(cond);
+    if (link) items.push(link);
+  }
 
   const ok = injectRelatedBlock(fp, items.join(''));
   if (ok) console.log(`Crosslinks: /blog/${slug} → ${items.length} related links`);
@@ -330,6 +432,16 @@ function processTreatment(name) {
   if (ok) console.log(`Crosslinks: /${name} → ${blogs.length} related links`);
 }
 
+function processCondition(slug) {
+  const fp = path.join('_site', 'conditions', slug, 'index.html');
+  if (!fs.existsSync(fp)) return;
+  const blogs = conditionToBlogs[slug];
+  if (!blogs || !blogs.length) return;
+  const items = pillarLinkHTML(slug) + blogs.slice(0, 6).map((b) => makeRelatedLinkHTML(b, blogDir)).join('');
+  const ok = injectRelatedBlock(fp, items);
+  if (ok) console.log(`Crosslinks: /conditions/${slug}/ → ${Math.min(blogs.length, 6)} related links`);
+}
+
 // ── Entry point ──
 
 if (!fs.existsSync('_site')) {
@@ -339,5 +451,6 @@ if (!fs.existsSync('_site')) {
 
 for (const slug of new Set(collectBlogSlugs())) processBlog(slug);
 for (const name of Object.keys(treatmentToBlogs)) processTreatment(name);
+for (const slug of Object.keys(conditionToBlogs)) processCondition(slug);
 
 console.log('Cross-link injection done.');

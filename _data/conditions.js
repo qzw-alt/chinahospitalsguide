@@ -397,6 +397,20 @@ hospitals.forEach(function (h) { byId[h.id] = h; });
 conditions.forEach(function (c) {
   c.seoTitle = seoTitleMap[c.slug] || (c.name + ' Cost in China 2026');
   c.hospitals = (c.topHospitals || []).map(function (id) { return byId[id]; }).filter(Boolean);
+
+  // Title tag with a price anchor. Queries like "how much is lasik in china" carry
+  // obvious commercial intent and the price is what earns the click; the plain
+  // "Top Hospitals & Prices" suffix said nothing. Three conditions quote
+  // "case-specific" rather than a number — leave the curated seoTitle alone there.
+  var firstPrice = (c.typicalCosts && c.typicalCosts[0] && c.typicalCosts[0].price) || '';
+  var hasPrice = /\d/.test(firstPrice);
+  var base = c.seoTitle;
+  if (hasPrice && (base + ': ' + firstPrice).length > 62) base = base.replace(/\s+2026$/, '');
+  c.titleTag = hasPrice ? (base + ': ' + firstPrice) : base;
+
+  c.metaDesc = hasPrice
+    ? c.name + ' in China from ' + firstPrice + ' at verified Grade 3A hospitals. Compare top hospitals and get a free case review.'
+    : c.name + ' in China: compare Grade 3A hospitals, treatment options and costs. Free case review for international patients.';
 });
 
 module.exports = conditions;

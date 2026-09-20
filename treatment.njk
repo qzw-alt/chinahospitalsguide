@@ -6,8 +6,8 @@ pagination:
   alias: procedure
 permalink: "treatments/{{ procedure.id }}/index.html"
 eleventyComputed:
-  title: "{{ procedure.seoTitle }} | Hospitals, Recovery & Prices"
-  description: "{{ procedure.name }} in China — {{ procedure.priceDisplay }}. Top hospitals, recovery time and costs for international patients. Verified Grade 3A hospitals."
+  title: "{{ procedure.seoTitle | safe }} | Hospitals, Recovery & Prices"
+  description: "{{ procedure.name | safe }} in China — {{ procedure.priceDisplay | safe }}. Top hospitals, recovery time and costs for international patients. Verified Grade 3A hospitals."
   canonical: "https://chinahospitalsguide.com/treatments/{{ procedure.id }}/"
 pageStyle: |
   body { background: #f8f9fa; color: #243044; }

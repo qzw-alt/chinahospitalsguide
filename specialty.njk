@@ -6,8 +6,8 @@ pagination:
   alias: specialty
 permalink: "specialties/{{ specialty.slug }}/index.html"
 eleventyComputed:
-  title: "Best {{ specialty.name }} Hospitals in China 2026 | Prices & Rankings"
-  description: "{{ specialty.name }} in China: top-ranked hospitals, prices and wait times for international patients. {{ specialty.priceNote }}."
+  title: "Best {{ specialty.name | safe }} Hospitals in China 2026 | Prices & Rankings"
+  description: "{{ specialty.name | safe }} in China: top-ranked hospitals, prices and wait times for international patients. {{ specialty.priceNote | safe }}."
   canonical: "https://chinahospitalsguide.com/specialties/{{ specialty.slug }}/"
 pageStyle: |
   body { background: #f8f9fa; color: #243044; }

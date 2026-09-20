@@ -6,8 +6,8 @@ pagination:
   alias: condition
 permalink: "conditions/{{ condition.slug }}/index.html"
 eleventyComputed:
-  title: "{{ condition.seoTitle }} | Top Hospitals & Prices"
-  description: "{{ condition.name }} in China — top hospitals, typical costs and treatment options for international patients. Verified Grade 3A hospitals."
+  title: "{{ condition.titleTag | safe }}"
+  description: "{{ condition.metaDesc | safe }}"
   canonical: "https://chinahospitalsguide.com/conditions/{{ condition.slug }}/"
 pageStyle: |
   body { background: #f8f9fa; color: #243044; }
