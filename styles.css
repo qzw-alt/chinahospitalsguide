@@ -2988,6 +2988,18 @@ ins.adsbygoogle {
         background: rgba(30, 60, 114, 0.35);
         border-radius: 3px;
     }
+    /* 滚动条还不够：Android 和 iOS 都用 overlay 滚动条，不滑动时不出现，
+       用户看到的仍是"右边一列数字被裁掉了"。表格下方给一行明确提示。
+       放在 table 的 ::after 上，它会渲染在表格内容之后。 */
+    table::after {
+        content: '← 左右滑动查看完整表格 →';
+        display: block;
+        padding: 12px 0 4px;
+        font-size: 0.78rem;
+        font-weight: 500;
+        color: #6b7a8f;
+        text-align: center;
+    }
     .table-wrap table {
         display: table;
         min-width: 100%;
