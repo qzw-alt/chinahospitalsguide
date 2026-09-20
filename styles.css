@@ -2992,13 +2992,17 @@ ins.adsbygoogle {
        用户看到的仍是"右边一列数字被裁掉了"。表格下方给一行明确提示。
        放在 table 的 ::after 上，它会渲染在表格内容之后。 */
     table::after {
-        content: '← 左右滑动查看完整表格 →';
+        content: '← Swipe to see the full table →';
         display: block;
         padding: 12px 0 4px;
         font-size: 0.78rem;
         font-weight: 500;
         color: #6b7a8f;
         text-align: center;
+    }
+    /* /zh/ 下的页面是 lang="zh-CN"，提示跟着页面语言走 */
+    html[lang^="zh"] table::after {
+        content: '← 左右滑动查看完整表格 →';
     }
     .table-wrap table {
         display: table;
