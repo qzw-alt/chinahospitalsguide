@@ -116,7 +116,7 @@ pageStyle: |
           {% if hospital.international_phone %}<div class="h-row"><b>Intl. phone</b><span>{{ hospital.international_phone }}</span></div>{% endif %}
           {% if hospital.phone %}<div class="h-row"><b>Phone</b><span>{{ hospital.phone }}</span></div>{% endif %}
           {% if hospital.email %}<div class="h-row"><b>Email</b><span>{{ hospital.email }}</span></div>{% endif %}
-          {% if hospital.website %}<div class="h-row"><b>Website</b><span><a href="{{ hospital.website }}" target="_blank" rel="noopener" style="color:#1e3c72;">{{ hospital.website }}</a></span></div>{% endif %}
+          {% if hospital.website %}<div class="h-row"><b>Website</b><span><a href="{{ hospital.website }}" target="_blank" rel="noopener" style="color:#1e3c72;">{{ hospital.website }}</a><br><small style="color:#5a6c7d;">Chinese hospital sites usually load only from mainland China. If it doesn't open for you, <a href="/contact-new.html?source=hospital-website" style="color:#1e3c72;">ask us to reach the international office on your behalf →</a></small></span></div>{% endif %}
           {% if hospital.airport_info %}<div class="h-row"><b>Airport</b><span>✈️ {{ hospital.airport_info }}</span></div>{% endif %}
         </div>
 

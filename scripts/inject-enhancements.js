@@ -4,6 +4,18 @@ const path = require('path');
 
 // ga4-events.js is copied to _site by eleventy passthrough-copy (see eleventy.config.js)
 
+// ── Microsoft Clarity ──
+// The snippet was hardcoded into the old root index.html and blog/index.html only.
+// Commit 508a39f deleted root index.html and its .njk successor never carried the tag,
+// so Clarity silently dropped to a single page. Inject it site-wide instead.
+const claritySnippet = `<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "xg5cmwdl4y");
+</script>`;
+
 // ── Exit Popup HTML + JS ──
 const exitPopupHTML = `
 <div id="exitPopup">
@@ -88,6 +100,12 @@ function processDir(dir) {
       // 1b. Inject GA4 events script before </body>
       if (!html.includes('ga4-events.js') && html.includes('</body>')) {
         html = html.replace('</body>', '  <script src="/ga4-events.js" defer></script>\n</body>');
+        changed = true;
+      }
+
+      // 1c. Inject Microsoft Clarity into <head> (skips redirect shells)
+      if (!html.includes('clarity.ms/tag') && html.includes('</head>') && !/http-equiv="refresh"/.test(html)) {
+        html = html.replace('</head>', claritySnippet + '\n</head>');
         changed = true;
       }
 
