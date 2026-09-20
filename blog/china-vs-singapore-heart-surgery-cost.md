@@ -137,7 +137,7 @@ Chinese hospitals that accept remote case review can confirm eligibility from yo
 
 **Language:** Singapore wins outright — English is the working language of the entire healthcare system. In China, English support is excellent at the international departments of top cardiac hospitals, but you'll interact mainly with coordinators and interpreters rather than every staff member.
 
-**Visa:** Singapore issues a short-term visit pass that is straightforward for most nationalities, with hospitals helping to arrange medical treatment visits. China issues a medical visa (S2) with the hospital's invitation letter, and several nationalities qualify for visa-free entry (30 days for many ASEAN and European countries). The hospital's international department handles the letter.
+**Visa:** Singapore issues a short-term visit pass that is straightforward for most nationalities, with hospitals helping to arrange medical treatment visits. China issues a visa — in practice the M visa — supported by the hospital's invitation letter, and several nationalities qualify for visa-free entry (30 days for many ASEAN and European countries). The hospital's international department handles the letter.
 
 **Travel:** For Southeast Asian patients, Singapore is 1-3 hours away versus 5-6 hours to Beijing, Shanghai, or Guangzhou. For Middle East, Russia/CIS, or African patients, the difference is smaller — both are international trips, and China's direct flight network from these regions is strong.
 

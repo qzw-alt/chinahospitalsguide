@@ -226,6 +226,6 @@ Yes — clinical trial access can drop the CAR-T product cost to **$30,000 – $
 - [CAR-T Therapy in China: How It Works and Who Qualifies](/blog/car-t-therapy-china-2026.html)
 - [Solid Tumor CAR-T in China — Satri-cel Guide](/blog/solid-tumor-car-t-china.html)
 - [Cancer Treatment Cost in China 2026](/blog/cancer-treatment-cost-china.html)
-- [How to Apply for China Medical Visa (M Visa)](/blog/china-medical-visa-guide-2026.html)
+- [How to Apply for China M visa](/blog/china-medical-visa-guide-2026.html)
 - [For Russian-speaking patients: лечение рака в Китае](/ru.html)
 - [For Arabic-speaking patients: العلاج في الصين](/ar.html)

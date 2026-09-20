@@ -201,7 +201,7 @@ There are two paths, and the cost difference is enormous. Both run through Chine
 **Path 1: Clinical-trial enrollment** (most common for foreign patients)
 
 - Typically free to the patient — the drug sponsor covers drug cost, and the hospital bills standard-of-care items to insurance or out-of-pocket at Chinese rates
-- Foreign patients from most Asian, Middle East, and African countries can access clinical trials under standard NMPA approval — no special visa category needed, just a medical visa (M visa) and a hospital invitation letter
+- Foreign patients from most Asian, Middle East, and African countries can access clinical trials under standard NMPA approval — no special visa category needed, just a M visa and a hospital invitation letter
 - Common trial sponsors: Carsgen, Akeso, BeiGene, Innovent, Hansoh, RemeGen, Oricell, PersonGen, Antengene, the major public cancer centers
 - Typical enrollment-to-treatment timeline: 4-8 weeks from first contact, versus 3-12 months at most US academic centers
 - Where to start: [Jiahui International Cancer Center](https://www.jiahui.com/) (Shanghai, English-speaking trials), Fudan Shanghai Cancer Center, Peking University Cancer Hospital, West China Hospital (Sichuan), Sun Yat-sen University Cancer Center (Guangzhou)

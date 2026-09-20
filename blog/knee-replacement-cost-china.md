@@ -109,7 +109,7 @@ schema: |
 
 **Typical package includes:** pre-surgery consultations and assessment, surgery and anesthesia, hospital stay (7-14 days), all in-hospital medications, physical therapy guidance and rehab plan, English-speaking coordinator, airport pickup, and post-surgery follow-up consultation.
 
-**Budget additionally for:** international flights ($800-$2,000), medical visa (S2, $140-$200), out-of-hospital accommodation if needed ($50-$150/night), meals ($20-$50/day), and home-country follow-up.
+**Budget additionally for:** international flights ($800-$2,000), visa (M or S2, $140-$200), out-of-hospital accommodation if needed ($50-$150/night), meals ($20-$50/day), and home-country follow-up.
 
 ---
 

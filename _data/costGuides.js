@@ -27,7 +27,7 @@ const costGuides = [
     faq: [
       { q: "How much does an MRI cost in China?", a: "A self-pay single-region 3.0T MRI at a public Grade 3A hospital typically costs $70–110 in hospital fees. A coordinated MRI with English report and DICOM files starts from about $150. In the US, a self-pay MRI often runs $1,200–3,000." },
       { q: "How fast can a foreigner get an MRI in China?", a: "At our partner Grade 3A hospitals, an MRI is usually scheduled within 24–48 hours — compared with a median of about 13 weeks in Canada (Fraser Institute 2023). Timing is confirmed per case before you travel." },
-      { q: "Do I need a referral or special visa for an MRI in China?", a: "No referral is required. For most diagnostic and outpatient appointments, a standard tourist (L) visa is sufficient — you need only your passport for registration." },
+      { q: "Do I need a referral or special visa for an MRI in China?", a: "No referral is required. For a diagnostic appointment, a standard tourist (L) visa is sufficient — you need only your passport for registration. China has no medical visa category, and its visa-free entry (50 countries, 30 days) does not list medical treatment as a permitted purpose, so if you are also arranging treatment, confirm the right visa with your consulate." },
       { q: "Will my home doctor accept the Chinese MRI report?", a: "Our English reports follow international documentation standards and include ICD-10 codes and DICOM imaging files, so your home doctor can review them. Acceptance depends on the doctor and institution, but clearly formatted reports with DICOM files are widely reviewable." }
     ],
     ctaSource: "cost-guide-mri"

@@ -108,7 +108,7 @@ CAR-T therapy is not yet commercially available in Indonesia or Vietnam. Patient
 | Option | Pros | Cons | 2026 Cost (USD) |
 |---|---|---|---|
 | **Singapore** | Closest to home; high English / Bahasa Indonesia / Vietnamese language coverage; JCI-accredited | CAR-T only available at 1-2 centers; mostly commercial pricing | $280K – $400K |
-| **China** | 7 approved products; commercial + trial pricing; multiple Tier-1 cities with direct flights from Jakarta / Ho Chi Minh | Medical visa required for most patients (some nationalities visa-free) | $30K – $151K |
+| **China** | 7 approved products; commercial + trial pricing; multiple Tier-1 cities with direct flights from Jakarta / Ho Chi Minh | Visa required for most patients (some nationalities visa-free) | $30K – $151K |
 | **India** | Lowest commercial pricing globally; English widely spoken | Limited BCMA / Claudin18.2 access; fewer approved products; travel via connecting flight | $50K – $120K |
 
 > All cost figures are 2026 estimates based on published data; final cost depends on hospital and clinical complexity. Travel and accommodation are not included.
@@ -159,12 +159,12 @@ As of mid-2026, China has expanded unilateral visa-free entry. Check the table b
 <tr>
 <td>🇮🇩 Indonesia</td>
 <td>30-day visa-free entry for tourism / business / family visit. <strong>Medical treatment requires M visa</strong> — but you can enter visa-free for the hospital consultation and convert to M visa in-country if needed.</td>
-<td>M visa (medical)</td>
+<td>M visa</td>
 </tr>
 <tr>
 <td>🇻🇳 Vietnam</td>
 <td>30-day visa-free entry for tourism / business. Same rule: <strong>medical treatment requires M visa</strong>, but visa-free consultation is allowed.</td>
-<td>M visa (medical)</td>
+<td>M visa</td>
 </tr>
 </table>
 
@@ -252,7 +252,7 @@ Yes — clinical trial access can drop the CAR-T product cost to **$30,000 – $
 
 - [CAR-T Cost in China 2026: Complete Price Guide](/blog/car-t-cost-china-2026/)
 - [Solid Tumor CAR-T in China — Satri-cel Guide](/blog/solid-tumor-car-t-china.html)
-- [How to Apply for China Medical Visa (M Visa)](/blog/china-medical-visa-guide-2026.html)
+- [How to Apply for China M visa](/blog/china-medical-visa-guide-2026.html)
 - [Cancer Treatment Cost in China 2026](/blog/cancer-treatment-cost-china.html)
 - [For Russian-speaking patients: лечение рака в Китае](/ru.html)
 - [For Arabic-speaking patients: العلاج في الصين](/ar.html)
