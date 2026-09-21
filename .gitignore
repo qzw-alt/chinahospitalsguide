@@ -136,3 +136,17 @@ figma-friends-circle/
 .openclaw/
 BLOG-PUBLISHING-SOP.md
 *.bak
+
+# AI-crawler research dumps (Algolia search responses, NYT RSS) — not site content
+anthropic.json
+openai.json
+meta_ai.json
+mistral.json
+google_ai.json
+china.json
+china_ai.json
+models.json
+product.json
+funding.json
+regulation.json
+nyt.xml

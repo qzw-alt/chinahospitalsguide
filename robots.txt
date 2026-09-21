@@ -55,11 +55,8 @@ Allow: /
 # Traditional Search Engines
 # ============================================
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
+# Googlebot/Bingbot intentionally fall through to the "User-agent: *" block below,
+# so they inherit the /api/ and private-area Disallow rules.
 
 # ============================================
 # Default — Allow All
@@ -89,6 +86,3 @@ Disallow: /reports/
 Disallow: /data/
 Disallow: /templates/
 Disallow: /config/
-
-# Crawl-delay (optional, be nice to servers)
-Crawl-delay: 1

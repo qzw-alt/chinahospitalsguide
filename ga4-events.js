@@ -192,18 +192,33 @@
 
     // -------- 7. COOKIE CONSENT BANNER --------
     (function initCookieConsent() {
-        if (localStorage.getItem('chg_cookie_consent')) return;
+        var CHOICE_KEY = 'chg_cookie_consent';
+        function applyConsent(mode) {
+            if (typeof window.gtag !== 'function') return;
+            var value = mode === 'granted' ? 'granted' : 'denied';
+            window.gtag('consent', 'update', {
+                'ad_storage': value,
+                'ad_user_data': value,
+                'ad_personalization': value,
+                'analytics_storage': value
+            });
+        }
+        if (localStorage.getItem(CHOICE_KEY)) return;
         var bar = document.createElement('div');
         bar.id = 'cookieConsentBar';
         bar.innerHTML = '<div style="position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;z-index:99999;padding:14px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;font-family:Inter,sans-serif;font-size:0.88rem;box-shadow:0 -2px 20px rgba(0,0,0,0.3);">'
-            + '<span>This site uses cookies for analytics (Google Analytics) to improve our service. <a href="/privacy.html" style="color:#ff6b6b;text-decoration:underline;">Privacy policy</a></span>'
-            + '<button id="cookieConsentBtn" style="background:#ff6b6b;color:#fff;border:none;padding:8px 20px;border-radius:6px;cursor:pointer;font-weight:600;white-space:nowrap;">Got it</button>'
+            + '<span>This site uses cookies for analytics (Google Analytics) and, on some pages, advertising. <a href="/privacy.html" style="color:#ff6b6b;text-decoration:underline;">Privacy policy</a></span>'
+            + '<button id="cookieConsentDecline" style="background:transparent;color:#fff;border:1px solid #fff;padding:8px 20px;border-radius:6px;cursor:pointer;font-weight:600;white-space:nowrap;">Decline</button>'
+            + '<button id="cookieConsentAccept" style="background:#ff6b6b;color:#fff;border:none;padding:8px 20px;border-radius:6px;cursor:pointer;font-weight:600;white-space:nowrap;">Accept</button>'
             + '</div>';
         document.body.appendChild(bar);
-        document.getElementById('cookieConsentBtn').addEventListener('click', function() {
-            localStorage.setItem('chg_cookie_consent', '1');
+        function choose(mode) {
+            try { localStorage.setItem(CHOICE_KEY, mode); } catch (e) {}
+            applyConsent(mode);
             bar.style.display = 'none';
-        });
+        }
+        document.getElementById('cookieConsentAccept').addEventListener('click', function() { choose('granted'); });
+        document.getElementById('cookieConsentDecline').addEventListener('click', function() { choose('denied'); });
     })();
 
 })();

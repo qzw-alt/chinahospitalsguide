@@ -7,11 +7,13 @@
             function closeMenu() {
                 if (navLinks) navLinks.classList.remove('active');
                 if (navOverlay) navOverlay.classList.remove('active');
+                if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
             }
             if (navToggle && navLinks) {
                 navToggle.addEventListener('click', function() {
-                    navLinks.classList.toggle('active');
+                    var open = navLinks.classList.toggle('active');
                     if (navOverlay) navOverlay.classList.toggle('active');
+                    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
                 });
             }
             if (navOverlay) {

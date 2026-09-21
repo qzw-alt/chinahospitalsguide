@@ -908,8 +908,10 @@ schema: |
             grid.innerHTML = filtered.map(function(h) {
                 var imageHtml = '';
                 if (cityImages[h.city]) {
+                    var cityImg = cityImages[h.city];
+                    var cityImgBase = cityImg.replace(/\.jpg$/, '');
                     imageHtml = '<div class="hospital-image-wrap">' +
-                        '<img class="hospital-image" src="' + cityImages[h.city] + '" alt="' + h.city + ', China" loading="lazy">' +
+                        '<img class="hospital-image" src="' + cityImg + '" srcset="' + cityImgBase + '-480.webp 480w, ' + cityImgBase + '.webp 800w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 383px" alt="' + h.city + ', China" loading="lazy">' +
                         '<span class="hospital-image-label">' + h.city + '</span>' +
                         '</div>';
                 } else {

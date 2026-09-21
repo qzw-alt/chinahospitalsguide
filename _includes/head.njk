@@ -16,13 +16,35 @@
     <meta name="twitter:description" content="{{ twitterDescription or ogDescription or description }}">
     <meta name="twitter:image" content="{{ twitterImage or ogImage or (site.url + '/og-image.webp') }}">
     <link rel="dns-prefetch" href="//www.googletagmanager.com">
-    <link rel="dns-prefetch" href="//pagead2.googlesyndication.com">
     <link rel="preload" href="{{ '/styles.css' | url }}" as="style">
     <link rel="stylesheet" href="{{ '/styles.css' | url }}">
     <!-- 字体已自托管（@font-face 在 styles.css）。crossorigin 不能省：
          字体的 CORS 请求模式与普通子资源不同，漏掉它会让同一个文件被下载两次。 -->
     <link rel="preload" href="{{ '/assets/fonts/inter.woff2' | url }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ '/assets/fonts/playfair-display.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'wait_for_update': 500
+        });
+        try {
+            var chgConsent = localStorage.getItem('chg_cookie_consent');
+            if (chgConsent) {
+                var chgMode = chgConsent === 'granted' ? 'granted' : 'denied';
+                gtag('consent', 'update', {
+                    'ad_storage': chgMode,
+                    'ad_user_data': chgMode,
+                    'ad_personalization': chgMode,
+                    'analytics_storage': chgMode
+                });
+            }
+        } catch (e) {}
+    </script>
     <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gaId }}"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
