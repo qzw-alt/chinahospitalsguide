@@ -12,6 +12,7 @@
 //   - newsletter_submit (Formspree forms) - conversion
 //   - paypal_sdk_loaded (PayPal buttons rendered) - conversion
 //   - file_download (PDFs, docs) - engagement
+//   - exit_popup_shown / exit_popup_cta_click / exit_popup_dismiss - conversion
 
 (function() {
     'use strict';
@@ -207,7 +208,7 @@
         var bar = document.createElement('div');
         bar.id = 'cookieConsentBar';
         bar.innerHTML = '<div style="position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;z-index:99999;padding:14px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;font-family:Inter,sans-serif;font-size:0.88rem;box-shadow:0 -2px 20px rgba(0,0,0,0.3);">'
-            + '<span>This site uses cookies for analytics (Google Analytics) and, on some pages, advertising. <a href="/privacy.html" style="color:#ff6b6b;text-decoration:underline;">Privacy policy</a></span>'
+            + '<span>This site uses cookies for analytics (Google Analytics) and, on some pages, advertising. <a href="/privacy" style="color:#ff6b6b;text-decoration:underline;">Privacy policy</a></span>'
             + '<button id="cookieConsentDecline" style="background:transparent;color:#fff;border:1px solid #fff;padding:8px 20px;border-radius:6px;cursor:pointer;font-weight:600;white-space:nowrap;">Decline</button>'
             + '<button id="cookieConsentAccept" style="background:#ff6b6b;color:#fff;border:none;padding:8px 20px;border-radius:6px;cursor:pointer;font-weight:600;white-space:nowrap;">Accept</button>'
             + '</div>';
@@ -215,10 +216,53 @@
         function choose(mode) {
             try { localStorage.setItem(CHOICE_KEY, mode); } catch (e) {}
             applyConsent(mode);
+            // Clarity 走同一套同意。构建时注入的 snippet 只在"上次已同意"时自动加载，
+            // 本次会话首次同意要在这里补触发。
+            if (mode === 'granted' && typeof window.chgLoadClarity === 'function') window.chgLoadClarity();
             bar.style.display = 'none';
         }
         document.getElementById('cookieConsentAccept').addEventListener('click', function() { choose('granted'); });
         document.getElementById('cookieConsentDecline').addEventListener('click', function() { choose('denied'); });
+    })();
+
+    // -------- 8. EXIT POPUP --------
+    // 弹窗本体由 _includes/floating-elements.njk（283 页）注入，另有 39 页由
+    // scripts/inject-enhancements.js 兜底，合计 322 页 —— 与 ga4-events.js 的覆盖一致。
+    // 埋点集中放这里，避免在两处注入代码里维护重复逻辑。
+    (function initExitPopupTracking() {
+        var popup = document.getElementById('exitPopup');
+        if (!popup) return;
+        var shownTracked = false;
+
+        function trackPopup(name) {
+            gtag('event', name, {
+                'event_category': 'conversion',
+                'page_path': location.pathname
+            });
+        }
+
+        function onShown() {
+            if (shownTracked) return;
+            shownTracked = true;
+            trackPopup('exit_popup_shown');
+        }
+
+        // 显示动作是内联脚本设 style.display='flex'，这里只监听属性变化，不改注入逻辑
+        if (window.MutationObserver) {
+            new MutationObserver(function() {
+                if (popup.style.display === 'flex') onShown();
+            }).observe(popup, { attributes: true, attributeFilter: ['style'] });
+        }
+
+        // 点 CTA 会同时触发上面的全局 cta_click（href 含 contact-new），
+        // 两个事件各有用途，分析时按事件名区分即可。
+        popup.addEventListener('click', function(e) {
+            var t = e.target && e.target.closest ? e.target.closest('a') : null;
+            if (!t) return;
+            // dismiss 的内联 onclick 会先把 display 设成 none，所以不能靠显示状态判断
+            if (t.classList.contains('exit-popup-cta')) trackPopup('exit_popup_cta_click');
+            else if (t.classList.contains('exit-popup-dismiss')) trackPopup('exit_popup_dismiss');
+        });
     })();
 
 })();

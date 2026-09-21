@@ -9,11 +9,20 @@ const path = require('path');
 // Commit 508a39f deleted root index.html and its .njk successor never carried the tag,
 // so Clarity silently dropped to a single page. Inject it site-wide instead.
 const claritySnippet = `<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "xg5cmwdl4y");
+    window.chgLoadClarity = function() {
+        if (window.clarity) return;
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "xg5cmwdl4y");
+    };
+    // Clarity 录制会话、写 _clck/_clsk，与 GA4 同属需事先同意的分析类工具，
+    // 所以走同一套同意标记 chg_cookie_consent。未同意不加载，
+    // 本次会话首次点 "Got it" 时由 ga4-events.js 调 chgLoadClarity()。
+    var chgOk = false;
+    try { chgOk = localStorage.getItem('chg_cookie_consent') === '1'; } catch (e) {}
+    if (chgOk) window.chgLoadClarity();
 </script>`;
 
 // ── Exit Popup HTML + JS ──

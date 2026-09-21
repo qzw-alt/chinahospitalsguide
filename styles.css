@@ -23,6 +23,27 @@
   src: url('assets/fonts/playfair-display.woff2') format('woff2');
 }
 
+/* 度量匹配的 fallback：swap 替换时若 fallback 与 web 字体字宽不一致，文字会重排
+   （移动端实测 CLS 0.159 全部来自 hero 段落的 Inter 替换）。数值取自
+   _fontmetrics.js 的实测：Inter 0.60117 vs Segoe UI 0.54626 → 110.05%；
+   Playfair 0.55475 vs Georgia 0.57792 → 95.99%。改字体文件后需重新核算。 */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Segoe UI'), local('Roboto'), local('Arial'), local('Helvetica Neue');
+  size-adjust: 110.05%;
+  ascent-override: 88.03%;
+  descent-override: 21.92%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Playfair Fallback';
+  src: local('Georgia'), local('Times New Roman'), local('serif');
+  size-adjust: 95.99%;
+  ascent-override: 112.72%;
+  descent-override: 26.15%;
+  line-gap-override: 0%;
+}
+
 * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 img { max-width: 100%; height: auto; display: block; }
@@ -53,7 +74,7 @@ input, button, select, textarea { -webkit-appearance: none; appearance: none; fo
         
 body {
     padding-top: 0;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-family: 'Inter', 'Inter Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
     line-height: 1.65;
     color: var(--text);
     background: var(--bg);
@@ -63,7 +84,7 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display', 'Playfair Fallback', Georgia, serif;
     font-weight: 600;
     line-height: 1.2;
     color: var(--dark);
@@ -425,7 +446,7 @@ p {
     color: white;
     margin-bottom: 20px;
     font-size: 1.3rem;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
 }
 .hero-form {
@@ -441,7 +462,7 @@ p {
     border: none;
     border-radius: var(--radius);
     font-size: 1rem;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     background: white;
     color: var(--text);
 }
@@ -572,7 +593,7 @@ p {
     font-weight: 700; 
     color: var(--primary); 
     display: block;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Playfair Display', 'Playfair Fallback', serif;
     letter-spacing: -0.02em;
     margin-bottom: 8px;
 }
@@ -594,7 +615,7 @@ p {
 .outcomes-title {
     color: #2e7d32;
     margin-bottom: 20px;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
     font-size: 1.2rem;
 }
@@ -658,7 +679,7 @@ p {
     color: var(--primary); 
     margin-bottom: 12px; 
     font-size: 1.15rem;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
 }
 .feature-card p {
@@ -717,7 +738,7 @@ p {
     box-shadow: var(--shadow-xl);
 }
 .hospital-card h3 {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
 }
         .hospital-card.extra { display: none; }
@@ -737,7 +758,7 @@ p {
 .hospital-card h3 {
     margin-top: 20px;
     margin-bottom: 8px;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
     font-size: 1.15rem;
 }
@@ -765,7 +786,7 @@ p {
     color: var(--primary);
     font-size: 1.6rem;
     margin-bottom: 28px;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Playfair Display', 'Playfair Fallback', serif;
 }
 .quick-access-title:last-of-type {
     margin-top: 40px;
@@ -845,7 +866,7 @@ p {
 .process-step h3 { 
     color: var(--primary); 
     margin-bottom: 10px;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
     font-size: 1.1rem;
 }
@@ -911,7 +932,7 @@ p {
     display: flex; 
     justify-content: space-between; 
     align-items: center;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     transition: color 0.2s ease;
 }
 .faq-question:hover {
@@ -1006,7 +1027,7 @@ footer {
 footer h3 { 
     margin-bottom: 20px; 
     color: white;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
     font-size: 1.1rem;
 }
@@ -1506,7 +1527,7 @@ footer p {
     transition: all 0.25s ease;
     background: var(--bg);
     color: var(--text);
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
 }
 .form-group textarea {
     min-height: 140px;
@@ -2024,7 +2045,7 @@ nav {
             margin: 0 auto;
         }
 .pricing-name {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Playfair Display', 'Playfair Fallback', serif;
             font-size: 1.5rem;
             color: var(--primary);
             margin-bottom: 0.5rem;
@@ -2062,7 +2083,7 @@ nav {
             border-bottom: 1px solid var(--border);
         }
 .logo {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Playfair Display', 'Playfair Fallback', serif;
             font-size: 1.5rem;
             font-weight: 600;
             color: var(--primary);
@@ -2462,7 +2483,7 @@ disabled {
     font-size: 1.2rem;
     color: var(--primary);
     margin-bottom: 12px;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
 }
 
@@ -2575,7 +2596,7 @@ disabled {
     font-size: 1.4rem;
     color: var(--dark);
     margin-bottom: 12px;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
 }
 
 .price-line {
@@ -2642,7 +2663,7 @@ disabled {
     font-size: 1.15rem;
     color: var(--primary);
     margin-bottom: 12px;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
     font-weight: 600;
 }
 
@@ -2789,7 +2810,7 @@ disabled {
     font-weight: 700;
     color: var(--primary);
     line-height: 1;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Playfair Display', 'Playfair Fallback', serif;
 }
 
 .trust-stat-label {
@@ -2864,7 +2885,7 @@ disabled {
 .story-meta strong {
     font-size: 1rem;
     color: var(--dark);
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', 'Inter Fallback', sans-serif;
 }
 
 .story-meta span {

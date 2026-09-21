@@ -35,7 +35,10 @@
         try {
             var chgConsent = localStorage.getItem('chg_cookie_consent');
             if (chgConsent) {
-                var chgMode = chgConsent === 'granted' ? 'granted' : 'denied';
+                // 旧版横幅写入的是 '1'，新版写 'granted'/'denied'。两者都算已同意：
+                // 否则点过旧横幅的用户会被降级成 denied，而横幅又因有记录不再显示，
+                // 他们就永远没机会重新同意，GA4 对这批人永久失明。
+                var chgMode = (chgConsent === 'granted' || chgConsent === '1') ? 'granted' : 'denied';
                 gtag('consent', 'update', {
                     'ad_storage': chgMode,
                     'ad_user_data': chgMode,
@@ -47,8 +50,6 @@
     </script>
     <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gaId }}"></script>
     <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', '{{ site.gaId }}');
     </script>

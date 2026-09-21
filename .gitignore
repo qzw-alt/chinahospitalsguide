@@ -135,6 +135,9 @@ figma-friends-circle/
 .clawhub/
 .openclaw/
 BLOG-PUBLISHING-SOP.md
+SEO-POLICY-BASELINE.md
+# Lighthouse audit output (local only)
+_seo-audit/
 *.bak
 
 # AI-crawler research dumps (Algolia search responses, NYT RSS) — not site content
