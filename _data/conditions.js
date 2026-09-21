@@ -138,15 +138,49 @@ const conditions = [
     name: 'Knee Replacement',
     category: 'orthopedics',
     overview: "Total knee replacement is one of the highest-value procedures for international patients in China. Jishuitan Hospital is China's #1 orthopedic center, performing high volumes with imported implant brands at a fraction of Western pricing.",
+    quickAnswer: "A total knee replacement in China costs $8,000–$12,000 per knee, against $35,000–$50,000 in the US and about $16,000–$24,000 in Singapore. Partial knee replacement runs $5,000–$7,000 and knee resurfacing $6,000–$9,000. Jishuitan Hospital in Beijing is China's #1 orthopedics hospital and a leading joint replacement centre, with Shanghai Sixth Hospital a high-volume alternative. Most international patients have surgery within one to two weeks of arrival, after a 24–48 hour records review and a written quote, and plan three to four weeks in China including 10–14 days of recovery before flying home. The implant brand — imported Zimmer, Stryker or DePuy versus a domestic implant — is the main cost driver.",
+    candidates: {
+      good: [
+        'Advanced knee arthritis or joint damage where medication and physiotherapy no longer control the pain',
+        'You need a standard primary knee replacement rather than a highly specialised revision',
+        'You can spend 2–3 weeks in China, including 10–14 days of recovery after surgery',
+        'You are fit enough to fly long-haul, and your home doctor can manage post-operative follow-up',
+        'You want to save $20,000–$50,000 or more against US or private Western pricing, with the same international implant brands'
+      ],
+      notIdeal: [
+        'You need highly specialised revision surgery from a specific surgeon',
+        'You have complex comorbidities that need multi-specialty management',
+        'You need immediate surgery, within days',
+        'You have severe mobility limitations that prevent air travel',
+        'Your home-country surgeon advises against travelling'
+      ]
+    },
     diagnosis: "Diagnosis uses weight-bearing X-rays, MRI and clinical assessment. Surgery is usually scheduled within a few weeks of consultation.",
     treatment: "Treatment is total knee arthroplasty (TKA) with the implant brand (domestic vs imported) as the main cost driver. Several weeks of assisted recovery follow a 7–10 day hospital stay.",
     typicalCosts: [
-      { procedure: 'Knee replacement', price: '$8,000–$12,000', note: 'vs $35,000–$50,000 in the US' }
+      { procedure: 'Knee replacement', price: '$8,000–$12,000', note: 'per knee; vs $35,000–$50,000 in the US' },
+      { procedure: 'Partial knee replacement (PKR)', price: '$5,000–$7,000', note: 'only the damaged compartment is replaced' },
+      { procedure: 'Knee resurfacing', price: '$6,000–$9,000', note: 'preserves more bone; suited to younger, active patients' }
+    ],
+    timeline: [
+      { step: 'Records review', duration: '24–48 hours', detail: 'Send your X-rays, MRI scans and medical history. This step is free and it is what produces a real answer rather than a generic quote.' },
+      { step: 'Written quote and hospital match', duration: '24–48 hours after review', detail: 'You receive a written cost estimate plus a hospital and surgeon recommendation, so you can compare like with like before committing.' },
+      { step: 'Appointment booking and visa invitation', duration: '1–2 weeks', detail: 'The hospital slot is confirmed and the invitation letter for the M visa is issued.' },
+      { step: 'Arrival and pre-operative assessment', duration: 'Days 1–2', detail: 'Airport pickup, then blood tests, ECG, chest X-ray and final imaging, followed by a consultation with your surgeon to review implant options and take consent.' },
+      { step: 'Surgery', duration: 'Day 3–5', detail: 'A 1.5–2.5 hour operation under anaesthesia. Physiotherapy begins on day 1–2 after surgery, and most patients stand with assistance on day 4.' },
+      { step: 'Inpatient recovery and physiotherapy', duration: '7–14 days', detail: 'Daily physiotherapy, pain management and wound care. Patients progress from a walker to a cane, practise stairs with assistance, and are discharged with a rehabilitation plan.' },
+      { step: 'Outpatient rehabilitation and fit-to-fly clearance', duration: '10–14 days after surgery', detail: 'Daily outpatient physiotherapy sessions near the hospital. A final X-ray confirms implant positioning, and the surgeon provides written clearance to fly.' },
+      { step: 'Follow-up at home', duration: 'Weeks 2–12 and beyond', detail: 'Weight-bearing physiotherapy usually begins at 2–4 weeks, with normal daily activity by 6–12 weeks. The hospital provides a rehab plan for your home doctor and tele-consult follow-ups.' }
     ],
     topHospitals: ['jishuitan-hospital', 'shanghai-sixth-hospital', 'pku-third-hospital', 'tangdu-hospital'],
+    priceAnchor: '$8,000–$12,000 per knee',
     faq: [
-      { q: 'How much does a knee replacement cost in China?', a: 'A total knee replacement typically runs $8,000–$12,000 in China versus $35,000–$50,000 in the US. Price depends mainly on the implant brand and hospital.' },
-      { q: 'Which hospital is best for knee replacement in China?', a: 'Jishuitan Hospital in Beijing is China\'s #1 orthopedics hospital and leading joint replacement center. Shanghai Sixth Hospital is a strong #2.' }
+      { q: 'How much does a knee replacement cost in China?', a: 'Total knee replacement runs $8,000–$12,000 per knee in China, partial knee replacement $5,000–$7,000 and knee resurfacing $6,000–$9,000 — against $35,000–$50,000 in the US and about $16,000–$24,000 in Singapore. Price depends mainly on the implant brand (imported versus domestic) and the hospital.' },
+      { q: 'Which hospital is best for knee replacement in China?', a: 'Jishuitan Hospital in Beijing is China\'s #1 orthopedics hospital and leading joint replacement center. Shanghai Sixth Hospital is a strong #2, with Peking University Third Hospital and Tangdu Hospital as further options. All four run high-volume joint replacement programmes using the same international implant brands as Western hospitals.' },
+      { q: 'How long is the wait for knee replacement in China?', a: 'Most international patients have surgery within one to two weeks of arrival, after a 24–48 hour records review and a written quote. That compares with 12–18 month NHS waits in the UK and 2–4 week scheduling at US private hospitals.' },
+      { q: 'How long do I need to stay in China for knee replacement?', a: 'Plan for 3–4 weeks in total. The operation is usually on day 3–5 after arrival, the hospital stay is 7–14 days, and most surgeons want a further 10–14 days of observation and outpatient physiotherapy before clearing you to fly home.' },
+      { q: 'Can I get both knees replaced at once?', a: 'Yes, bilateral knee replacement is common, and the hospital stay is typically 7–10 days. Recovery is slightly longer than for a single knee, but you only make one trip and complete one rehabilitation period. Whether bilateral surgery is suitable in your case is a decision for the surgeon after assessment.' },
+      { q: 'What is included in the knee replacement package price in China?', a: 'Typical packages include the pre-surgery consultations and assessment, surgery and anaesthesia fees, 7–14 days of hospital stay, all medications during hospitalisation, physiotherapy guidance and a rehab plan, an English-speaking coordinator, airport pickup, and a post-surgery follow-up consultation. Flights, visa fees and out-of-hospital accommodation are not included.' }
     ]
   },
   {
@@ -293,15 +327,59 @@ const conditions = [
     name: 'Cataract Surgery',
     category: 'ophthalmology',
     overview: "Cataract surgery is one of the most common procedures in China, delivered at very high volume with modern phacoemulsification and premium lens options.",
+    quickAnswer: "Cataract surgery in China costs $800–$1,500 per eye with a standard monofocal lens, or $1,500–$2,500 per eye with a premium multifocal or toric lens — against $4,000–$7,000 per eye in the US. Zhongshan Ophthalmic Center, Sun Yat-sen University in Guangzhou ranks #1 in China for ophthalmology in the Fudan Hospital Specialty Reputation Ranking, and Beijing Tongren Hospital ranks #2. Surgery is phacoemulsification: 15–30 minutes per eye under anaesthetic drops, done as day surgery with no stitches. Most surgeons treat one eye at a time, so a single-eye trip covers assessment, surgery and travel clearance in 5–7 days, and patients treating both eyes usually stay 10–14 days. Surgery is quoted per eye, so compare like with like when you read a price.",
+    candidates: {
+      good: [
+        'A cataract — a clouded natural lens — that is causing blurry, faded or dim vision',
+        'Able to stay in China for 5–7 days for one eye, or 10–14 days if both eyes are treated',
+        'Willing to have the two eyes treated separately, usually 1–2 weeks apart, rather than on the same day',
+        'Able to use steroid and antibiotic drops four times daily and attend the in-hospital follow-ups',
+        'Able to avoid eye rubbing, swimming, eye make-up and heavy lifting during the early recovery weeks'
+      ],
+      notIdeal: [
+        'You want both eyes treated on the same day — most surgeons and international guidelines recommend treating one eye at a time, several days to weeks apart',
+        'The cataract is very dense or advanced — these are removed by extracapsular extraction, a larger incision with stitches and a longer recovery, rather than standard phacoemulsification',
+        'An eye condition limits which lens can be implanted — corneal health, astigmatism, pupil size and existing eye disease decide whether a premium multifocal or toric IOL is suitable',
+        'You cannot commit to the drop schedule or the follow-up visits',
+        'You expect a new glasses prescription straight away — a new prescription is usually only needed 4–6 weeks after surgery, and the final outcome is assessed at a 3-month follow-up'
+      ]
+    },
     diagnosis: "Diagnosis uses slit-lamp examination, refraction and retinal evaluation.",
     treatment: "Treatment is phacoemulsification with intraocular lens (IOL) implant — the lens type (monofocal vs multifocal/toric) drives the final price.",
     typicalCosts: [
-      { procedure: 'Cataract surgery', price: '$800–$1,500', note: 'per eye; premium IOLs more' }
+      { procedure: 'Cataract surgery', price: '$800–$1,500', note: 'per eye; premium IOLs more' },
+      { procedure: 'Cataract surgery with a premium IOL (multifocal or toric)', price: '$1,500–$2,500', note: 'per eye; corrects astigmatism or reduces dependence on glasses' }
+    ],
+    timeline: [
+      { step: 'Pre-consultation and records review', duration: 'Before travel, 3–5 business days', detail: 'Send your ophthalmology records. The hospital confirms candidacy, recommends the procedure and issues a written cost estimate.' },
+      { step: 'Visa invitation and travel', duration: 'Before travel, 3–5 business days', detail: 'The hospital provides an official invitation letter for the M visa application, then you book flights and arrange an airport transfer.' },
+      { step: 'Arrival and comprehensive eye exam', duration: 'Day 1', detail: 'Visual acuity, refraction, biometry for IOL power calculation, corneal topography, OCT, intraocular pressure and a fundus exam. Allow 2–3 hours.' },
+      { step: 'Pre-surgery preparation', duration: 'Day 2', detail: 'Final surgeon consultation, implant lens selection and consent, pre-operative drops and fasting instructions. Surgery is usually scheduled for the next morning.' },
+      { step: 'Surgery (one eye)', duration: 'Day 3', detail: 'Phacoemulsification under anaesthetic drops: a 2.2–3mm incision, ultrasound to break up the cloudy lens, and a folded IOL inserted through the same incision. 15–30 minutes, usually no stitches. You walk out and rest for 2–3 hours for observation.' },
+      { step: 'First follow-up and the second eye', duration: 'Days 4–7', detail: 'The first follow-up checks the eye and explains the drop regimen. If both eyes are being treated, the second eye is usually done 1–2 weeks later — either on a second trip or during a 10–14 day stay.' },
+      { step: 'Final check and travel clearance', duration: 'Days 6–7', detail: 'Final examination, a 2–4 week supply of drops, written care instructions and 24/7 emergency contact numbers. You are cleared to fly home.' },
+      { step: 'Stabilisation at home', duration: 'Weeks 4–6, final outcome at 3 months', detail: 'Full recovery takes 4–6 weeks. A new glasses prescription may be needed 4–6 weeks after surgery if the implant is monofocal, and the final outcome is assessed at a 3-month follow-up.' }
     ],
     topHospitals: ['zhongshan-ophthalmic-center', 'beijing-tongren-hospital', 'tianjin-eye-hospital'],
+    priceAnchor: '$800–$1,500 per eye',
+    // Per-eye ranges by lens type, from the named-hospital table published in /blog/cataract-surgery-china.html
+    // and corroborated by the per-hospital totals in /blog/ophthalmology-china-volume-expertise.html.
+    hospitalPrices: {
+      note: 'Indicative ranges for international self-pay patients, shown per eye and including the standard pre-operative workup and one follow-up. The intraocular lens is the main cost driver. Beijing Tongren applies an international patient surcharge of roughly 20–30%. A dash means that lens band is not published for that hospital — always request a written itemised quote before committing.',
+      columns: ['Monofocal IOL (per eye)', 'Toric IOL (per eye)', 'Multifocal IOL (per eye)'],
+      rows: [
+        { hospital_id: 'zhongshan-ophthalmic-center', values: ['$350–$690', '$970–$1,520', '—'] },
+        { hospital_id: 'beijing-tongren-hospital', values: ['$420–$830', '$1,100–$1,660', '$1,380–$2,490'] },
+        { hospital_id: 'aier-eye-hospital', values: ['$280–$620', '$830–$1,380', '$1,100–$2,070'] }
+      ]
+    },
     faq: [
-      { q: 'How much does cataract surgery cost in China?', a: 'Cataract surgery typically runs $800–$1,500 per eye in China, with premium lenses costing more.' },
-      { q: 'Which hospital is best for cataract surgery in China?', a: 'Beijing Tongren Hospital and Zhongshan Ophthalmic Center in Guangzhou are top cataract centers, with Tianjin Eye Hospital a strong northern option.' }
+      { q: 'How much does cataract surgery cost in China?', a: 'Cataract surgery runs $800–$1,500 per eye with a standard monofocal lens, or $1,500–$2,500 per eye with a premium multifocal or toric lens, against $4,000–$7,000 per eye in the US. The intraocular lens is the main cost driver, and the final quote depends on the hospital, the lens chosen and your eye measurements.' },
+      { q: 'Which hospital is best for cataract surgery in China?', a: 'Zhongshan Ophthalmic Center, Sun Yat-sen University in Guangzhou ranks #1 in China for ophthalmology in the Fudan Hospital Specialty Reputation Ranking, and Beijing Tongren Hospital ranks #2. Tianjin Eye Hospital is a strong northern option, and the Aier group covers the procedure across a national network of eye hospitals with published pricing.' },
+      { q: 'How long do I need to stay in China for cataract surgery?', a: 'Plan 5–7 days for one eye: the comprehensive eye exam on day 1, preparation on day 2, surgery on day 3, a first follow-up on day 4–5 and travel clearance on day 6–7. If both eyes are treated, most surgeons stage the surgeries 1–2 weeks apart, which means either two trips or a single 10–14 day stay.' },
+      { q: 'Can both eyes be treated at the same time?', a: 'Bilateral same-day surgery is sometimes performed in selected cases, but most surgeons and international guidelines recommend treating one eye at a time with a gap of several days to weeks. This reduces the risk of bilateral infection and leaves you with useful vision in the first eye while it heals.' },
+      { q: 'What is the difference between monofocal, multifocal and toric IOLs?', a: 'A monofocal lens gives clear distance vision at a fixed focus, so reading glasses are usually still needed. A toric lens corrects corneal astigmatism as well as distance vision. A multifocal or extended-depth-of-focus lens gives distance, intermediate and near vision, reducing or removing dependence on glasses, but may cause mild halos at night. Corneal health, astigmatism level, pupil size and your lifestyle decide which is suitable.' },
+      { q: 'What is recovery like, and when can I fly?', a: 'Vision is usually blurry for the first few hours and clears over 24–48 hours. Steroid and antibiotic drops are used four times daily, and you wear a protective shield while sleeping for the first week. No eye rubbing for a month, no swimming or eye make-up for a week. Light desk work is usually possible after 2–3 days, driving waits until vision stabilises, and most surgeons clear you to fly on day 6–7. Full recovery takes 4–6 weeks.' }
     ]
   },
   {
@@ -325,18 +403,48 @@ const conditions = [
     name: 'CAR-T Cell Therapy',
     category: 'oncology',
     overview: "China's NMPA has approved seven CAR-T therapies — more than the United States or Europe — including satri-cel, the world's first CAR-T approved for a solid tumor. Approved products cover lymphoma, leukemia and multiple myeloma, with active trial access for other targets.",
+    quickAnswer: "CAR-T cell therapy in China costs roughly $89,000–$170,000 for an approved CD19 or BCMA product including the full treatment course, or about $30,000–$80,000 for clinical-trial participation. China's NMPA has approved seven CAR-T therapies — more than the United States or Europe — including satri-cel, the world's first CAR-T approved for a solid tumor. Leading centres include the Cancer Hospital of CAMS and Peking University People's Hospital in Beijing, Fudan University Shanghai Cancer Center, Sun Yat-sen University Cancer Center in Guangzhou, and West China Lecheng Hospital in the Hainan Lecheng zone. Treatment runs over four to six weeks in China: records review and target-antigen testing, apheresis, a two-to-four-week manufacturing window, lymphodepleting chemotherapy, infusion, and ten to fourteen days of inpatient monitoring.",
+    candidates: {
+      good: [
+        'Your cancer has come back or stopped responding after at least two lines of treatment',
+        'You have a B-cell lymphoma or B-cell acute lymphoblastic leukaemia — the approved CD19 products cover these',
+        'You have multiple myeloma that has relapsed after several lines of therapy, including a proteasome inhibitor and an IMiD — the approved BCMA products cover this',
+        'You have Claudin18.2-positive gastric or gastro-oesophageal junction adenocarcinoma after at least two prior lines — the indication satri-cel is approved for',
+        'You are well enough for intensive treatment (ECOG 0–1), with adequate heart, liver and kidney function, no active infection, and a tissue sample available for target-antigen testing'
+      ],
+      notIdeal: [
+        'A solid tumour other than Claudin18.2-positive gastric or GEJ cancer — approved products cover blood cancers, and other solid-tumour CAR-T remains experimental',
+        'An active bacterial, viral or fungal infection — this has to be stabilised before CAR-T can be considered',
+        'Cancer involving the central nervous system (brain or spinal cord) — generally contraindicated because of the risk',
+        'Poor performance status (ECOG 3 or above) or significant cardiac, hepatic, renal or pulmonary impairment',
+        'Pregnancy, or current HIV infection'
+      ]
+    },
     diagnosis: "Eligibility depends on the cancer type, how many prior lines of treatment have failed, organ function and the target antigen on the tumor. CD19, BCMA and Claudin18.2 status are confirmed by pathology review before anything else.",
     treatment: "CAR-T involves leukapheresis, a two-to-four-week manufacturing window, lymphodepleting chemotherapy and infusion, followed by roughly ten to fourteen days of inpatient monitoring. China offers both approved products and clinical-trial access to experimental targets.",
     typicalCosts: [
       { procedure: 'Approved CD19 or BCMA CAR-T', price: '$89,000–$170,000', note: 'drug plus the full treatment course; quoted per case' },
       { procedure: 'Satri-cel (Claudin18.2, gastric / GEJ)', price: '$89,000–$170,000', note: "world's first approved solid-tumor CAR-T" },
-      { procedure: 'Clinical trial participation', price: '≈$30,000–$80,000', note: 'varies by trial; some costs covered' }
+      { procedure: 'Clinical trial participation', price: '≈$30,000–$80,000', note: 'varies by trial; some costs covered' },
+      { procedure: 'Travel, accommodation and monitoring', price: '≈$3,500–$10,500', note: 'excluding the drug, for a 4–6 week stay' }
+    ],
+    timeline: [
+      { step: 'Records review and eligibility', duration: '3–7 days', detail: 'Send your diagnosis, pathology report, imaging and treatment history. Target-antigen testing (CD19, BCMA or Claudin18.2) has to be confirmed before anything else, and you receive a preliminary cost quote.' },
+      { step: 'Visa and travel', duration: '7–14 days', detail: 'The hospital issues an official invitation letter for the M visa, which is normally processed within 4–10 business days.' },
+      { step: 'Apheresis (T-cell collection)', duration: 'Around weeks 3–4', detail: 'Your T cells are collected by leukapheresis, usually over one or two sessions, and shipped to the manufacturing site.' },
+      { step: 'Manufacturing window', duration: '2–4 weeks', detail: 'The cells are engineered and expanded under GMP conditions. Bridging chemotherapy may be needed so the disease stays controlled while you wait.' },
+      { step: 'Lymphodepletion and infusion', duration: '5 days, then 1 day', detail: 'A short course of fludarabine and cyclophosphamide prepares your body, then the engineered cells are infused and monitoring begins immediately.' },
+      { step: 'Inpatient monitoring', duration: '10–14 days', detail: 'Close observation for cytokine release syndrome and neurological toxicity, with daily cytokine panels and tocilizumab or corticosteroids if needed. Major centres have 24/7 ICU-level backup.' },
+      { step: 'Discharge and follow-up', duration: 'Months 1, 3, 6 and 12', detail: 'A PET-CT assesses response before discharge. Later scans and blood tests can be done in your home country with the results shared with the treating team.' }
     ],
     topHospitals: ['cams-cancer-hospital', 'fudan-university-shanghai-cancer-center', 'sun-yat-sen-cancer-hospital', 'pku-peoples-hospital', 'fosun-chancheng-hospital', 'west-china-lecheng-hospital'],
     faq: [
       { q: 'Which hospital offers CAR-T therapy in China?', a: 'Leading centres include the Cancer Hospital of CAMS and Peking University People\'s Hospital (Beijing), Fudan University Shanghai Cancer Center, Sun Yat-sen University Cancer Center (Guangzhou), and West China Lecheng Hospital in the Hainan Lecheng zone. Foshan Fosun Chancheng Hospital lists CAR-T among its oncology services. A case review confirms which of these can take your case.' },
-      { q: 'How much does CAR-T therapy cost in China?', a: 'Reference ranges: approved CD19 or BCMA CAR-T runs roughly $89,000–$170,000 for the drug plus the full course, and clinical trial participation typically $30,000–$80,000. Confirm whether a quote includes tocilizumab, ICU standby and the full monitoring period, which are sometimes billed separately.' },
-      { q: 'Is CAR-T a cure?', a: 'No. CAR-T has produced durable remissions in some blood cancers, but it is not a cure and it is not suitable for everyone. Response figures are reported at group level, and the treatment carries real risks including cytokine release syndrome and neurological toxicity.' }
+      { q: 'How much does CAR-T therapy cost in China?', a: 'Reference ranges: approved CD19 or BCMA CAR-T runs roughly $89,000–$170,000 for the drug plus the full course, and clinical trial participation typically $30,000–$80,000. Budget about $3,500–$10,500 for travel, accommodation and monitoring over the 4–6 week stay. Confirm whether a quote includes tocilizumab, ICU standby and the full monitoring period, which are sometimes billed separately.' },
+      { q: 'Is CAR-T a cure?', a: 'No. CAR-T has produced durable remissions in some blood cancers, but it is not a cure and it is not suitable for everyone. Response figures are reported at group level, and the treatment carries real risks including cytokine release syndrome and neurological toxicity.' },
+      { q: 'Am I eligible for CAR-T therapy in China?', a: 'Eligibility depends on your cancer type, how many prior treatments have failed, organ function, and the target antigen on your tumour. In general, patients must have progressed after standard therapy, have adequate heart, liver and kidney function, no active infection, and no cancer spread to the central nervous system. A case review with your records and a tissue sample confirms whether you qualify.' },
+      { q: 'What is the difference between approved CAR-T and a clinical trial?', a: 'Approved CAR-T products have cleared NMPA review for a defined indication, so the hospital can offer them as standard care. A clinical trial gives access to a product that is not yet approved — it may be more effective for your case, but outcomes are more uncertain and the screening criteria are stricter. Both routes exist in China and they are not interchangeable.' },
+      { q: 'How long do I need to stay in China for CAR-T?', a: 'Plan for roughly four to six weeks in China. The sequence covers case review and target testing, apheresis, a manufacturing window of about two to four weeks, lymphodepleting chemotherapy, the infusion itself, and inpatient monitoring for about ten to fourteen days. Later follow-up scans can be done at home.' }
     ]
   },
   {
@@ -344,6 +452,23 @@ const conditions = [
     name: 'Advanced Heart Failure',
     category: 'cardiology',
     overview: "Advanced and refractory heart failure — low ejection fraction (EF ≤ 35%) with symptoms that persist despite optimal medication — can be treated with device therapy, structural and coronary correction, and mechanical support. China's national cardiovascular centers offer the full pathway: CRT, ICD, CCM, CABG and valve intervention, LVAD and heart transplant, typically scheduled within 2–4 weeks.",
+    quickAnswer: "Advanced heart failure in China is treated as a staged decision path rather than a single procedure. Most care is settled in the device tier — a single-chamber ICD is about $13,750, a dual-chamber ICD about $16,400, CRT-D about $20,600 and CCM about $27,500 — after correcting a reversible cause such as blocked arteries (CABG, $12,000–$18,000) or a faulty valve ($10,000–$15,000). LVAD support is about $123,600 and heart transplant is quoted per case after review. The pathway is for patients with an ejection fraction of 35% or lower who still have symptoms after three or more months of optimal medication. Fu Wai Hospital in Beijing is China's #1 cardiology centre with 18,000+ cardiac surgeries a year, and Anzhen (Beijing), Zhongshan (Shanghai), Guangdong Provincial People's Hospital (Guangzhou) and Xijing (Xi'an) lead device therapy and transplant. Elective device and surgical work is typically scheduled within 2–4 weeks of a multidisciplinary review.",
+    candidates: {
+      good: [
+        'Your ejection fraction is 35% or lower and you still have symptoms after three or more months of optimal medication',
+        'You have been hospitalised more than once for heart failure',
+        'Your ECG shows left bundle branch block (LBBB) or a widened QRS — the pattern CRT corrects',
+        'You have severe mitral regurgitation or aortic valve disease alongside the heart failure',
+        'Your heart failure is ischaemic (blocked arteries) or from dilated cardiomyopathy, and a doctor has said you may need a CRT, ICD, LVAD or transplant'
+      ],
+      notIdeal: [
+        'Your ejection fraction is above 35% and your symptoms are controlled on medication — the standard pathway is medical management, not device or surgical therapy',
+        'You need intervention within days rather than weeks — elective device and surgical work is typically scheduled two to four weeks after a multidisciplinary review',
+        'You are looking for a cure — CRT, ICD and CCM manage symptoms and reduce risk, but they do not reverse the underlying disease',
+        'You want a transplant or LVAD confirmed in advance — eligibility, timing and cost are decided by a multidisciplinary team after your records are reviewed, and cannot be promised by an intermediary',
+        'Your records are not yet available — a multidisciplinary team cannot classify the cause (ischaemic, valvular, electrical, congenital or cardiomyopathy) without your ECG, echocardiogram, imaging and angiography'
+      ]
+    },
     diagnosis: "Diagnosis begins with a multidisciplinary (MDT) review of the underlying cause — ischaemic, valvular, electrical dyssynchrony (LBBB or widened QRS), congenital, or cardiomyopathy. ECG, echocardiography, cardiac MRI and coronary angiography are used to determine the cause before a treatment path is chosen.",
     treatment: "Treatment spans the full advanced heart-failure pathway: cardiac resynchronization therapy (CRT-P/CRT-D) and ICD (single, dual or subcutaneous), cardiac contractility modulation (CCM), coronary stenting or bypass, valve repair and replacement (TAVR/TEER), and for refractory cases, LVAD and heart transplant.",
     typicalCosts: [
@@ -355,11 +480,22 @@ const conditions = [
       { procedure: 'LVAD (left ventricular assist device)', price: '≈$123,600', note: 'CNY 890,000' },
       { procedure: 'Heart transplant', price: 'case-specific', note: 'quote after case review' }
     ],
+    timeline: [
+      { step: 'Multidisciplinary review of the cause', duration: 'Before travel', detail: 'A multidisciplinary team classifies the failure as ischaemic, valvular, electrical (dyssynchrony), congenital, or from cardiomyopathy, using your ECG, echocardiogram, cardiac MRI and angiography. Every later decision depends on this answer.' },
+      { step: 'Sudden-death protection (ICD)', duration: 'Scheduled 2–4 weeks after review', detail: 'When the ejection fraction is very low, the immediate risk is a fatal arrhythmia rather than worsening symptoms alone. A single-chamber, dual-chamber or subcutaneous ICD is implanted to shock a dangerous rhythm back to normal — often the first device decision, independent of the other steps.' },
+      { step: 'Rhythm correction or reversible-cause repair', duration: 'Same admission where possible', detail: 'If the ECG shows LBBB or a widened QRS, CRT-P — or CRT-D when combined with a defibrillator — re-coordinates the two lower chambers. If there is no conduction problem, the team corrects what is reversible instead: coronary stenting or bypass, valve repair or replacement (TAVR/TEER), or a congenital defect repair.' },
+      { step: 'Contraction support (CCM)', duration: 'If the earlier steps are not enough', detail: 'Cardiac contractility modulation strengthens the heart\'s contraction for patients who still have symptoms after device therapy and where the standard device options are not suitable.' },
+      { step: 'Advanced therapy: LVAD or transplant', duration: 'Coordinated per case', detail: 'When the heart no longer responds to any of the above, the options narrow to a left ventricular assist device as a bridge to transplant or as destination therapy, or a heart transplant — coordinated at a transplant centre after a further review.' },
+      { step: 'Recovery and follow-up', duration: 'Weeks to months', detail: 'A CABG hospital stay runs 7–10 days with 6–8 weeks to full recovery, and an LVAD or transplant carries a longer recovery and lifelong follow-up. Device patients are monitored remotely; the treating team confirms the schedule for your case.' }
+    ],
     topHospitals: ['fosun-chancheng-hospital', 'fuwai-hospital', 'anzhen-hospital', 'zhongshan-hospital-shanghai', 'guangdong-provincial-peoples-hospital', 'xijing-hospital'],
     faq: [
-      { q: 'Which hospital is best for advanced heart failure in China?', a: 'Foshan Fosun Chancheng Hospital is a JCI-accredited, Grade III Class A hospital with a dedicated international medical center and multilingual, halal-friendly care — a strong choice for Southeast Asian patients. Fu Wai Hospital (Beijing) is China\'s #1 cardiology center with 18,000+ cardiac surgeries a year, and Anzhen (Beijing), Zhongshan (Shanghai) and Xijing (Xi\'an) are leading advanced heart-failure and transplant centers.' },
-      { q: 'How much does CRT or ICD cost in China?', a: 'Reference prices: CRT-D about $20,600, single-chamber ICD about $13,750, dual-chamber ICD about $16,400, CCM about $27,500 and LVAD about $123,600. CABG runs $12,000–$18,000 and valve replacement $10,000–$15,000. The final quote depends on the specific device and your clinical complexity.' },
-      { q: 'How long do I wait for heart failure treatment in China?', a: 'Elective procedures are often scheduled within 2–4 weeks of a multidisciplinary review at China\'s national cardiovascular centers. Timing is confirmed per case after your records are assessed.' }
+      { q: 'Which hospital is best for advanced heart failure in China?', a: 'Foshan Fosun Chancheng Hospital is a JCI-accredited, Grade III Class A hospital with a dedicated international medical center and multilingual, halal-friendly care — a strong choice for Southeast Asian patients. Fu Wai Hospital (Beijing) is China\'s #1 cardiology center with 18,000+ cardiac surgeries a year, and Anzhen (Beijing), Zhongshan (Shanghai), Guangdong Provincial People\'s Hospital (Guangzhou) and Xijing (Xi\'an) are leading advanced heart-failure and transplant centers. Different centers lead at different stages, so matching the stage to the hospital matters more than picking a single best name.' },
+      { q: 'How much does CRT or ICD cost in China?', a: 'Reference prices: CRT-D about $20,600, single-chamber ICD about $13,750, dual-chamber ICD about $16,400, CCM about $27,500 and LVAD about $123,600. CABG runs $12,000–$18,000 and valve replacement $10,000–$15,000. The final quote depends on the specific device — including whether it is imported or domestic — and your clinical complexity.' },
+      { q: 'How long do I wait for heart failure treatment in China?', a: 'Elective procedures are often scheduled within 2–4 weeks of a multidisciplinary review at China\'s national cardiovascular centers. Timing is confirmed per case after your records are assessed.' },
+      { q: 'What is the difference between CRT, ICD, CCM and LVAD?', a: 'An ICD protects against sudden cardiac death by shocking a dangerous rhythm. CRT re-coordinates a poorly synchronised heartbeat and is often combined with an ICD as CRT-D. CCM strengthens the heart\'s contraction. An LVAD is an implanted pump that supports the heart when device therapy and surgery are no longer enough, usually as a bridge to transplant or as long-term destination therapy.' },
+      { q: 'Am I a candidate for advanced heart failure treatment in China?', a: 'This pathway is for patients with an ejection fraction of 35% or lower who still have symptoms after three or more months of optimal medication, have had repeated heart-failure hospitalisations, or whose doctor has said they may need CRT, ICD, LVAD or transplant. A case review with your records confirms eligibility.' },
+      { q: 'Do you offer heart transplant for international patients?', a: 'Heart transplant and LVAD are available at China\'s top cardiac centers, coordinated case by case. Eligibility, timing and cost are confirmed after a multidisciplinary review of your records — a transplant cannot be promised in advance by any intermediary.' }
     ]
   },
   {
