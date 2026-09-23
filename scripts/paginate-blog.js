@@ -102,8 +102,8 @@ function paginateBlog(dir) {
     const pageUrl = page === 1 ? `${BASE}/blog/` : `${BASE}/blog/${page}/`;
     const canonicalTag = `\n    <link rel="canonical" href="${pageUrl}">`;
     const pageTitle = page === 1
-      ? 'Medical Tourism China Blog - Guides, Costs & Patient Stories | China Hospitals Guide'
-      : `Medical Tourism Blog — Page ${page} | China Hospitals Guide`;
+      ? 'China Hospitals Guide Blog - Guides, Costs & Patient Stories'
+      : `China Hospitals Guide Blog — Page ${page}`;
 
     // Update title
     html = html.replace(/<title>[^<]*<\/title>/, `<title>${pageTitle}</title>`);

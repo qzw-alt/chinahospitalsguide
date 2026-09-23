@@ -645,7 +645,7 @@ schema: |
         <div class="steps-grid">
             <div class="step-card">
                 <h3>1. Confirmation</h3>
-                <p>Once payment is complete, we confirm your package and guide you into case intake &mdash; what we need to get started.</p>
+                <p>Once payment is complete, we confirm your service tier and guide you into case intake &mdash; what we need to get started.</p>
             </div>
             <div class="step-card">
                 <h3>2. Case materials</h3>
@@ -668,7 +668,7 @@ schema: |
 </section>
 
 <!-- Refund Terms -->
-<section class="pricing-shell collapse-section">
+<section id="refund" class="pricing-shell collapse-section">
     <div class="pricing-band">
         <button class="collapse-toggle" aria-expanded="false">
             <h2 class="section-title">Refund terms</h2>
@@ -730,5 +730,14 @@ schema: |
             }
         });
     });
+    // linked directly (pricing.html#refund) — show the terms instead of a collapsed heading
+    if (location.hash) {
+        var target = document.getElementById(location.hash.slice(1));
+        if (target && target.classList.contains('collapse-section')) {
+            target.classList.add('open');
+            var toggle = target.querySelector('.collapse-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'true');
+        }
+    }
 })();
 </script>
