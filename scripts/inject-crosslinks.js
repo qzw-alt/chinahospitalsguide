@@ -211,6 +211,7 @@ const blogToConditions = {
   '2026-08-10-tinengotinib-bile-duct-cancer-fgfr2-resistance-china': 'liver-cancer',
   '2026-08-09-leads-biolabs-opamtistomig-mss-crc-ind-china': 'colorectal-cancer',
   'cervical-cancer-treatment-china-2026': 'cervical-cancer',
+  'breast-cancer-treatment-china-2026': 'breast-cancer',
   // Heart
   'heart-failure-treatment-china-2026': 'heart-failure',
   // Neuro
