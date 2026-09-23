@@ -212,6 +212,8 @@ const blogToConditions = {
   '2026-08-09-leads-biolabs-opamtistomig-mss-crc-ind-china': 'colorectal-cancer',
   'cervical-cancer-treatment-china-2026': 'cervical-cancer',
   'breast-cancer-treatment-china-2026': 'breast-cancer',
+  'stomach-cancer-treatment-china-2026': 'stomach-cancer',
+  'stroke-rehabilitation-china-2026': 'stroke-rehab',
   // Heart
   'heart-failure-treatment-china-2026': 'heart-failure',
   // Neuro
@@ -223,6 +225,7 @@ const blogToConditions = {
   'heart-surgery-cost-china': 'coronary-artery-disease',
   'best-cardiac-surgery-hospitals-china-2026': 'coronary-artery-disease',
   'china-vs-singapore-heart-surgery-cost': 'coronary-artery-disease',
+  'heart-valve-disease-treatment-china-2026': 'heart-valve-disease',
   // CAR-T
   'car-t-therapy-china-2026': 'car-t-therapy',
   'car-t-therapy-hospitals-china-2026': 'car-t-therapy',
