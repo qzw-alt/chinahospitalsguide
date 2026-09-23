@@ -188,15 +188,60 @@ const conditions = [
     name: 'Hip Replacement',
     category: 'orthopedics',
     overview: "Total hip replacement in China offers imported implant brands and high surgical volumes at a fraction of Western self-pay cost. Leading centers perform thousands of hip arthroplasties annually.",
+    quickAnswer: "A total hip replacement in China costs $8,000–$12,000, against $35,000–$50,000 in the US and £25,000–£35,000 for private care in the UK. Jishuitan Hospital in Beijing is China's #1 orthopedics hospital, Shanghai Sixth Hospital is #2 nationally, and West China Hospital in Chengdu is the lowest-cost top-tier option. Surgery is usually scheduled within 1–2 weeks of arrival, the hospital stay is 5–7 days, and most patients plan 3–4 weeks in China covering pre-operative assessment, surgery, early rehabilitation and a fit-to-fly check. The implant brand — DePuy Synthes, Stryker, Zimmer Biomet or Smith & Nephew — and the hospital are the main cost drivers, and a revision costs more than a primary replacement.",
+    candidates: {
+      good: [
+        'Severe hip osteoarthritis with chronic pain that no longer responds to conservative treatment',
+        'A hip fracture requiring reconstruction',
+        'Avascular necrosis (osteonecrosis) of the femoral head',
+        'A failed previous hip operation that needs revision surgery',
+        'Age 50 or over, although younger patients may also qualify — and able to plan 2–3 weeks away from work'
+      ],
+      notIdeal: [
+        'You need surgery within days — this is an elective pathway, with surgery scheduled 1–2 weeks after arrival',
+        'You cannot follow the post-operative hip precautions for the first 6–8 weeks — no bending the hip past 90 degrees, no crossing the legs and no inward rotation of the operated leg',
+        'You cannot arrange support at home for the weeks after discharge',
+        'You are not able to stop smoking before surgery, which raises the complication risk',
+        'Your chronic conditions are not yet controlled — diabetes and high blood pressure should be stabilised before travel'
+      ]
+    },
     diagnosis: "Diagnosis uses X-rays, MRI and clinical assessment. A second opinion from your existing imaging can be arranged without travel.",
     treatment: "Treatment is total hip arthroplasty (THA), with implant brand and hospital level as the main cost drivers.",
     typicalCosts: [
-      { procedure: 'Hip replacement', price: '$8,000–$12,000', note: 'vs $40,000+ in the US' }
+      { procedure: 'Hip replacement', price: '$8,000–$12,000', note: 'vs $40,000+ in the US' },
+      { procedure: 'Revision hip replacement', price: '$11,000–$22,000', note: 'higher than a primary replacement' }
+    ],
+    timeline: [
+      { step: 'Records review and treatment plan', duration: 'Before travel', detail: 'Send your hip X-ray or MRI, blood work and current medication list. The hospital reviews them and returns a treatment plan, a cost estimate and a surgeon recommendation.' },
+      { step: 'Visa invitation and travel', duration: 'Before travel, 1–2 weeks', detail: 'The hospital issues an invitation letter for the M visa and confirms your surgical slot. Surgery is scheduled within 1–2 weeks of arrival.' },
+      { step: 'Arrival and pre-operative assessment', duration: 'Days 1–2', detail: 'Airport pickup and check-in, then a pre-surgery consultation, blood tests, cardiac clearance and anaesthesia review.' },
+      { step: 'Surgery', duration: 'Day 2–3', detail: 'Total hip arthroplasty under regional or general anaesthesia, using an imported implant from DePuy Synthes, Stryker, Zimmer Biomet or Smith & Nephew.' },
+      { step: 'Hospital stay and first mobilisation', duration: '5–7 days', detail: 'You begin standing with a walker on day 1–3 and start daily physiotherapy. Pain is managed intravenously at first, then orally, and blood thinners are started to reduce clot risk.' },
+      { step: 'Early recovery and outpatient physiotherapy', duration: 'Weeks 1–2 after discharge', detail: 'Discharge to a hotel near the hospital. Walking 50–100 metres, sutures out around day 10–14, physiotherapy two to three times a week, and the hip precautions continue — no bending past 90 degrees, no crossing the legs, a raised toilet seat and a pillow between the legs at night.' },
+      { step: 'Fit-to-fly check', duration: 'Usually 2–3 weeks after surgery', detail: 'A follow-up X-ray confirms implant position, most patients stop pain medication, and the surgeon provides written clearance to fly plus continuity instructions for your own doctor.' },
+      { step: 'Recovery at home', duration: 'Weeks 4–12 and beyond', detail: 'Patients move from a cane to unaided walking, usually return to sedentary work around week 6, and report 80–90% of normal function by 8–12 weeks. Low-impact sport such as swimming, cycling or golf is typically approved at 3–6 months.' }
     ],
     topHospitals: ['jishuitan-hospital', 'shanghai-sixth-hospital', 'pku-third-hospital', 'west-china-hospital'],
+    // Per-hospital ranges from the named table published in /blog/hip-replacement-cost-china.html.
+    // Guangzhou Royallee Orthopedic is not in our directory, so its row is omitted rather than guessed at.
+    hospitalPrices: {
+      note: 'Indicative ranges for international self-pay patients, including the implant, the surgical stay and post-operative physiotherapy. Implant brand and material — ceramic-on-polyethylene, ceramic-on-ceramic or metal-on-polyethylene — affect the final quote, as does whether you need revision work. Always request a written itemised quote before committing.',
+      columns: ['Total hip replacement', 'Revision hip replacement'],
+      rows: [
+        { hospital_id: 'west-china-hospital', values: ['$8,000–$12,000', '$12,000–$16,000'] },
+        { hospital_id: 'shanghai-sixth-hospital', values: ['$9,000–$14,000', '$13,000–$18,000'] },
+        { hospital_id: 'ruijin-hospital', values: ['$9,500–$14,000', '$13,000–$18,000'] },
+        { hospital_id: 'jishuitan-hospital', values: ['$10,000–$15,000', '$14,000–$20,000'] },
+        { hospital_id: 'pumch', values: ['$11,000–$16,000', '$15,000–$22,000'] }
+      ]
+    },
     faq: [
-      { q: 'How much does a hip replacement cost in China?', a: 'A total hip replacement typically runs $8,000–$12,000 in China. Price depends mainly on implant brand and hospital level.' },
-      { q: 'Which hospital is best for hip replacement in China?', a: 'Jishuitan Hospital and Shanghai Sixth Hospital lead hip replacement volumes in China, with Peking University Third Hospital and West China Hospital as strong alternatives.' }
+      { q: 'How much does a hip replacement cost in China?', a: 'A total hip replacement typically runs $8,000–$12,000 in China, against $35,000–$50,000 in the US and £25,000–£35,000 for private care in the UK. Price depends mainly on implant brand and hospital level, and a revision hip replacement runs higher at roughly $11,000–$22,000.' },
+      { q: 'Which hospital is best for hip replacement in China?', a: 'Jishuitan Hospital in Beijing is China\'s #1 orthopedics hospital and Shanghai Sixth Hospital is #2, with Peking University Third Hospital and West China Hospital as strong alternatives — West China is usually the least expensive of the four. All run high-volume joint replacement programmes using the same international implant brands as Western hospitals.' },
+      { q: 'How long do I need to stay in China for hip replacement?', a: 'Plan for 3–4 weeks in total: arrival and pre-operative assessment, surgery, a 5–7 day hospital stay, then early recovery and outpatient physiotherapy. Most surgeons want two to three weeks after the operation before they clear you to fly.' },
+      { q: 'What is included in the hip replacement package price in China?', a: 'Typical packages cover the pre-surgery consultations and blood tests, the hip implant, surgery and anaesthesia, a 5–7 day private or semi-private room, post-operative medication and wound care, daily physiotherapy, an English-speaking coordinator, airport pickup and a post-discharge follow-up consultation. Flights, hotel, travel insurance and companion costs are not included.' },
+      { q: 'Can I choose my implant brand?', a: 'Yes. Surgeons at China\'s top orthopedic hospitals use DePuy Synthes, Stryker, Zimmer Biomet and Smith & Nephew, all of which are available, and will discuss the bearing surface with you based on your age, activity level and bone quality. Ceramic-on-polyethylene is the most commonly recommended combination for durability.' },
+      { q: 'What are the movement restrictions after hip replacement?', a: 'For the first 6–8 weeks most surgeons ask you to avoid bending the hip past 90 degrees, crossing your legs and rotating the operated leg inward — these protect the new joint from dislocation. You will also use a raised toilet seat and sleep with a pillow between your legs. Your surgeon gives you a personalised set of precautions before discharge.' }
     ]
   },
   {
@@ -204,15 +249,52 @@ const conditions = [
     name: 'Spine Surgery & Disc Herniation',
     category: 'orthopedics',
     overview: "Spine surgery — from lumbar fusion and decompression to spinal deformity correction — is a core strength of China's top orthopedic centers, which perform high volumes with modern minimally invasive techniques.",
+    quickAnswer: "Spine surgery in China costs $5,000–$8,000 for a microdiscectomy, $7,000–$12,000 for a laminectomy and $12,000–$18,000 for a one- or two-level spinal fusion — against $60,000–$110,000 for the same fusion in the US. Artificial disc replacement runs $15,000–$25,000 and scoliosis correction $22,000–$38,000. Jishuitan Hospital in Beijing is China's #1 orthopedics hospital, with Shanghai Changhai Hospital, Peking University Third Hospital and West China Hospital as high-volume spine centres. Surgery is usually scheduled within 2–3 weeks of a records review, and most patients plan 3–4 weeks in China: two to three days of pre-operative assessment, a 5–10 day hospital stay depending on the procedure, then 10–14 days of follow-up before the surgeon clears them to fly. Intraoperative neuromonitoring is used on every case at the top centres.",
+    candidates: {
+      good: [
+        'A disc herniation, spinal stenosis or spondylolisthesis that needs discectomy, laminectomy or fusion',
+        'A spinal deformity such as scoliosis or adult deformity requiring correction',
+        'You can plan three to four weeks ahead — this is an elective pathway, not emergency surgery',
+        'You can sit through a 10–14 hour international flight',
+        'You can travel with a companion, or arrange rehabilitation and follow-up with a doctor at home'
+      ],
+      notIdeal: [
+        'Your insurance covers the procedure at home with low out-of-pocket cost',
+        'You need highly specialised surgery — for example spinal cord injury or spinal cancer',
+        'You have severe mobility limitations that prevent air travel',
+        'You need emergency surgery within days',
+        'You need extensive local rehabilitation that cannot be arranged after you return home'
+      ]
+    },
     diagnosis: "Diagnosis uses MRI, CT and X-rays. A coordinated spine MRI can usually be arranged within 24–48 hours, with a specialist review.",
     treatment: "Treatment ranges from conservative care and injection to microdiscectomy, fusion and deformity surgery. Cost varies widely by procedure type and implant hardware.",
     typicalCosts: [
-      { procedure: 'Spine surgery', price: '$10,000–$18,000', note: 'varies by procedure' }
+      { procedure: 'Spine surgery', price: '$10,000–$18,000', note: 'varies by procedure' },
+      { procedure: 'Microdiscectomy', price: '$5,000–$8,000', note: 'vs $25,000–$40,000 in the US' },
+      { procedure: 'Laminectomy (decompression)', price: '$7,000–$12,000', note: 'vs $35,000–$65,000 in the US' },
+      { procedure: 'Spinal fusion (1–2 levels)', price: '$12,000–$18,000', note: 'vs $60,000–$110,000 in the US' },
+      { procedure: 'Artificial disc replacement', price: '$15,000–$25,000', note: 'vs $80,000–$150,000 in the US' },
+      { procedure: 'Scoliosis correction', price: '$22,000–$38,000', note: 'vs $100,000–$250,000 in the US' },
+      { procedure: 'Revision spine surgery', price: '$18,000–$35,000', note: 'for failed previous surgery' }
+    ],
+    timeline: [
+      { step: 'Records review and video consultation', duration: 'Weeks 1–4 before travel', detail: 'Send your MRI or CT discs and history. You get a video consultation with a spine surgeon, and two or three hospitals are usually compared before you choose.' },
+      { step: 'Treatment plan, quote and visa invitation', duration: 'Before travel', detail: 'The hospital issues a detailed treatment plan, a written cost quote and the invitation letter for the M visa, which is normally processed in 5–10 business days.' },
+      { step: 'Arrival and pre-operative assessment', duration: 'Days 1–2', detail: 'Airport pickup by the international coordinator, then a full physical examination, any repeat imaging, a final consultation with your surgeon and anaesthesia clearance.' },
+      { step: 'Surgery', duration: 'Day 3', detail: 'Between two and six hours depending on complexity. Intraoperative neuromonitoring runs throughout, alerting the surgeon to any impending nerve issue. Major procedures go to intensive care for the first 24 hours.' },
+      { step: 'Hospital stay and early mobilisation', duration: '5–10 days', detail: 'Pain management and physiotherapy begin on day 1–2, and most patients walk independently by day 4–5. You are discharged to a hotel with written care instructions.' },
+      { step: 'Outpatient physiotherapy and follow-up', duration: 'Weeks 2–3', detail: 'Daily outpatient physiotherapy and surgeon follow-up two to three times a week. Sutures come out around day 12–14.' },
+      { step: 'Fit-to-fly clearance', duration: 'Day 14–21 after surgery', detail: 'The surgeon gives written clearance to fly and continuity instructions for your home physician. Most patients are cleared between two and three weeks after the operation.' },
+      { step: 'Recovery at home', duration: 'Weeks 3–12', detail: 'Rehabilitation continues at home. Request your complete records in English before discharge, and establish care with a local spine specialist so follow-up is continuous.' }
     ],
     topHospitals: ['jishuitan-hospital', 'pku-third-hospital', 'shanghai-changhai-hospital', 'west-china-hospital'],
     faq: [
-      { q: 'How much does spine surgery cost in China?', a: 'Spine surgery typically runs $10,000–$18,000 depending on the procedure and implant hardware, versus $40,000+ in the US.' },
-      { q: 'Which hospital is best for spine surgery in China?', a: 'Jishuitan Hospital is China\'s leading spine surgery center, with Peking University Third Hospital and Shanghai Changhai Hospital as strong referral centers.' }
+      { q: 'How much does spine surgery cost in China?', a: 'Cost depends on the procedure: a microdiscectomy runs $5,000–$8,000, a laminectomy $7,000–$12,000, a one- or two-level spinal fusion $12,000–$18,000, artificial disc replacement $15,000–$25,000 and scoliosis correction $22,000–$38,000. The same fusion costs $60,000–$110,000 in the US. Implant hardware and procedure complexity drive the final quote.' },
+      { q: 'Which hospital is best for spine surgery in China?', a: 'Jishuitan Hospital in Beijing is China\'s #1 orthopedics hospital and a leading spine centre. Shanghai Changhai Hospital, Peking University Third Hospital and West China Hospital in Chengdu are high-volume referral centres for minimally invasive and complex spine work. The right choice depends on your procedure.' },
+      { q: 'How long do I need to stay in China for spine surgery?', a: 'Plan for 3–4 weeks: two to three days of pre-operative assessment, a hospital stay of 5–10 days depending on the procedure, then 10–14 days of follow-up and physiotherapy before you are cleared to fly. Most surgeons want 14–21 days after surgery before air travel.' },
+      { q: 'Is spine surgery in China safe?', a: 'At the top-tier hospitals, yes. Look for JCI accreditation, ask about your surgeon\'s annual spine volume — 100 or more procedures a year indicates experience — and confirm that intraoperative neuromonitoring is used. Surgical site infection rates at Chinese spine centres run 0.5–1.5%, in line with the 1–2% reported in the US, and major neurological complication rates are below 0.5% at experienced centres.' },
+      { q: 'What implants do Chinese hospitals use?', a: 'Top hospitals use imported, NMPA-approved implants from Medtronic, DePuy Synthes, Zimmer Biomet and Stryker — many are also FDA-cleared or CE-marked. Some centres also use domestic implants, which cost less; ask which you are being quoted for.' },
+      { q: 'Can I fly home after spine surgery?', a: 'Most patients are cleared to fly 14–21 days after surgery. Business class or extra legroom is worth considering for a long flight, and you should get up and move regularly. Your surgeon confirms the timing for your specific procedure.' }
     ]
   },
   {
@@ -252,15 +334,50 @@ const conditions = [
     name: 'IVF & Fertility Treatment',
     category: 'obgyn',
     overview: "China's top fertility centers, led by Peking University Third Hospital, perform among the highest IVF volumes in Asia, with success rates comparable to leading Western clinics at a fraction of the cost.",
+    quickAnswer: "An IVF cycle in China costs $3,000–$5,500, or $5,500–$8,500 with PGT-A genetic screening — against $25,000–$45,000 in the US. Peking University Third Hospital in Beijing is China's #1 fertility centre and performs 22,000+ cycles a year, with Fudan University Women's Hospital and Zhejiang University Women's Hospital as leading options in the east. Treatment in China is legally restricted to married heterosexual couples who can provide a notarised marriage certificate; single people, unmarried and same-sex couples are not eligible, and surrogacy is not available in China. A full cycle runs six to eight weeks from first consultation to pregnancy test, with 8–14 days of ovarian stimulation and a two-week wait after transfer.",
+    candidates: {
+      good: [
+        'You are a married heterosexual couple and can provide a marriage certificate with a notarised Chinese translation',
+        'Both partners have valid passports and can complete the required screening — HIV, hepatitis B and C, and syphilis',
+        'The female partner is under 49, which is the usual upper limit and varies by clinic',
+        'You have documented infertility, typically a year or more of trying to conceive',
+        'You can stay in China for the four to six weeks a full cycle takes, including the two-week wait after transfer'
+      ],
+      notIdeal: [
+        'You are single, or part of an unmarried or same-sex couple — Chinese clinics cannot treat you',
+        'You are seeking surrogacy or gender selection, both of which are illegal in China',
+        'You need extensive English-language support at every step — Thailand has more established English-first medical tourism infrastructure',
+        'You want a clinic with short waiting times — Peking University Third Hospital in particular has reported waits of three to six months',
+        'You cannot provide a notarised marriage certificate before treatment starts, which is required regardless of nationality'
+      ]
+    },
     diagnosis: "Diagnosis includes ovarian reserve testing (AMH, FSH), semen analysis, ultrasound and, when needed, genetic screening.",
     treatment: "Treatment spans ovulation induction, IUI, IVF/ICSI, egg freezing and PGT genetic testing. A full cycle is typically $3,000–$8,000.",
     typicalCosts: [
-      { procedure: 'IVF cycle', price: '$3,000–$8,000', note: 'vs $15,000–$25,000 in the US' }
+      { procedure: 'IVF cycle', price: '$3,000–$8,000', note: 'vs $15,000–$25,000 in the US' },
+      { procedure: 'Standard IVF cycle (no ICSI, no genetic testing)', price: '$3,000–$5,500', note: 'clinic fee plus medication' },
+      { procedure: 'IVF with ICSI', price: '$3,500–$6,500', note: 'for male factor infertility' },
+      { procedure: 'IVF with PGT-A genetic screening', price: '$5,500–$8,500', note: 'vs $25,000–$45,000 in the US' },
+      { procedure: 'Egg freezing (per cycle)', price: '$2,500–$4,500', note: 'storage charged separately' },
+      { procedure: 'Donor egg IVF', price: '$6,000–$12,000', note: 'vs $35,000–$60,000 in the US' }
+    ],
+    timeline: [
+      { step: 'Initial consultation and fertility testing', duration: '2–4 weeks', detail: 'Medical history, fertility testing and documentation review — including the marriage certificate and its notarised translation, which has to be in place before treatment can start.' },
+      { step: 'Treatment planning', duration: '1–2 weeks', detail: 'The clinic selects your stimulation protocol, prescribes medication and confirms which add-ons — ICSI, PGT-A, freezing — apply to your case.' },
+      { step: 'Ovarian stimulation', duration: '8–14 days', detail: 'Daily hormone injections with frequent ultrasound and blood monitoring, typically 8–12 scans, to track follicle growth and time the retrieval.' },
+      { step: 'Egg retrieval', duration: '1 day', detail: 'An outpatient procedure under sedation. Sperm is collected the same day.' },
+      { step: 'Fertilisation and embryo culture', duration: '3–6 days', detail: 'Laboratory fertilisation by IVF or ICSI, then embryo development to day 3 or day 5. PGT-A biopsy, if you are having it, is taken at this stage.' },
+      { step: 'Embryo transfer', duration: '1 day', detail: 'The best embryo, or embryos, are transferred to the uterus. Any remaining embryos can be vitrified for future cycles.' },
+      { step: 'Two-week wait and pregnancy test', duration: '14 days', detail: 'Progesterone support continues, then a beta-hCG blood test confirms whether the cycle has worked.' }
     ],
     topHospitals: ['pku-third-hospital', 'fudan-womens-hospital', 'zhejiang-womens-hospital', 'sir-run-run-shaw-hospital'],
     faq: [
-      { q: 'How much does IVF cost in China?', a: 'An IVF cycle typically runs $3,000–$8,000 in China, versus $15,000–$25,000 in the US. Final cost depends on protocol and medication.' },
-      { q: 'Which hospital is best for IVF in China?', a: 'Peking University Third Hospital in Beijing is China\'s #1 fertility center. Fudan Women\'s Hospital and Zhejiang Women\'s Hospital are top alternatives in the east.' }
+      { q: 'How much does IVF cost in China?', a: 'A standard IVF cycle runs $3,000–$5,500, ICSI adds roughly $500–$1,500, and PGT-A genetic screening $2,000–$4,000 — so a cycle with genetic testing lands at $5,500–$8,500. The same treatment costs $25,000–$45,000 in the US. Medication, embryo freezing and donor materials are often quoted separately, so ask for a fully itemised quote.' },
+      { q: 'Which hospital is best for IVF in China?', a: 'Peking University Third Hospital in Beijing is China\'s #1 fertility center — the birthplace of the country\'s first IVF baby in 1988, performing 22,000+ cycles a year. Fudan University Women\'s Hospital in Shanghai and Zhejiang University Women\'s Hospital in Hangzhou are the leading alternatives in the east, and Sir Run Run Shaw Hospital is a further Hangzhou option.' },
+      { q: 'Who is eligible for IVF in China?', a: 'Chinese law restricts assisted reproduction to married heterosexual couples, so you must provide a marriage certificate with a notarised Chinese translation, regardless of nationality. Both partners need valid passports and screening for HIV, hepatitis B and C and syphilis, and the female partner is usually required to be under 49. Single people, unmarried couples and same-sex couples cannot be treated, and surrogacy and gender selection are illegal in China.' },
+      { q: 'How long does an IVF cycle take in China?', a: 'Plan for six to eight weeks from first consultation to pregnancy test: two to four weeks of consultation and testing, one to two weeks of treatment planning, 8–14 days of ovarian stimulation, egg retrieval, three to six days of embryo culture, the transfer, and then a 14-day wait. Most patients budget four to six weeks physically in China.' },
+      { q: 'What is not included in the quoted IVF cycle price?', a: 'Watch for these, which hospitals often quote separately: medication ($800–$2,500 per cycle if not bundled), ICSI ($500–$1,500), embryo freezing ($300–$800 a year), PGT-A ($2,000–$4,000), donor sperm ($500–$1,500) or donor eggs ($4,000–$8,000), plus flights ($800–$2,500) and accommodation ($600–$3,000 for 14–21 days). A realistic all-in budget for one cycle is $6,000–$18,000.' },
+      { q: 'What are IVF success rates in China?', a: 'At top-tier Chinese clinics, published rates for clinical pregnancy are 55–65% for women under 35, 45–55% at 35–37, 35–45% at 38–40 and 22–30% at 41–42, falling to 10–18% over 42 using the patient\'s own eggs. These are per-cycle figures for confirmed fetal heartbeat, not live birth, and they vary with diagnosis, embryo quality and whether PGT-A was used.' }
     ]
   },
   {
@@ -387,15 +504,52 @@ const conditions = [
     name: 'Dental Implants',
     category: 'dental',
     overview: "Dental implants in China are delivered at high volume with imported implant brands at a fraction of Western pricing. Shanghai and Guangzhou dental hospitals are national leaders.",
+    quickAnswer: "A dental implant in China costs $620–$1,000 for a Korean brand such as Osstem or Dentium, or $1,000–$1,700 for a premium brand such as Straumann or Nobel Biocare — against $3,000–$6,000 for a single implant in the US. An All-on-4 full-arch restoration runs $10,000–$18,000, against $25,000–$55,000 in the US. China's volume-based procurement reform cut public-hospital implant prices by an average of 55% from 2023, and that reduction has now flowed through to patient prices. Shanghai Jiao Tong University Dental Hospital and Guangzhou Dental Hospital are the leading dental centres in our directory. Placing a single implant takes 30–60 minutes under local anaesthetic and needs 5–7 days in China; the permanent crown is fitted 3–6 months later, once osseointegration is complete.",
+    candidates: {
+      good: [
+        'You are missing one or more teeth, with adequate bone volume or bone loss that can be managed with grafting',
+        'You can stay 5–7 days for a single implant, or 10–14 days for an All-on-4 or All-on-6 full-arch restoration',
+        'You can return to China for the permanent crown 3–6 months later, or your local dentist can take impressions instead',
+        'Your local dentist is willing to co-manage the case and can service the implant brand you choose',
+        'You are fit to fly and can wait 5–7 days after placement before travelling home'
+      ],
+      notIdeal: [
+        'Your diabetes is uncontrolled — an HbA1c above 8% significantly raises the risk of implant failure',
+        'You smoke and cannot stop — smokers have two to three times the implant failure rate, and most surgeons require two to four weeks of cessation before and after surgery',
+        'You have severe osteoporosis, which can make implant integration unreliable',
+        'You are immunocompromised — for example on active chemotherapy, after a recent organ transplant, or with autoimmune disease requiring immunosuppression',
+        'You grind your teeth heavily and will not use a night guard — excessive occlusal forces can cause implants to fail'
+      ]
+    },
     diagnosis: "Evaluation includes panoramic X-ray or CBCT to assess bone quality and plan implant placement.",
     treatment: "Treatment includes implant placement, abutment and crown, with options like All-on-4 for full-arch restoration.",
     typicalCosts: [
-      { procedure: 'Dental implant', price: '$800–$2,500', note: 'vs $3,000–$6,000 in the US' }
+      { procedure: 'Dental implant', price: '$800–$2,500', note: 'vs $3,000–$6,000 in the US' },
+      { procedure: 'Single implant, Korean brand (Osstem, Dentium)', price: '$620–$1,000', note: 'per implant' },
+      { procedure: 'Single implant, premium brand (Straumann, Nobel Biocare)', price: '$1,000–$1,700', note: 'per implant' },
+      { procedure: 'All-on-4 full-arch restoration', price: '$10,000–$18,000', note: 'vs $25,000–$55,000 in the US' },
+      { procedure: 'Bone graft', price: '$200–$600', note: 'vs $1,000–$3,000 in the US' },
+      { procedure: 'Sinus lift', price: '$300–$700', note: 'vs $1,500–$4,000 in the US' },
+      { procedure: 'Permanent crown (per tooth)', price: '$155–$620', note: 'vs $800–$1,500 in the US' }
+    ],
+    timeline: [
+      { step: 'Records review and written quote', duration: '2–6 weeks before travel', detail: 'Send a panoramic X-ray or CT scan to the hospital\'s international department — most accept digital files by email or WeChat. A treatment plan and quote come back within 48–72 hours.' },
+      { step: 'Visa invitation and travel', duration: 'Before travel', detail: 'The hospital issues an invitation letter for the M visa. Confirm at this stage which implant brand you are being quoted for, and that your dentist at home can service it.' },
+      { step: 'Arrival', duration: 'Day 1', detail: 'Airport pickup by the hospital coordinator and hotel check-in.' },
+      { step: 'Consultation, CT scan and surgical planning', duration: 'Day 2', detail: 'In-person examination, final CT scan, 3D-printed surgical guide planning if needed, and consent.' },
+      { step: 'Implant surgery', duration: 'Day 3–4', detail: 'Single implant: 30–60 minutes under local anaesthetic. All-on-4 or All-on-6: two to three hours under general anaesthesia or deep sedation, with temporary teeth placed the same day.' },
+      { step: 'Post-operative check', duration: 'Days 5–7', detail: 'Wound review, suture removal if needed, and soft-diet guidance. Most surgeons ask you to wait 5–7 days after placement before flying.' },
+      { step: 'Final check and travel clearance', duration: 'Days 8–10', detail: 'Final review, temporary crown impression if you are on an immediate-loading protocol, and written clearance to fly home.' },
+      { step: 'Permanent crown or bridge', duration: '3–6 months later, 2–3 days in China', detail: 'Once osseointegration is complete the permanent restoration is fitted — either on a short return trip, or by your local dentist taking impressions and sending them to a Chinese lab.' }
     ],
     topHospitals: ['shanghai-dental-hospital', 'guangzhou-dental-hospital'],
     faq: [
-      { q: 'How much do dental implants cost in China?', a: 'Dental implants typically run $800–$2,500 in China, versus $3,000–$6,000 in the US, depending on the implant brand and clinic.' },
-      { q: 'Which hospital is best for dental implants in China?', a: 'Shanghai Jiao Tong University Dental Hospital and Guangzhou Dental Hospital are China\'s leading dental centers for implants and oral surgery.' }
+      { q: 'How much do dental implants cost in China?', a: 'A single implant runs $620–$1,000 for a Korean brand such as Osstem or Dentium, or $1,000–$1,700 for a premium brand such as Straumann or Nobel Biocare — against $3,000–$6,000 in the US. An All-on-4 full-arch restoration costs $10,000–$18,000. The VBP reform has pushed public-hospital prices down by an average of 55% since 2023, and that has flowed through to patient prices.' },
+      { q: 'Which hospital is best for dental implants in China?', a: 'Shanghai Jiao Tong University Dental Hospital and Guangzhou Dental Hospital are the leading dental centers in our directory for implants and oral surgery. Guangzhou has the highest concentration of dental laboratories in China, which means faster turnaround on custom crowns.' },
+      { q: 'What is China\'s VBP dental implant policy?', a: 'Volume-Based Procurement began in 2022 and covered dental implants by 2023. The government negotiates bulk purchase prices on behalf of public hospitals, and the Sichuan province tender produced a 55% average price reduction — some implant systems now cost hospitals under ¥900 (about $133) per unit. Public hospitals that participate must use the negotiated prices, which is what pulled patient prices down so sharply.' },
+      { q: 'How long do I need to stay in China for dental implants?', a: 'Budget 5–7 days for a single implant: consultation and planning, placement, a post-operative check and clearance to fly. For All-on-4 or All-on-6, plan 10–14 days, because same-day temporary teeth are fitted and the surgeon will want to review the healing before you travel. The permanent crown needs a separate visit 3–6 months later.' },
+      { q: 'Will my dentist at home support implants placed in China?', a: 'Most will. Ask the hospital for your records in English, including the implant brand, model and dimensions, so your dentist can order the correct components for future maintenance. Major brands including Straumann and Nobel Biocare have global distributor networks. Confirm your dentist is willing to co-manage the case before you travel — it is the most common practical problem with dental work done abroad.' },
+      { q: 'What if I need bone grafting?', a: 'Bone grafting adds $200–$600 in China, against $1,000–$3,000 in the US, and a sinus lift adds $300–$700 against $1,500–$4,000. If you need significant grafting, ask the hospital whether it should be done in China as a staged procedure or whether your local dentist can handle it before or after implant placement.' }
     ]
   },
   {
