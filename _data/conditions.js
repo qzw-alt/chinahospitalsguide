@@ -41,15 +41,50 @@ const conditions = [
     name: 'Lung Cancer',
     category: 'oncology',
     overview: "Lung cancer is among the most common cancers worldwide. China's top cancer centers offer surgery, radiotherapy, targeted therapy, immunotherapy and clinical trials, with access to newer agents often before broad Western availability.",
+    quickAnswer: "Lung cancer treatment in China costs $15,000–$30,000 for a lobectomy and $30,000–$60,000 for a full course adding chemotherapy or immunotherapy — against $80,000–$150,000 and $150,000–$250,000 in the US. Domestically produced PD-1 inhibitors run $10,000–$18,000 a year, versus about $150,000 in the US, and a full radiotherapy course costs $10,000–$18,000. The Cancer Hospital of CAMS in Beijing is recorded in our directory as first in oncology nationally, with Fudan University Shanghai Cancer Center, Sun Yat-sen University Cancer Center and Tianjin Medical University Cancer Institute as the other leading options. Records, pathology and molecular testing (EGFR, ALK, PD-L1) are reviewed before you travel, and treatment typically starts two to four weeks after that review. A surgical episode takes 3–4 weeks in China; radiotherapy or immunotherapy courses run 4–8 weeks.",
+    candidates: {
+      good: [
+        'Your pathology report, CT or PET imaging and molecular test results (EGFR, ALK, PD-L1) are available to send for review',
+        'You have early-stage disease being considered for lobectomy — 1.5 to 3 hours of surgery with 7–14 days as an inpatient',
+        'You have stage III–IV disease whose plan centres on systemic therapy, where molecular testing and trial access matter most',
+        'You have progressed on standard therapy and want to explore clinical trials — China runs a large portfolio of active lung cancer trials at the major centres',
+        'You can stay 3–4 weeks for a surgical episode, or 4–8 weeks for a radiotherapy or immunotherapy course'
+      ],
+      notIdeal: [
+        'You need treatment to start immediately — records review takes about 48 hours and treatment typically begins two to four weeks after that',
+        'You want a guaranteed outcome — top thoracic centres report 1–2% 30-day mortality after lung surgery, but no centre can promise how your particular tumour will respond',
+        'You cannot travel for 4–8 weeks if your plan is a radiotherapy or immunotherapy course',
+        'You want a fixed total price before staging is complete — the final quote depends on stage, the plan and which drugs the regimen uses',
+        'You are expecting the domestic PD-1 price to apply to an imported drug — the $10,000–$18,000 a year figure is for domestically produced inhibitors such as sintilimab, toripalimab and camrelizumab'
+      ]
+    },
     diagnosis: "Diagnosis combines low-dose CT, PET-CT, biopsy and molecular profiling. A coordinated CT or PET-CT can usually be arranged within 24–48 hours.",
     treatment: "Treatment depends on stage and mutation status: surgery for early disease, plus radiotherapy, chemotherapy, targeted therapy and immunotherapy. The First Affiliated Hospital of Guangzhou Medical University hosts China's national respiratory disease research center.",
     typicalCosts: [
-      { procedure: 'Lung cancer treatment', price: '$8,000–$20,000', note: 'varies by stage and protocol' }
+      { procedure: 'Lung cancer treatment', price: '$8,000–$20,000', note: 'varies by stage and protocol' },
+      { procedure: 'Lobectomy (lung cancer surgery)', price: '$15,000–$30,000', note: 'vs $80,000–$150,000 in the US' },
+      { procedure: 'Full course (surgery + chemotherapy or immunotherapy)', price: '$30,000–$60,000', note: 'vs $150,000–$250,000 in the US' },
+      { procedure: 'PD-1 immunotherapy (per year)', price: '$10,000–$18,000', note: 'domestic product; vs ~$150,000 in the US' },
+      { procedure: 'Radiation therapy (full course)', price: '$10,000–$18,000', note: 'vs $50,000–$80,000 in the US' },
+      { procedure: 'Proton therapy', price: '$40,000–$60,000', note: 'vs ~$150,000 in the US' }
+    ],
+    timeline: [
+      { step: 'Records review', duration: '48 hours', detail: 'Send your pathology report, CT or PET imaging, prior treatment records and molecular test results (EGFR, ALK, PD-L1). This step is free.' },
+      { step: 'Treatment plan and written quote', duration: '1–2 weeks', detail: 'Hospital oncologists review the case and issue a written plan with a cost estimate, so you can compare centres before committing.' },
+      { step: 'Booking and visa invitation', duration: '1–2 weeks', detail: 'Your slot is confirmed and the hospital issues the invitation letter for the medical visa.' },
+      { step: 'Travel and staging workup', duration: 'Days 1–3', detail: 'Airport pickup, then repeat imaging if needed and a pathology review, followed by a multidisciplinary team (MDT) consultation and confirmation of the plan.' },
+      { step: 'Treatment', duration: 'Week 1–2', detail: 'Either surgery — a lobectomy takes 1.5 to 3 hours — or the start of a chemotherapy, immunotherapy or radiotherapy course.' },
+      { step: 'Recovery', duration: '2–4 weeks', detail: '7–14 days as an inpatient after surgery; systemic therapy is usually given as outpatient cycles every 2–3 weeks.' },
+      { step: 'Return and follow-up', duration: 'Ongoing', detail: 'A discharge summary and scan schedule for your home oncologist, with tele-consult follow-ups and return visit planning where needed.' }
     ],
     topHospitals: ['cams-cancer-hospital', 'sun-yat-sen-cancer-hospital', 'fudan-university-shanghai-cancer-center', 'tianjin-medical-university-cancer', 'first-affiliated-guangzhou-medical'],
     faq: [
-      { q: 'Which hospital is best for lung cancer in China?', a: 'The Cancer Hospital of CAMS in Beijing is China\'s #1 oncology center, and Sun Yat-sen University Cancer Center in Guangzhou is a top-3 national cancer hospital. Both offer surgery, radiotherapy and targeted therapy.' },
-      { q: 'How much does lung cancer treatment cost in China?', a: 'Treatment typically ranges $8,000–$20,000 depending on stage, surgery vs systemic therapy, and drug choice. A case review with your pathology report gives a realistic estimate.' }
+      { q: 'How much does lung cancer treatment cost in China?', a: 'A lobectomy runs $15,000–$30,000, and a full course including chemotherapy or immunotherapy $30,000–$60,000, against $80,000–$150,000 and $150,000–$250,000 in the US. Domestically produced PD-1 immunotherapy costs $10,000–$18,000 a year versus about $150,000 in the US, a full radiotherapy course is $10,000–$18,000, and proton therapy is $40,000–$60,000. Final cost depends on stage and plan.' },
+      { q: 'Which hospital is best for lung cancer in China?', a: 'The Cancer Hospital of CAMS in Beijing is recorded in our directory as first in oncology nationally and has the highest lung cancer surgical volume in China. Fudan University Shanghai Cancer Center has strong molecular testing and immunotherapy programmes and suits stage III–IV patients whose plan centres on systemic therapy, while Sun Yat-sen University Cancer Center in Guangzhou and Tianjin Medical University Cancer Institute are further leading options.' },
+      { q: 'How long does lung cancer treatment take in China?', a: 'Records review takes about 48 hours and a written plan and quote arrive within one to two weeks. Treatment usually starts two to four weeks after the review. For surgery, plan a 3–4 week stay in China; for a radiotherapy or immunotherapy course, 4–8 weeks.' },
+      { q: 'Can I access immunotherapy and targeted therapy in China?', a: 'Yes. China has several domestically developed PD-1 inhibitors — including sintilimab, toripalimab and camrelizumab — at 75–90% below US prices, alongside EGFR TKIs and a large portfolio of active clinical trials at the major cancer centres. EGFR, ALK and PD-L1 testing determines which of these apply to your tumour.' },
+      { q: 'What do I need to send to start the process?', a: 'The latest pathology report, CT or PET imaging, prior treatment records, and molecular test results (EGFR, ALK, PD-L1). The hospital reviews them in about 48 hours and issues a written treatment plan and cost estimate before you book travel.' },
+      { q: 'Is proton therapy available in China, and what does it cost?', a: 'Yes. A full proton therapy course in China costs $40,000–$60,000 against roughly $150,000 in the US. It is not appropriate for every lung cancer case, and whether it adds anything over standard radiotherapy is a decision your radiation oncologist has to make from your imaging and staging.' }
     ]
   },
   {
@@ -57,15 +92,46 @@ const conditions = [
     name: 'Breast Cancer',
     category: 'oncology',
     overview: "Breast cancer treatment in China is delivered at high volumes with outcomes comparable to Western centers, combining surgery, radiotherapy, chemotherapy, hormone therapy and targeted agents.",
+    quickAnswer: "Breast cancer treatment in China costs $8,000–$15,000 for surgery (mastectomy or lumpectomy) and $20,000–$40,000 for a full course adding radiotherapy and systemic therapy — against $50,000–$80,000 and $100,000–$180,000 in the US. Treatment is planned on two axes at once: the stage, and the tumour's hormone-receptor and HER2 status, which together decide the drugs you are offered. The Cancer Hospital of CAMS in Beijing, Sun Yat-sen University Cancer Center in Guangzhou and Fudan University Shanghai Cancer Center are all recorded in the national top three for oncology in our directory, with Fudan University Women's Hospital a specialist option in Shanghai. Records, pathology and receptor status can be reviewed before you travel, and surgery is typically scheduled within two to four weeks once a plan is agreed.",
+    candidates: {
+      good: [
+        'Your pathology report includes hormone-receptor (oestrogen and progesterone) and HER2 status — the two results that decide which drugs apply',
+        'Your disease has been staged: early-stage, locally advanced or metastatic, each of which takes a different treatment order',
+        'You have early-stage disease and are deciding between breast-conserving surgery with radiotherapy and a mastectomy',
+        'You are being considered for immediate reconstruction, which needs assessment of your tumour, your radiation plan and your general health first',
+        'You are seeking a second opinion on your pathology and receptor status before committing to a plan at home'
+      ],
+      notIdeal: [
+        'You want immediate reconstruction guaranteed before assessment — whether it is offered depends on your tumour, your radiation plan and your general health',
+        'You want a fixed price before sending your pathology — the hospital quotes after reviewing your pathology and imaging, and a full course can sit at the top of the range',
+        'You are looking for a predicted survival outcome — that depends on stage, subtype, biology and how you respond, and no intermediary can predict it',
+        'You have metastatic disease and are seeking cure rather than control — at that stage treatment aims at control, planned cycle by cycle',
+        'You are counting on a new prescription being avoided — endocrine therapy for hormone-receptor-positive disease is taken daily for five to ten years after surgery'
+      ]
+    },
     diagnosis: "Diagnosis uses mammography, ultrasound, MRI and core biopsy, with hormone-receptor and HER2 testing to guide treatment.",
     treatment: "Treatment spans lumpectomy or mastectomy, sentinel-node biopsy, radiation and systemic therapy. Fudan Women's Hospital adds a dedicated women's oncology program.",
     typicalCosts: [
-      { procedure: 'Breast cancer treatment', price: '$8,000–$20,000', note: 'varies by stage' }
+      { procedure: 'Breast cancer treatment', price: '$8,000–$20,000', note: 'varies by stage' },
+      { procedure: 'Breast surgery (mastectomy or lumpectomy)', price: '$8,000–$15,000', note: 'vs $50,000–$80,000 in the US' },
+      { procedure: 'Full treatment course (surgery + radiotherapy + systemic therapy)', price: '$20,000–$40,000', note: 'vs $100,000–$180,000 in the US' }
+    ],
+    timeline: [
+      { step: 'Remote consultation and records review', duration: 'Before travel', detail: 'Send your pathology report, receptor status and imaging. Chinese oncologists review the case and return initial recommendations, with a video second opinion from the lead oncologist available.' },
+      { step: 'Treatment plan and written quote', duration: 'Before travel', detail: 'A detailed proposal covering the plan, timeline, costs and expected outcomes. Surgery is typically scheduled within two to four weeks once the plan is agreed.' },
+      { step: 'Comprehensive evaluation on arrival', duration: 'Days 1–3', detail: 'Physical examination, any updated imaging and lab tests, a multidisciplinary team (MDT) consultation, and final confirmation of the plan.' },
+      { step: 'Surgery', duration: 'Week 1–2 after arrival', detail: 'Lumpectomy with radiotherapy to the remaining breast, or mastectomy, usually with a sentinel node biopsy rather than full lymph-node removal. Immediate reconstruction is performed in the same operation where the team judges it suitable.' },
+      { step: 'Radiotherapy and systemic therapy', duration: 'Weeks to months, depending on subtype', detail: 'Radiotherapy runs daily for 4–6 weeks. Hormone-receptor-positive disease then continues on a daily tablet for five to ten years; HER2-positive disease receives targeted antibodies before and after surgery; triple-negative disease depends on chemotherapy, with immunotherapy added in selected cases.' },
+      { step: 'Follow-up', duration: 'Ongoing', detail: 'A treatment summary for your home doctors, remote monitoring by telemedicine, and coordination with your local oncologist, with return visits planned where needed.' }
     ],
     topHospitals: ['cams-cancer-hospital', 'sun-yat-sen-cancer-hospital', 'fudan-university-shanghai-cancer-center', 'fudan-womens-hospital'],
     faq: [
-      { q: 'Which hospital is best for breast cancer in China?', a: 'The Cancer Hospital of CAMS (Beijing) and Sun Yat-sen University Cancer Center (Guangzhou) are China\'s leading oncology centers for breast cancer, with Fudan Women\'s Hospital a strong specialist option in Shanghai.' },
-      { q: 'How much does breast cancer treatment cost in China?', a: 'Treatment typically ranges $8,000–$20,000 depending on stage, surgery type and whether chemotherapy or targeted therapy is needed. Final quotes are confirmed per case.' }
+      { q: 'How much does breast cancer treatment cost in China?', a: 'Breast surgery (mastectomy or lumpectomy) runs $8,000–$15,000 in China against $50,000–$80,000 in the US, and a full treatment course adding radiotherapy and systemic therapy runs $20,000–$40,000 against $100,000–$180,000. Which end of the range you land on depends less on the hospital than on your subtype, because that decides which drugs are in the regimen and for how long.' },
+      { q: 'Which hospital is best for breast cancer in China?', a: 'Our directory records the Cancer Hospital of CAMS (Beijing) as first in oncology nationally, with Sun Yat-sen University Cancer Center (Guangzhou) and Fudan University Shanghai Cancer Center both recorded in the national top three. Fudan University Women\'s Hospital in Shanghai is a dedicated obstetrics and gynaecology hospital, recorded as second nationally in that field, and a specialist option for breast surgery. All four are recorded as offering international patient services.' },
+      { q: 'Can I have breast reconstruction at the same time as the cancer surgery?', a: 'Often yes. Immediate reconstruction is performed in the same operation as the mastectomy, which means one anaesthetic and one recovery. Whether it is offered depends on whether you need post-operative radiation, your general health, and the surgical team\'s assessment — radiation afterwards can distort an implant, which is why many teams wait. Reconstruction divides into implant-based techniques and autologous ones, where the surgeon rebuilds the breast from your own tissue, most often the abdomen; autologous reconstruction is longer and needs microsurgery, but holds up better after radiation.' },
+      { q: 'Does the subtype of my breast cancer change the treatment?', a: 'Yes, and it matters as much as the stage. Hormone-receptor-positive disease is treated with endocrine therapy for five to ten years after surgery, sometimes with a targeted agent added. HER2-positive disease receives targeted antibodies, usually given before and after surgery. Triple-negative disease relies on chemotherapy, with immunotherapy added in selected cases. Two patients with the same stage can receive completely different regimens, which also means very different bills.' },
+      { q: 'What is the difference between breast-conserving surgery and a mastectomy?', a: 'Breast-conserving surgery, often called a lumpectomy, removes the tumour and a margin of surrounding tissue while keeping the breast, and is followed by radiotherapy to the remaining breast. A mastectomy removes the whole breast. For many early tumours the two give equivalent survival, so the choice turns on tumour size, how many areas are involved, and your own preference. Both are usually paired with a sentinel node biopsy.' },
+      { q: 'How quickly can breast cancer treatment start in China?', a: 'Records, pathology and imaging can be reviewed before you travel, and surgery is typically scheduled within two to four weeks once a plan is agreed. If your plan starts with chemotherapy to shrink the tumour first — which is the standard order for locally advanced disease — that can begin on a similar timeline. Your own timing is confirmed after the hospital assesses your records.' }
     ]
   },
   {
@@ -73,15 +139,47 @@ const conditions = [
     name: 'Liver Cancer',
     category: 'oncology',
     overview: "Liver cancer (hepatocellular carcinoma) is common in Asia, giving Chinese centers unmatched case volume. Treatments include surgery, ablation, TACE, targeted therapy, immunotherapy and transplant.",
+    quickAnswer: "Liver cancer treatment in China costs $20,000–$40,000 for surgical resection, $8,000–$18,000 for radiofrequency or microwave ablation and $5,000–$12,000 for TACE — against $150,000–$300,000 for resection in the US. A liver transplant runs $80,000–$120,000 from a deceased donor or $60,000–$100,000 from a living donor, against $500,000–$800,000 in the US, and one-year survival after transplant at top Chinese centres exceeds 85–90%. Treatment follows the BCLC stage: early disease is potentially curable with surgery, ablation or transplant; intermediate disease is treated with TACE plus targeted therapy; advanced disease with targeted therapy and immunotherapy. Zhongshan Hospital in Shanghai is a leading liver cancer centre, with Sun Yat-sen University Cancer Center and Fudan University Shanghai Cancer Center both recorded in the national top three for oncology in our directory.",
+    candidates: {
+      good: [
+        'Your BCLC stage has been established from imaging — early disease is potentially curable with surgery, ablation or transplant',
+        'You have early-stage disease (BCLC 0 or A) being considered for resection, radiofrequency ablation or transplant',
+        'You have intermediate-stage disease (BCLC B) being considered for TACE with targeted therapy',
+        'You have end-stage cirrhosis with liver failure, acute liver failure, or primary liver cancer that cannot be surgically removed, and are being evaluated for transplant',
+        'A family member is willing to be assessed as a living donor, which allows the transplant to be scheduled rather than waited for'
+      ],
+      notIdeal: [
+        'You want a transplant date fixed before a donor is assessed — living-donor transplants can be scheduled, but only once the donor is evaluated and approved',
+        'You are relying on a deceased-donor transplant arriving on a set timeline — the wait can run weeks to months',
+        'You have advanced disease (BCLC C) and are seeking cure — treatment at that stage is targeted therapy and immunotherapy aimed at control',
+        'You cannot stay 3–6 months for initial transplant recovery and close monitoring',
+        'You have end-stage disease (BCLC D) — the options narrow to palliative care and transplant evaluation'
+      ]
+    },
     diagnosis: "Diagnosis combines ultrasound, CT/MRI, AFP tumor marker and biopsy. Contrast-enhanced imaging at a Grade 3A center is often available within days.",
     treatment: "Options include resection, radiofrequency or microwave ablation, transarterial chemoembolization (TACE), targeted therapy and immunotherapy. Fuda Cancer Hospital specializes in ablation technologies including NanoKnife.",
     typicalCosts: [
-      { procedure: 'Liver cancer treatment', price: '$8,000–$20,000', note: 'varies by stage' }
+      { procedure: 'Liver cancer treatment', price: '$8,000–$20,000', note: 'varies by stage' },
+      { procedure: 'Liver cancer surgery (resection)', price: '$20,000–$40,000', note: 'vs $150,000–$300,000 in the US' },
+      { procedure: 'RFA / microwave ablation', price: '$8,000–$18,000', note: 'vs $50,000–$100,000 in the US' },
+      { procedure: 'TACE (chemoembolization)', price: '$5,000–$12,000', note: 'vs $30,000–$60,000 in the US' },
+      { procedure: 'Liver transplant (deceased donor)', price: '$80,000–$120,000', note: 'vs $500,000–$800,000 in the US' },
+      { procedure: 'Liver transplant (living donor)', price: '$60,000–$100,000', note: 'vs $400,000–$700,000 in the US' }
+    ],
+    timeline: [
+      { step: 'Evaluation', duration: 'Before travel and on arrival', detail: 'Liver function tests, CT or MRI imaging and viral markers determine the BCLC stage, and a transplant assessment is added where relevant. This is what decides whether the plan is surgery, ablation, TACE, systemic therapy or transplant.' },
+      { step: 'Treatment planning', duration: 'Before travel', detail: 'The hepatology or transplant team reviews your case and recommends an approach. Where transplant is the route, a living donor is evaluated and approved at this stage.' },
+      { step: 'Treatment', duration: 'Scheduled once the plan is agreed', detail: 'Resection, radiofrequency or microwave ablation, TACE or TARE, targeted therapy with sorafenib or lenvatinib, immunotherapy — or a liver transplant, from a deceased or living donor.' },
+      { step: 'Recovery and follow-up', duration: '3–6 months for transplant', detail: 'Initial transplant recovery and close monitoring take three to six months in China, after which follow-up can continue remotely with your own doctors. Non-transplant recovery is shorter and confirmed per case.' }
     ],
     topHospitals: ['zhongshan-hospital-shanghai', 'sun-yat-sen-cancer-hospital', 'fudan-university-shanghai-cancer-center', 'fuda-cancer-hospital'],
     faq: [
-      { q: 'Which hospital is best for liver cancer in China?', a: 'Zhongshan Hospital in Shanghai and Sun Yat-sen University Cancer Center in Guangzhou are top centers for liver cancer surgery, while Fuda Cancer Hospital offers advanced ablation such as NanoKnife.' },
-      { q: 'What treatments are available for liver cancer in China?', a: 'China offers the full range — resection, ablation, TACE, targeted therapy, immunotherapy and liver transplant — often at a fraction of Western self-pay cost.' }
+      { q: 'Which hospital is best for liver cancer in China?', a: 'Zhongshan Hospital in Shanghai is a leading liver cancer and hepatobiliary centre, and Sun Yat-sen University Cancer Center in Guangzhou and Fudan University Shanghai Cancer Center are both recorded in the national top three for oncology in our directory. Fuda Cancer Hospital offers advanced ablation techniques including NanoKnife. Which fits depends on whether your plan is resection, ablation, TACE, systemic therapy or transplant.' },
+      { q: 'What treatments are available for liver cancer in China?', a: 'The full range: surgical resection, radiofrequency and microwave ablation, TACE or TARE, targeted therapy with sorafenib or lenvatinib, immunotherapy, and liver transplant from a deceased or living donor. Which applies follows the BCLC stage — early disease is potentially curable with surgery, ablation or transplant; intermediate disease is treated with TACE plus targeted therapy; advanced disease with targeted therapy and immunotherapy.' },
+      { q: 'How long is the wait for a liver transplant in China?', a: 'For a deceased-donor transplant the wait can run from weeks to months. A living-donor transplant can be scheduled once the donor has been evaluated and approved, which removes the wait for an organ but adds a donor assessment step.' },
+      { q: 'Can a family member be a living donor?', a: 'Yes, living-donor liver transplant is common in China. A family member donates a portion of their liver, and both adult-to-adult and adult-to-child transplants are performed. The donor goes through a comprehensive evaluation before approval, and the hospital will explain what that involves.' },
+      { q: 'What are the success rates for liver transplant in China?', a: 'One-year survival after liver transplant at top Chinese centres exceeds 85–90%, comparable to leading transplant centres worldwide. Your own outlook depends on your underlying liver disease, your general condition and how the transplant goes, which the team assesses before listing you.' },
+      { q: 'How long do I need to stay in China after a liver transplant?', a: 'Plan for three to six months for initial recovery and close monitoring. After that, follow-up can continue remotely with your own doctors, and the hospital provides the records and schedule for them to work from.' }
     ]
   },
   {
@@ -89,15 +187,45 @@ const conditions = [
     name: 'Stomach (Gastric) Cancer',
     category: 'oncology',
     overview: "Stomach cancer is highly prevalent in East Asia, giving Chinese surgical teams among the world's largest case volumes and refined techniques, including laparoscopic and robotic gastrectomy.",
+    quickAnswer: "Stomach cancer treatment in China costs $8,000–$20,000, against $70,000–$120,000 for a gastrectomy in the US. The width of that range is the treatment path: a straightforward partial gastrectomy sits at the lower end, while a full perioperative course — several cycles of chemotherapy before and after a total gastrectomy — sits at the upper end, with the drug regimen the largest single variable. Where the tumour sits decides what can be preserved: lower-stomach tumours can often be removed with a partial gastrectomy, while upper-stomach and junctional tumours more often need a total gastrectomy, which means vitamin B12 supplementation for life. The Cancer Hospital of CAMS in Beijing is recorded in our directory as first in oncology nationally, with Sun Yat-sen University Cancer Center and Fudan University Shanghai Cancer Center both in the national top three and Renji Hospital a leading digestive-disease centre. Records can be reviewed before you travel, and surgery or the first chemotherapy cycle is typically scheduled within two to four weeks once a plan is agreed.",
+    candidates: {
+      good: [
+        'Your diagnosis is confirmed by endoscopy with biopsy, and staging imaging is available to send for review',
+        'The tumour is in the lower stomach, where a partial gastrectomy can often leave part of the stomach intact',
+        'You have early disease confined to the stomach lining, which may be removable endoscopically without cutting through the abdominal wall',
+        'You have locally advanced disease being considered for perioperative chemotherapy before surgery',
+        'You have metastatic disease and want to explore systemic therapy or the gastric cancer trials China runs'
+      ],
+      notIdeal: [
+        'You want a guarantee based on the centre\'s case volume — high volume refines technique, but it does not tell you how your particular tumour will respond',
+        'You want a fixed price before a plan is set — the range depends on the operation and the drug regimen, so get it in writing',
+        'You are not prepared for a lifelong change if a total gastrectomy is needed — eating adjustments and vitamin B12 supplementation continue for life',
+        'You have HER2-negative disease and are expecting a targeted agent — targeted therapy applies to tumours that express HER2',
+        'You need treatment within days rather than weeks — records are reviewed first, and surgery or the first cycle is scheduled two to four weeks after a plan is agreed'
+      ]
+    },
     diagnosis: "Diagnosis uses gastroscopy with biopsy, endoscopic ultrasound and staging CT/PET-CT. Gastroscopy can usually be scheduled quickly at Grade 3A centers.",
     treatment: "Treatment combines surgery (partial or total gastrectomy), chemotherapy and sometimes radiotherapy. China is also a global leader in CAR-T and immunotherapy trials for gastric cancer.",
     typicalCosts: [
-      { procedure: 'Stomach cancer treatment', price: '$8,000–$20,000', note: 'varies by stage' }
+      { procedure: 'Stomach cancer treatment', price: '$8,000–$20,000', note: 'varies by stage' },
+      { procedure: 'Gastrectomy (surgery only)', price: '$14,000–$25,000', note: 'vs $70,000–$120,000 in the US' }
+    ],
+    timeline: [
+      { step: 'Remote consultation and records review', duration: 'Before travel', detail: 'Send your endoscopy report, pathology and staging scans. Oncologists review the case and return initial recommendations, with a video second opinion available.' },
+      { step: 'Treatment plan and written quote', duration: 'Before travel', detail: 'A written plan stating whether chemotherapy comes before surgery, which operation is proposed, and what it costs. Surgery or the first cycle is typically scheduled within two to four weeks once the plan is agreed.' },
+      { step: 'Comprehensive evaluation on arrival', duration: 'Days 1–3', detail: 'Physical examination, any updated imaging and lab tests, a multidisciplinary team (MDT) consultation, and final confirmation of the plan.' },
+      { step: 'Perioperative chemotherapy, where planned', duration: 'Several cycles before surgery', detail: 'For disease that has grown through the stomach wall but not spread to distant organs, chemotherapy is given first to shrink the tumour. Cycles commonly run every two to three weeks.' },
+      { step: 'Surgery', duration: 'Scheduled after the pre-operative phase', detail: 'Partial gastrectomy where part of the stomach can be preserved, or total gastrectomy for upper-stomach and junctional tumours where the margins needed leave too little behind. Early tumours confined to the lining may be removable endoscopically instead.' },
+      { step: 'Recovery and follow-up', duration: 'Weeks, then ongoing', detail: 'A treatment summary for your home doctors, remote monitoring by telemedicine, and coordination with your local oncologist. Where a total gastrectomy was needed, vitamin B12 supplementation and dietary adjustment continue for life.' }
     ],
     topHospitals: ['cams-cancer-hospital', 'sun-yat-sen-cancer-hospital', 'fudan-university-shanghai-cancer-center', 'renji-hospital'],
     faq: [
-      { q: 'Which hospital is best for stomach cancer in China?', a: 'The Cancer Hospital of CAMS and Sun Yat-sen University Cancer Center lead gastric cancer surgery in China, and Renji Hospital in Shanghai is a strong digestive-disease center.' },
-      { q: 'How much does stomach cancer surgery cost in China?', a: 'Gastric cancer surgery and treatment typically range $8,000–$20,000 depending on stage and approach. A case review with your endoscopy and pathology report gives a realistic estimate.' }
+      { q: 'How much does stomach cancer treatment cost in China?', a: 'Our published reference range for stomach cancer treatment in China is $8,000–$20,000, and a gastrectomy alone runs $14,000–$25,000 against $70,000–$120,000 in the US. The final quote depends on whether surgery is needed, whether chemotherapy is given before or after it, and which drugs the regimen uses — a straightforward partial gastrectomy sits at the lower end and a full perioperative course at the upper end.' },
+      { q: 'Will I need my whole stomach removed?', a: 'Not necessarily. Where the tumour sits decides the operation. Tumours in the lower stomach can often be removed with a partial gastrectomy, keeping part of the stomach, which generally means eating more normally and fewer supplements afterwards. Tumours in the upper stomach, or at the junction with the oesophagus, more often require a total gastrectomy because the margins needed for a safe removal leave too little behind. The choice is made from your endoscopy and staging imaging.' },
+      { q: 'Which hospitals in China treat stomach cancer?', a: 'Our directory records the Cancer Hospital of CAMS in Beijing as first in oncology nationally, with high-volume gastric surgery; Sun Yat-sen University Cancer Center in Guangzhou and Fudan University Shanghai Cancer Center both recorded in the national top three; and Renji Hospital in Shanghai recorded as a top general hospital and a leading digestive-disease centre. All four are recorded as offering international patient services.' },
+      { q: 'Is chemotherapy given before surgery for stomach cancer?', a: 'Often yes, for disease that has grown beyond the innermost layer of the stomach but has not spread to distant organs. This is called perioperative treatment — giving chemotherapy before surgery can shrink the tumour, and further chemotherapy follows afterwards. It has become standard for a large share of patients. Early disease confined to the stomach lining may go straight to surgery, or be removed endoscopically.' },
+      { q: 'What changes if I need a total gastrectomy?', a: 'A total gastrectomy is a permanent change to how you eat, and it usually means vitamin B12 supplementation for life. That is a real cost that does not appear on any invoice, and it is worth discussing with a dietitian as well as a surgeon before you decide. Tumours lower in the stomach, where part of the stomach can be preserved, avoid much of this.' },
+      { q: 'How quickly can stomach cancer treatment start in China?', a: 'Endoscopy and staging imaging can be arranged quickly at a Grade 3A centre, and records can be reviewed before you travel. Surgery or the first chemotherapy cycle is typically scheduled within two to four weeks once a plan is agreed. Your own timing is confirmed after the hospital assesses your endoscopy and pathology.' }
     ]
   },
   {
