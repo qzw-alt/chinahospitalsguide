@@ -233,16 +233,46 @@ const conditions = [
     name: 'Colorectal Cancer',
     category: 'oncology',
     overview: "Colorectal cancer is one of China's most commonly diagnosed cancers, and its high-volume centres have refined both colon and rectal surgery accordingly. For locally advanced rectal cancer, neoadjuvant chemoradiotherapy followed by surgery is standard, and specialist centres assess whether the sphincter can be preserved or whether an abdominoperineal resection with a permanent stoma is required.",
+    quickAnswer: "Colorectal cancer treatment in China costs $12,000–$20,000 for surgery and $25,000–$50,000 for a full course — against $60,000–$100,000 and $120,000–$200,000 in the US. The plan turns on where the tumour sits, not only on the stage: colon cancer is usually operated on first, while locally advanced rectal cancer commonly receives chemotherapy and radiotherapy before surgery. Whether the anal sphincter can be preserved depends on tumour height, how the tumour responded to chemoradiotherapy and your pelvic anatomy, and very low tumours may need an abdominoperineal resection with a permanent stoma. Molecular testing decides the drugs: MMR/MSI status determines whether immunotherapy applies, and RAS/BRAF testing determines whether an anti-EGFR agent such as cetuximab is worth using. The Cancer Hospital of CAMS in Beijing is recorded in our directory as first in oncology nationally, with Sun Yat-sen University Cancer Center and Fudan University Shanghai Cancer Center in the national top three.",
+    candidates: {
+      good: [
+        'Your diagnosis is confirmed by colonoscopy with biopsy, and staging by CT of the chest, abdomen and pelvis is available',
+        'For a rectal tumour, you have had a pelvic MRI — that scan is what determines whether the sphincter can be preserved',
+        'Molecular testing for MMR/MSI and RAS/BRAF has been done, because it decides whether targeted or immunotherapy drugs apply to you',
+        'You have locally advanced rectal cancer being considered for chemoradiotherapy before surgery',
+        'You can stay for the course — about a week in hospital for a colectomy, or five to six weeks if your plan starts with chemoradiotherapy'
+      ],
+      notIdeal: [
+        'You want a guarantee that the sphincter will be saved — it is the question patients care about most and the one least answerable in advance',
+        'You would treat a stoma as a failure — for a very low rectal tumour, an abdominoperineal resection with a permanent colostomy can be the operation that offers a cure',
+        'You want a fixed price before the tumour site is reviewed — colon and rectal treatment differ, and the drug regimen is the largest single variable',
+        'You expect an anti-EGFR agent regardless of your tumour — cetuximab only helps RAS wild-type tumours, which is why RAS is tested first',
+        'You expect immunotherapy regardless of your tumour — it applies to MSI-high or dMMR disease, which MMR/MSI testing determines'
+      ]
+    },
     diagnosis: "Diagnosis uses colonoscopy with biopsy, staging by CT of the chest, abdomen and pelvis, pelvic MRI for rectal tumours, and PET-CT when indicated. Molecular testing covers MMR/MSI status and RAS/BRAF mutations, which guide targeted and immunotherapy decisions.",
     treatment: "Treatment depends on the site and stage. Colon cancer is usually treated with colectomy; rectal cancer commonly receives neoadjuvant chemoradiotherapy before surgery. Very low tumours may need abdominoperineal resection with a permanent stoma, while sphincter-preserving resection is possible in selected cases. Systemic options include FOLFOX or FOLFIRI chemotherapy, anti-EGFR agents such as cetuximab for RAS wild-type tumours, bevacizumab, and immunotherapy for MSI-high or dMMR disease.",
     typicalCosts: [
-      { procedure: 'Colorectal cancer treatment', price: '$8,000–$20,000', note: 'varies by stage and protocol' }
+      { procedure: 'Colorectal cancer treatment', price: '$8,000–$20,000', note: 'varies by stage and protocol' },
+      { procedure: 'Colorectal cancer surgery', price: '$12,000–$20,000', note: 'vs $60,000–$100,000 in the US' },
+      { procedure: 'Full treatment course (surgery + chemotherapy, plus radiotherapy if rectal)', price: '$25,000–$50,000', note: 'vs $120,000–$200,000 in the US' }
+    ],
+    timeline: [
+      { step: 'Records review and staging confirmation', duration: 'Before travel', detail: 'Send your pathology, staging CT and — for a rectal tumour — pelvic MRI, plus your molecular results. The centre confirms the stage and whether the plan starts with surgery or with chemoradiotherapy.' },
+      { step: 'Treatment plan and written quote', duration: '2–4 weeks', detail: 'A written plan and cost estimate, once the tumour site and stage are established. Colon and rectal treatment differ enough that the plan comes first and the price follows.' },
+      { step: 'Arrival and evaluation', duration: 'Days 1–3', detail: 'Physical examination, any updated imaging, and a multidisciplinary team (MDT) consultation that confirms the plan.' },
+      { step: 'Neoadjuvant chemoradiotherapy, where planned', duration: 'About 5–6 weeks', detail: 'For locally advanced rectal cancer, chemotherapy with radiotherapy is given before surgery to shrink the tumour, which makes a sphincter-preserving operation more often achievable.' },
+      { step: 'Surgery', duration: 'Scheduled after the pre-operative phase', detail: 'Colectomy with the bowel rejoined for colon cancer, increasingly performed laparoscopically. For rectal cancer, sphincter-preserving resection where the margins allow, or abdominoperineal resection with a permanent stoma for very low tumours.' },
+      { step: 'Adjuvant chemotherapy and follow-up', duration: 'Cycles every 2–3 weeks, then ongoing', detail: 'FOLFOX or FOLFIRI, with bevacizumab a common addition. A treatment summary goes to your home oncologist, with remote follow-up available.' }
     ],
     topHospitals: ['cams-cancer-hospital', 'sun-yat-sen-cancer-hospital', 'fudan-university-shanghai-cancer-center', 'zhongshan-hospital-shanghai'],
     faq: [
-      { q: 'Which hospitals are best for colorectal cancer in China?', a: 'The Cancer Hospital of CAMS (Beijing) and Sun Yat-sen University Cancer Center (Guangzhou) are China\'s leading oncology centres, and Fudan University Shanghai Cancer Center has one of the country\'s strongest colorectal surgery departments. Zhongshan Hospital in Shanghai is a leading digestive-disease centre.' },
-      { q: 'Can rectal cancer be treated without a permanent stoma in China?', a: 'Sometimes. Whether the sphincter can be preserved depends on tumour height, how the tumour responded to chemoradiotherapy, and pelvic anatomy — assessed from your MRI and endoscopy by a high-volume centre. Where preservation is not possible, a permanent stoma (abdominoperineal resection) may be required for a curative operation. The decision is made per patient after specialist review.' },
-      { q: 'How much does colorectal cancer treatment cost in China?', a: 'Colorectal cancer treatment typically ranges $8,000–$20,000 depending on stage, whether surgery, chemoradiotherapy or systemic therapy is needed, and drug choice. A case review with your pathology and imaging gives a realistic estimate.' }
+      { q: 'Which hospitals are best for colorectal cancer in China?', a: 'The Cancer Hospital of CAMS (Beijing) is recorded in our directory as first in oncology nationally, and Sun Yat-sen University Cancer Center (Guangzhou) is recorded in the national top three. Fudan University Shanghai Cancer Center has one of the country\'s strongest colorectal surgery departments, and Zhongshan Hospital in Shanghai is recorded as a leading digestive-disease centre and a top-five oncology hospital. All are recorded as offering international patient services.' },
+      { q: 'Can rectal cancer be treated without a permanent stoma in China?', a: 'Sometimes. Whether the sphincter can be preserved depends on tumour height, how the tumour responded to chemoradiotherapy, and pelvic anatomy — assessed from your MRI and endoscopy by a high-volume centre. Where preservation is not possible, a permanent stoma (abdominoperineal resection) may be required for a curative operation. The decision is made per patient after specialist review, and it is the question most worth asking your surgeon directly.' },
+      { q: 'Does chemotherapy come before surgery for colorectal cancer?', a: 'It depends on the site. Colon cancer is usually treated with surgery first, followed by chemotherapy if the stage warrants it. Locally advanced rectal cancer commonly receives chemotherapy and radiotherapy before surgery, which is called neoadjuvant treatment — it can shrink the tumour and make a sphincter-preserving operation more likely. The order is set from your staging scans, not from hospital preference.' },
+      { q: 'Which tests decide which drugs I am offered?', a: 'Molecular testing on the tumour, and it matters more than most patients expect. MMR/MSI status tells you whether immunotherapy is likely to work — MSI-high or dMMR tumours respond to it. RAS and BRAF mutation testing tells you whether an anti-EGFR agent such as cetuximab is worth using, because it only helps RAS wild-type tumours. The standard chemotherapy backbones are FOLFOX or FOLFIRI, with bevacizumab a common addition. Without these results, a drug plan is guesswork.' },
+      { q: 'How much does colorectal cancer treatment cost in China?', a: 'Our published reference ranges: colorectal cancer surgery runs $12,000–$20,000 in China against $60,000–$100,000 in the US, and a full treatment course runs $25,000–$50,000 against $120,000–$200,000. The final quote depends on the site of the tumour, the stage, and which drugs the regimen uses.' },
+      { q: 'How long does treatment take in China?', a: 'Records and imaging can be reviewed before you travel, and a plan is typically agreed within two to four weeks. A colectomy involves roughly a week in hospital, and a surgical episode including recovery is usually planned as three to four weeks in China. If your plan starts with chemoradiotherapy, that course runs about five to six weeks before surgery, and chemotherapy cycles commonly run every two to three weeks.' }
     ]
   },
   {
@@ -250,15 +280,48 @@ const conditions = [
     name: 'Brain Tumor',
     category: 'neurosurgery',
     overview: "Brain tumor surgery is one of China's strongest specialties. Tiantan Hospital in Beijing is China's #1 neurosurgery center and among the world's highest-volume brain surgery hospitals, handling complex tumor, vascular and skull-base cases.",
+    quickAnswer: "Brain tumour surgery in China costs $15,000–$35,000 for a craniotomy, $18,000–$38,000 for endoscopic tumour removal and $6,000–$15,000 for Gamma Knife radiosurgery — against $80,000–$150,000, $70,000–$130,000 and $30,000–$60,000 respectively in the US. CyberKnife robotic radiosurgery runs $10,000–$20,000 against $40,000–$75,000. Tiantan Hospital in Beijing is recorded in our directory as China's #1 neurosurgery centre and is among the world's largest, with Huashan Hospital in Shanghai #2 nationally. Both offer intraoperative MRI, neuro-navigation and Gamma Knife Icon or Perfexion systems. Surgery is priced per case because the tumour's location and the approach it requires drive the figure, and a written second opinion from $199 is available without travelling.",
+    candidates: {
+      good: [
+        'You have a confirmed or suspected brain tumour on MRI, and a surgical or radiosurgical option is being assessed',
+        'You have a skull-base, brainstem or otherwise complex tumour that a lower-volume centre has declined',
+        'You are being considered for radiosurgery — Gamma Knife or CyberKnife — rather than open surgery',
+        'You want a written second opinion from a neurosurgery consultant before committing to a plan',
+        'You can travel for assessment and a hospital stay of roughly 4–10 days, depending on the procedure'
+      ],
+      notIdeal: [
+        'You want a fixed price before the tumour\'s location is reviewed — brain tumour surgery is quoted per case, and complexity and approach drive the figure',
+        'You need treatment within days — the records review and plan come first',
+        'You want one number to cover every possible approach — craniotomy, endoscopic removal, Gamma Knife and CyberKnife are priced differently',
+        'You are seeking a guarantee of outcome — surgical volume refines technique, but no one can predict your result',
+        'You cannot arrange follow-up MRI surveillance at home — post-operative imaging is part of the treatment, not an optional extra'
+      ]
+    },
     diagnosis: "Diagnosis uses MRI (often with contrast and advanced sequences), CT and, when needed, biopsy. A coordinated 3.0T MRI can usually be arranged within 24–48 hours.",
     treatment: "Treatment spans microsurgical resection, radiosurgery (Gamma Knife), radiotherapy and, for some tumors, targeted therapy. Awake craniotomy and intraoperative MRI are available at leading centers.",
     typicalCosts: [
-      { procedure: 'Brain tumor surgery', price: 'case-specific', note: 'second opinion from $199' }
+      { procedure: 'Brain tumor surgery', price: 'case-specific', note: 'second opinion from $199' },
+      { procedure: 'Craniotomy (open brain surgery)', price: '$15,000–$35,000', note: 'vs $80,000–$150,000 in the US' },
+      { procedure: 'Endoscopic tumour removal', price: '$18,000–$38,000', note: 'vs $70,000–$130,000 in the US' },
+      { procedure: 'Gamma Knife radiosurgery', price: '$6,000–$15,000', note: 'vs $30,000–$60,000 in the US' },
+      { procedure: 'CyberKnife robotic radiosurgery', price: '$10,000–$20,000', note: 'vs $40,000–$75,000 in the US' }
+    ],
+    timeline: [
+      { step: 'MRI review and written second opinion', duration: 'Before travel', detail: 'Send your MRI — usually with contrast and advanced sequences — and any biopsy result. A written second opinion from a neurosurgery consultant is available without travelling, from $199.' },
+      { step: 'Records review and treatment plan', duration: 'Before travel', detail: 'The centre confirms whether the plan is microsurgical resection, radiosurgery or a combination, and issues a written plan with a cost estimate.' },
+      { step: 'Arrival and imaging', duration: 'Days 1–2', detail: 'A coordinated 3.0T MRI can usually be arranged within 24–48 hours, alongside any further imaging the surgical plan calls for.' },
+      { step: 'Treatment', duration: 'Day 3 onwards', detail: 'Microsurgical resection — with awake craniotomy or intraoperative MRI where the tumour\'s location calls for it, and fluorescence guidance with 5-ALA where it helps define tumour boundaries — or radiosurgery with Gamma Knife or CyberKnife.' },
+      { step: 'Hospital stay and early recovery', duration: '4–10 days, depending on the procedure', detail: 'Follow-up consultations continue for three to six months after surgery, and discharge records and operative notes are provided in English for your own team.' },
+      { step: 'Follow-up imaging at home', duration: 'Ongoing', detail: 'Post-operative MRI surveillance continues after you return, coordinated between the Chinese centre and your local neurosurgeon.' }
     ],
     topHospitals: ['tiantan-hospital', 'huashan-hospital'],
     faq: [
-      { q: 'Which hospital is best for brain tumor surgery in China?', a: 'Tiantan Hospital in Beijing is China\'s #1 neurosurgery center and a world leader in brain tumor surgery. Huashan Hospital in Shanghai is #2 nationally and excels in cerebrovascular and functional neurosurgery.' },
-      { q: 'How much does brain tumor surgery cost in China?', a: 'Brain tumor surgery is priced per case based on tumor location, complexity and approach. Start with a written second opinion from $199 to get a realistic plan and cost estimate.' }
+      { q: 'Which hospital is best for brain tumor surgery in China?', a: 'Tiantan Hospital in Beijing is recorded in our directory as China\'s #1 neurosurgery centre and is among the world\'s largest, with a dedicated international department and English-speaking coordinators. Huashan Hospital in Shanghai is #2 nationally and is known for minimally invasive work, including endoscopic pituitary surgery, alongside cerebrovascular and functional neurosurgery. Which fits depends on your tumour\'s location and the approach it needs.' },
+      { q: 'How much does brain tumor surgery cost in China?', a: 'A craniotomy runs $15,000–$35,000, endoscopic tumour removal $18,000–$38,000, Gamma Knife radiosurgery $6,000–$15,000 and CyberKnife $10,000–$20,000 — against $80,000–$150,000, $70,000–$130,000, $30,000–$60,000 and $40,000–$75,000 respectively in the US. Pricing is confirmed per case, because the tumour\'s location and the approach it requires drive the figure. A written second opinion from $199 is available first.' },
+      { q: 'What is the difference between craniotomy, Gamma Knife and CyberKnife?', a: 'A craniotomy is open surgery: the skull is opened and the tumour removed, which is the right approach when the tumour needs to be physically taken out or a tissue diagnosis is required. Gamma Knife and CyberKnife are both radiosurgery — they deliver focused radiation without opening the skull, usually as a day case. Gamma Knife is built for intracranial targets; CyberKnife is robotic and can track movement, which suits some lesions better. Which applies depends on the tumour\'s size, location and type, not on preference.' },
+      { q: 'Is awake craniotomy available in China?', a: 'Yes, at leading centres. An awake craniotomy keeps you responsive during part of the operation so the surgeon can map speech and motor function before removing tissue close to those areas. It is used for tumours near eloquent cortex, not as a routine approach. Intraoperative MRI is also available at the top centres and lets the team check how complete the resection is before closing.' },
+      { q: 'Can I get a second opinion on brain tumour surgery without travelling?', a: 'Yes. A written second opinion from a Grade 3A neurosurgery consultant is available from $199, delivered in about 4–7 business days, based on your existing MRI and records. It is the sensible first step before booking travel, because it establishes whether surgery is the right option and which approach is being proposed.' },
+      { q: 'What technology do Chinese neurosurgery centres use?', a: 'The leading centres run intraoperative MRI for real-time imaging during surgery, neuro-navigation for tumour localisation, fluorescence-guided resection with 5-ALA to visualise tumour boundaries, endoscopic and minimally invasive approaches, and robotic radiosurgery with Gamma Knife Perfexion or Icon and CyberKnife systems. Hybrid operating theatres combining surgery and imaging are also in use. Which of these applies to your case is decided from your imaging.' }
     ]
   },
   {
@@ -785,6 +848,23 @@ const conditions = [
     name: 'Cervical Cancer',
     category: 'oncology',
     overview: "Cervical cancer treatment in China is delivered at high volume, with radiotherapy and image-guided brachytherapy planned as a scheduled course rather than a waiting list. Early-stage disease is treated surgically; locally advanced disease follows the international standard of concurrent chemoradiation. International departments at China's national cancer centres review records and quote per case.",
+    quickAnswer: "Cervical cancer treatment in China is decided by stage, and the price follows. A radical hysterectomy for early-stage disease costs $6,000–$12,000, against $30,000+ in the US, and a full course of concurrent chemoradiation with image-guided brachytherapy for locally advanced disease costs $12,000–$20,000. The staging workup — pelvic MRI plus PET-CT — runs $1,200–$2,200 and can usually be arranged within days at a Grade 3A centre. On the FIGO system, early disease (roughly I–IIA) is usually treated with surgery alone, and a fertility-sparing trachelectomy is possible for selected small tumours; locally advanced disease (roughly IIB–IVA) is treated with external-beam radiation, weekly cisplatin and brachytherapy over about five to six weeks; metastatic disease is treated with systemic therapy. The Cancer Hospital of CAMS in Beijing is recorded in our directory as first in oncology nationally, with Sun Yat-sen University Cancer Center and Fudan University Shanghai Cancer Center in the national top three.",
+    candidates: {
+      good: [
+        'Your disease has been staged on the FIGO system — the stage decides whether surgery or chemoradiation is the right first treatment',
+        'You have early-stage disease (roughly FIGO I–IIA) confined to the cervix or the top of the vagina, being considered for radical hysterectomy',
+        'You have a small early tumour and want to know whether a fertility-sparing trachelectomy is realistic',
+        'You have locally advanced disease (roughly FIGO IIB–IVA) that needs a full course of chemoradiation including image-guided brachytherapy',
+        'You can stay for a five-to-six-week chemoradiation course if that is the plan your stage calls for'
+      ],
+      notIdeal: [
+        'You want a guarantee of cure — cervical cancer is highly treatable when caught early, but no one can promise an individual outcome',
+        'You want a fixed price before staging is complete — the final quote depends on your stage, the surgical approach and how long the radiation course runs',
+        'Fertility preservation is essential to you but the tumour is not small — a trachelectomy fits only selected small tumours, and many patients still need a hysterectomy',
+        'You have metastatic or recurrent disease and are seeking a curative local procedure — treatment shifts to systemic control, planned cycle by cycle',
+        'You are choosing a centre on price alone — brachytherapy needs dedicated equipment and a specialist team, and it is the component of cervical cancer radiation most strongly tied to cure'
+      ]
+    },
     diagnosis: "Staging uses pelvic examination, colposcopy and biopsy, followed by MRI of the pelvis and PET-CT to assess tumour size and parametrial or lymph-node involvement. The stage at diagnosis determines whether surgery or chemoradiation is the right first treatment.",
     treatment: "Early-stage disease is treated with radical hysterectomy with lymph-node assessment, or fertility-sparing trachelectomy in selected cases. Locally advanced disease follows concurrent chemoradiation — external-beam radiotherapy with weekly cisplatin, followed by image-guided brachytherapy. Recurrent or metastatic disease is treated with systemic therapy: chemotherapy, bevacizumab, or immunotherapy.",
     typicalCosts: [
@@ -793,11 +873,23 @@ const conditions = [
       { procedure: 'Concurrent chemoradiation + brachytherapy (full course)', price: '$12,000–$20,000', note: 'standard for locally advanced disease' },
       { procedure: 'Systemic therapy (chemotherapy / bevacizumab / immunotherapy)', price: '$1,000–$3,000', note: 'per cycle; varies by regimen' }
     ],
+    timeline: [
+      { step: 'Staging workup', duration: 'Before travel or on arrival', detail: 'Pelvic examination and biopsy, followed by MRI of the pelvis and PET-CT to measure the tumour and check for parametrial or lymph-node involvement. At a Grade 3A cancer centre this can usually be arranged within a few days.' },
+      { step: 'Records review and treatment plan', duration: 'Before travel', detail: 'Send your staging scans and pathology. The centre confirms whether surgery or chemoradiation is the right first treatment and issues a written plan with a cost estimate.' },
+      { step: 'Arrival and evaluation', duration: 'Days 1–3', detail: 'Physical examination, any updated imaging and lab tests, and a multidisciplinary team (MDT) consultation that confirms the plan.' },
+      { step: 'Early-stage path: surgery', duration: 'Week 1–2 after arrival', detail: 'A radical hysterectomy with lymph-node assessment, removing the cervix, uterus and surrounding tissue in one operation. A radical trachelectomy, which removes the cervix but keeps the uterus, is an option only for selected small tumours.' },
+      { step: 'Locally advanced path: chemoradiation', duration: 'About 5–6 weeks', detail: 'External-beam radiotherapy with weekly cisplatin, followed by image-guided brachytherapy, where a radiation source is placed directly against the tumour under MRI or CT guidance.' },
+      { step: 'Metastatic path: systemic therapy', duration: 'Planned cycle by cycle', detail: 'Chemotherapy, the targeted agent bevacizumab, or immunotherapy for tumours that express PD-L1. At this stage the goal is control rather than cure.' },
+      { step: 'Follow-up', duration: 'Ongoing', detail: 'A treatment summary for your home doctors, remote monitoring by telemedicine, and coordination with your local oncologist.' }
+    ],
     topHospitals: ['cams-cancer-hospital', 'sun-yat-sen-cancer-hospital', 'fudan-university-shanghai-cancer-center', 'tianjin-medical-university-cancer', 'fudan-womens-hospital'],
     faq: [
       { q: 'Which hospital is best for cervical cancer in China?', a: "The Cancer Hospital of CAMS (Beijing), Sun Yat-sen University Cancer Center (Guangzhou), Fudan University Shanghai Cancer Center and Tianjin Medical University Cancer Institute all provide external-beam radiotherapy and image-guided brachytherapy as part of a planned course. Fudan University Women's Hospital is a dedicated women's centre in Shanghai. A case review confirms which of these fits your stage and timing." },
       { q: 'How much does cervical cancer treatment cost in China?', a: 'Reference ranges: staging workup $1,200–$2,200, radical hysterectomy $6,000–$12,000 for early-stage disease, and a full course of concurrent chemoradiation with brachytherapy $12,000–$20,000. Systemic therapy runs $1,000–$3,000 per cycle depending on the regimen. Your final quote depends on stage and the plan chosen.' },
-      { q: 'How quickly can cervical cancer treatment start in China?', a: 'Records can be reviewed before you travel, and treatment is typically scheduled within 2–4 weeks once a plan is agreed. For locally advanced disease the chemoradiation course itself runs about 5–6 weeks. Timing is confirmed for your case after the records are assessed.' }
+      { q: 'How quickly can cervical cancer treatment start in China?', a: 'Records can be reviewed before you travel, and treatment is typically scheduled within 2–4 weeks once a plan is agreed. For locally advanced disease the chemoradiation course itself runs about 5–6 weeks. Timing is confirmed for your case after the records are assessed.' },
+      { q: 'Is surgery or chemoradiation the right treatment for cervical cancer?', a: 'It depends almost entirely on the stage. Early-stage disease — roughly FIGO I to IIA, where the tumour is confined to the cervix or has reached only the top of the vagina — is usually treated with surgery, and often with surgery alone. Once the tumour has reached nearby tissue, the lower vagina or the pelvic wall (roughly FIGO IIB to IVA), surgery is generally not the first move; the standard is concurrent chemoradiation. Staging is what puts you on the right side of that fork.' },
+      { q: 'Can treatment preserve my fertility?', a: 'Sometimes, but only for selected small, early tumours. A radical trachelectomy removes the cervix while keeping the uterus, so pregnancy may remain possible. Whether it fits depends on tumour size and stage, and a gynaecologic oncology team decides case by case with your imaging in hand. Many patients will still need a hysterectomy, and that is not a decision a website can make for you.' },
+      { q: 'What is brachytherapy, and why does it matter?', a: 'Brachytherapy is internal radiation, where a source is placed directly against the tumour, usually guided by MRI or CT. It is the second half of a standard cervical cancer radiation course, after external-beam treatment with weekly cisplatin. It matters more than it sounds: brachytherapy is the component most strongly tied to cure in locally advanced cervical cancer, but it needs dedicated equipment and a specialist team, and it is not offered everywhere. That is the main clinical reason to choose a centre carefully.' }
     ]
   },
   {

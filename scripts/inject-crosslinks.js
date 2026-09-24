@@ -210,6 +210,7 @@ const blogToConditions = {
   'hepatobiliary-surgery-china-wu-mengchao': 'liver-cancer',
   '2026-08-10-tinengotinib-bile-duct-cancer-fgfr2-resistance-china': 'liver-cancer',
   '2026-08-09-leads-biolabs-opamtistomig-mss-crc-ind-china': 'colorectal-cancer',
+  'colorectal-cancer-treatment-china-2026': 'colorectal-cancer',
   'cervical-cancer-treatment-china-2026': 'cervical-cancer',
   'breast-cancer-treatment-china-2026': 'breast-cancer',
   'stomach-cancer-treatment-china-2026': 'stomach-cancer',
