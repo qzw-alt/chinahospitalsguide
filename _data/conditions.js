@@ -8,16 +8,45 @@ const conditions = [
     name: 'Coronary Artery Disease (CABG)',
     category: 'cardiology',
     overview: "Coronary artery disease is the narrowing of the heart's arteries by plaque. When blockages are severe, coronary artery bypass grafting (CABG) restores blood flow. China's national cardiovascular centers perform among the world's highest CABG volumes, with surgery typically scheduled within 2–4 weeks.",
+    quickAnswer: "Coronary artery bypass grafting (CABG) in China runs $12,000–$18,000, against $100,000+ self-pay in the US, and stenting (PCI) is the alternative where the blockages are accessible. The choice between them is made from your coronary angiography by a cardiac team, not by preference: bypass suits multiple blockages, diabetes with multivessel disease, left main disease and failed stents. Fu Wai Hospital in Beijing is recorded in our directory as first in cardiology nationally, with Anzhen (Beijing), Zhongshan (Shanghai) and Guangdong Provincial People's Hospital (Guangzhou) as the other leading centres. Elective surgery is typically scheduled within 2–4 weeks of your records review. The operation takes 3–6 hours, most patients spend 24–48 hours in intensive care and are discharged after 7–10 days, and plan 3–6 weeks in China before flying home.",
+    candidates: {
+      good: [
+        'You have two or more blocked coronary arteries, especially blockages in positions that suit surgery better than stenting',
+        'You have diabetes with multivessel disease — a combination where bypass is generally preferred',
+        'You have already had stents and the blockage has returned (restenosis)',
+        'Your cardiologist has cleared you for air travel, and you can spend 3–6 weeks in China',
+        'You arrive with your coronary angiography on disc or USB — it is the document the surgical team works from'
+      ],
+      notIdeal: [
+        'You have severe emphysema or other lung disease that makes open-heart surgery high-risk',
+        'You have uncontrolled high blood pressure or have had a recent stroke',
+        'Your left ventricular function is extremely poor',
+        'You need surgery within days — this is an elective pathway, with a records review first and surgery typically 2–4 weeks after',
+        'You cannot attend the pre-operative workup in person — the hospital repeats an echocardiogram, chest X-ray and blood panel on arrival before it will operate'
+      ]
+    },
     diagnosis: "Diagnosis starts with ECG, echocardiography and coronary CT angiography, confirmed by coronary angiography. Many international patients arrive with existing scans and receive a written second opinion before deciding.",
     treatment: "Options range from medication and stenting (PCI) to open-heart CABG. Fu Wai Hospital performs around 18,000+ cardiac surgeries a year, and both Fu Wai and Anzhen handle complex and high-risk cases.",
     typicalCosts: [
       { procedure: 'Coronary Artery Bypass Grafting (CABG)', price: '$12,000–$18,000', note: 'vs $100,000+ in the US' },
       { procedure: 'Coronary CT angiography (diagnostic)', price: 'from $180', note: 'same-day scheduling' }
     ],
+    timeline: [
+      { step: 'Initial assessment (remote)', duration: '2–5 business days', detail: 'Submit your coronary angiography images on disc or USB, your medical records, current medication list and a summary of symptoms. The cardiac team reviews them and returns a preliminary treatment plan and cost estimate.' },
+      { step: 'Pre-travel requirements', duration: 'Before you fly', detail: 'Some hospitals ask for a current echocardiogram and blood work to be done locally and shared in advance, which shortens the time spent in China. Full medical history, including any previous cardiac procedures, has to be disclosed.' },
+      { step: 'Admission and final evaluation', duration: 'Days 1–2', detail: 'A pre-operative workup including a repeat echocardiogram, chest X-ray and blood panel, then a final surgical risk assessment. The lead cardiothoracic surgeon meets you and your family to explain the procedure.' },
+      { step: 'Surgery', duration: 'Day 3–5', detail: 'Between three and six hours depending on how many grafts are needed. Most patients spend 24–48 hours in the cardiovascular intensive care unit, then move to the cardiac ward, with chest drainage tubes removed within 48–72 hours.' },
+      { step: 'Recovery and discharge', duration: 'Days 7–12', detail: 'Walking usually begins within 24–48 hours of leaving intensive care, and discharge is typically possible after 7–10 days. You leave with a discharge summary, medication plan, dietary guidance and cardiac rehabilitation instructions in English.' },
+      { step: 'Return home and follow-up', duration: 'Weeks 3–6, then ongoing', detail: 'Most surgeons want at least 10–14 days after discharge before a long-haul flight, and some advise 4–6 weeks for full sternal healing. Follow-up consultations can be conducted remotely by video call.' }
+    ],
     topHospitals: ['fuwai-hospital', 'anzhen-hospital', 'zhongshan-hospital-shanghai', 'guangdong-provincial-peoples-hospital'],
     faq: [
-      { q: 'How much does heart bypass surgery cost in China?', a: 'Coronary artery bypass grafting typically runs $12,000–$18,000 in China versus $100,000+ in the US. The final price depends on the hospital, surgeon and your clinical complexity.' },
-      { q: 'How long do I wait for heart surgery in China?', a: 'Elective cardiac surgery is often scheduled within 2–4 weeks of consultation at China\'s national cardiovascular centers, compared with months-long waits in several Western systems. Timing is confirmed per case.' }
+      { q: 'How much does heart bypass surgery cost in China?', a: 'Coronary artery bypass grafting typically runs $12,000–$18,000 in China versus $100,000+ self-pay in the US. The final price depends on the hospital, the surgeon, the number of grafts and your clinical complexity. Stenting is usually cheaper than surgery where it is suitable — the choice is made from your angiography.' },
+      { q: 'How long do I wait for heart surgery in China?', a: 'Elective cardiac surgery is often scheduled within 2–4 weeks of consultation at China\'s national cardiovascular centers, compared with months-long waits in several Western systems. The remote records review itself takes about 2–5 business days. Timing is confirmed per case.' },
+      { q: 'Should I have bypass surgery or a stent?', a: 'That is a decision for a cardiac team reading your angiography, not a preference you can pick in advance. Bypass is generally preferred for multiple blockages, for diabetes with multivessel disease, for left main disease, and where stenting has already failed. Stenting suits single or double blockages in accessible positions. Recovery differs too: bypass takes 6–12 weeks to full recovery, stenting 1–2 weeks, while grafts typically last 10–15 years against a risk of restenosis with stents.' },
+      { q: 'How long do I need to stay in China after bypass surgery?', a: 'Most international patients stay 3–6 weeks in total: 7–10 days in hospital, then 2–4 weeks nearby for initial recovery and follow-up monitoring. Flying home too soon after open-heart surgery carries risks — most surgeons recommend waiting at least 10–14 days after discharge before a long-haul flight, and some advise 4–6 weeks for full sternal healing.' },
+      { q: 'Can a hospital in China bill my international insurance directly?', a: 'Some can. Hospitals with dedicated international patient centres may bill directly with providers such as Aetna, Cigna, BUPA and Allianz, but many international patients pay upfront and claim reimbursement afterwards. Confirm with your insurer before travelling what they cover for elective cardiac surgery abroad and what documentation they need — the hospital provides treatment plans, receipts, discharge summaries and records in English.' },
+      { q: 'What happens if there is a complication after I return home?', a: 'Before discharge, make sure you have a complete set of medical records, your medication list, and a direct contact for your surgeon or cardiologist. Many Chinese cardiac centres offer remote follow-up by email, WeChat or Telegram at no charge, and your own cardiologist manages ongoing care and medication once you are back.' }
     ]
   },
   {
@@ -25,15 +54,44 @@ const conditions = [
     name: 'Heart Valve Disease',
     category: 'cardiology',
     overview: "Heart valve disease occurs when one or more of the heart's valves no longer opens or closes properly. Valve repair and replacement are core strengths of China's top cardiac centers, which perform high volumes with excellent outcomes.",
+    quickAnswer: "Heart valve surgery in China costs $10,000–$15,000 for replacement, against $80,000–$120,000 in the US. The plan runs through three decisions in sequence, and each constrains the next: whether your own valve can be repaired rather than replaced, which valve type you will live with if it must be replaced, and whether the operation is done through the chest or through a catheter. Repair is preferred where it is feasible because it preserves your own tissue and usually avoids lifelong blood-thinning. A mechanical valve lasts decades but requires anticoagulation for life; a biological valve usually avoids that but degenerates over roughly ten to twenty years. Fu Wai Hospital in Beijing is recorded in our directory as first in cardiology nationally, with Anzhen Hospital (Beijing) and Zhongshan Hospital (Shanghai) as the other leading centres.",
+    candidates: {
+      good: [
+        'You have a confirmed valve lesion on echocardiography, and the question is which route is right rather than whether treatment is needed',
+        'Your mitral valve is affected — the mitral valve is repaired more often than replaced, so repair is more likely to be on the table',
+        'You are being assessed for a transcatheter approach such as TAVR or TEER, which suits some anatomies and avoids opening the chest',
+        'You can attend regular monitoring and would accept lifelong anticoagulation if a mechanical valve is chosen',
+        'You are fit enough for open-heart surgery, or have been assessed as high-risk and referred for a catheter approach instead'
+      ],
+      notIdeal: [
+        'You want repair guaranteed before assessment — feasibility depends on which valve has failed and how, and only a heart team reading your echocardiogram can say',
+        'You want a fixed price before the valve type is chosen — the prosthetic valve is a large share of the bill, so the figure moves with which valve you receive',
+        'You expect a transcatheter procedure because it sounds less invasive — TAVR and TEER are not suitable for every anatomy, and eligibility is settled by a heart team, not by preference',
+        'You are seeking a cure for the underlying disease — replacing a valve restores valve function and relieves symptoms, but it does not undo years of strain on the heart',
+        'You cannot manage the monitoring that a mechanical valve requires — missed checks on blood-thinning medication carry a real bleeding risk'
+      ]
+    },
     diagnosis: "Echocardiography is the primary diagnostic tool, often with cardiac MRI or catheterization for complex cases. A coordinated echocardiogram and specialist consult can usually be arranged within days.",
     treatment: "Treatment includes valve repair, mechanical or biological valve replacement, and increasingly minimally invasive and transcatheter (TAVR) approaches. Fu Wai and Anzhen lead valve surgery volumes nationally.",
     typicalCosts: [
       { procedure: 'Heart valve replacement', price: '$10,000–$15,000', note: 'vs $80,000–$120,000 in the US' }
     ],
+    timeline: [
+      { step: 'Echocardiogram and records review', duration: 'Before travel', detail: 'Send your echocardiogram report and recent imaging. This is the document the heart team works from — it establishes which valve is affected, how it has failed, and whether repair is a realistic option.' },
+      { step: 'Heart team review and treatment plan', duration: 'Before travel', detail: 'A team of cardiologists and surgeons decides the sequence: repair versus replacement, valve type if replacement is needed, and open surgery versus a transcatheter approach. You receive a written plan and cost estimate.' },
+      { step: 'Arrival and pre-operative workup', duration: 'Days 1–2', detail: 'Repeat echocardiography, blood tests, chest imaging and a final surgical risk assessment. For a transcatheter procedure the imaging is more extensive, because eligibility turns on your anatomy.' },
+      { step: 'Surgery', duration: 'Day 3 onwards', detail: 'Open heart surgery remains the standard for most valve operations, and is the established route for repair as well as multi-valve work. A transcatheter procedure places the valve through a catheter instead, most commonly TAVR for the aortic valve and TEER for a leaking mitral valve.' },
+      { step: 'Hospital recovery', duration: 'Typically a week or more, confirmed per case', detail: 'The stay depends on the approach. Transcatheter recovery is faster because the chest is not opened. Before discharge you receive your medication plan, including anticoagulation if the valve is mechanical, and written follow-up instructions in English.' },
+      { step: 'Long-term follow-up', duration: 'Ongoing', detail: 'A mechanical valve means regular monitoring of blood-thinning medication for life, which your own doctor can manage. A biological valve needs periodic checks for degeneration. Follow-up can be coordinated remotely with the Chinese team.' }
+    ],
     topHospitals: ['fuwai-hospital', 'anzhen-hospital', 'zhongshan-hospital-shanghai'],
     faq: [
-      { q: 'Which hospital is best for valve surgery in China?', a: 'Fu Wai Hospital and Anzhen Hospital in Beijing lead China in heart valve surgery volume, and Zhongshan Hospital in Shanghai is a top southern cardiac center.' },
-      { q: 'How much does valve replacement cost in China?', a: 'Heart valve replacement typically runs $10,000–$15,000 in China, versus $80,000–$120,000 in the US. The final quote depends on valve type and surgical approach.' }
+      { q: 'Which hospital is best for valve surgery in China?', a: 'Our directory records Fu Wai Hospital in Beijing as first in cardiology nationally — China\'s national cardiovascular centre — and Anzhen Hospital in Beijing as a top cardiovascular centre with a high-volume surgical programme. Zhongshan Hospital in Shanghai is recorded among the national top three in cardiology, with a strong structural heart programme. All three are recorded as offering international patient services.' },
+      { q: 'How much does valve replacement cost in China?', a: 'Our published reference range for heart valve replacement in China is $10,000–$15,000, against $80,000–$120,000 in the United States. The final quote depends on whether the valve is repaired or replaced, which valve type is used, and whether the approach is open surgery or transcatheter. Repair, where possible, is generally less expensive than replacement because no prosthetic valve is purchased.' },
+      { q: 'Should I have a mechanical or a biological valve?', a: 'There is no universally correct answer, which is why a cardiologist and surgeon should decide with you rather than for you. A mechanical valve is durable and can last decades, but requires blood-thinning medication for life with regular monitoring and a real bleeding risk to manage — often favoured in younger patients. A biological valve usually avoids long-term anticoagulation, which matters if you have a bleeding disorder or cannot reliably monitor medication, but it degenerates over roughly ten to twenty years and may eventually need replacing. Age, other conditions and your own risk tolerance all feed in.' },
+      { q: 'Can my valve be repaired instead of replaced?', a: 'Sometimes, and repair is generally preferred where it is feasible because it preserves your own anatomy and usually avoids the lifelong anticoagulation a mechanical replacement requires. Feasibility depends on which valve is affected and how it has failed. The mitral valve is repaired more often than replaced; the aortic valve is more commonly replaced, because aortic repair is technically harder and holds up in fewer patients. The call is made from your echocardiogram by a heart team.' },
+      { q: 'What is TAVR and am I eligible?', a: 'TAVR places a replacement aortic valve through a catheter rather than opening the chest, so recovery is faster. It was introduced for patients considered too high-risk for open surgery, and its use has widened considerably since, but it is not suitable for every anatomy. Eligibility is settled by a heart team reviewing your imaging — it is not something you can select in advance. A leaking mitral valve has a related transcatheter option, TEER.' },
+      { q: 'Do I need blood thinners for life after valve surgery?', a: 'It depends on the valve. A mechanical valve requires anticoagulation for life, with regular monitoring and a bleeding risk to manage. A biological valve usually does not need long-term anticoagulation, though you may take it for a period after surgery. If repair was possible, lifelong blood-thinning is generally avoided. Which of these applies to you is a central part of the decision, not an afterthought — raise it before the operation, not after.' }
     ]
   },
   {
@@ -493,15 +551,49 @@ const conditions = [
     name: 'Parkinson\'s Disease & DBS',
     category: 'neurology',
     overview: "China's leading neurology centers offer advanced Parkinson's care, including deep brain stimulation (DBS) surgery at high volumes for medication-resistant symptoms.",
+    quickAnswer: "Bilateral deep brain stimulation (DBS) in China costs $40,000–$80,000, against $100,000–$200,000 or more in the US without comprehensive insurance. The figure covers the pre-surgical evaluation, the device, surgery, a 7–14 day hospital stay and six months of programming and follow-up. Implanting a Chinese-manufactured NMPA-approved device rather than an imported one can reduce the total by $15,000–$30,000. Tiantan Hospital in Beijing is recorded in our directory as China's #1 neurosurgery centre and Huashan Hospital in Shanghai as #2, with Xijing Hospital in Xi'an a further option. DBS is not for everyone: the strongest candidates are people whose symptoms respond clearly to levodopa and who have developed significant ‘off’ periods or involuntary movements. Evaluation takes 3–5 days at the treating centre, the surgery is done in two stages, and plan about 3–4 weeks in China in total.",
+    candidates: {
+      good: [
+        'Your Parkinson\'s responds clearly to levodopa — if your symptoms do not improve on medication, DBS is unlikely to help',
+        'You have significant ‘off’ periods, when medication wears off and symptoms return, or involuntary movements (dyskinesia) from long-term levodopa use',
+        'You are generally between 18 and 75, although candidacy depends more on overall health than on age — patients in their early 80s with good general health have been treated in China',
+        'You hold realistic expectations: DBS manages motor symptoms but does not stop disease progression or address non-motor symptoms such as memory loss',
+        'You are well enough to complete a 3–5 day pre-operative evaluation including neuropsychological testing and a levodopa challenge'
+      ],
+      notIdeal: [
+        'You have advanced dementia or significant cognitive impairment — cognitive decline raises the risk of post-operative confusion and psychiatric complications',
+        'You have an active psychiatric condition such as uncontrolled depression, psychosis or severe anxiety, which is a relative contraindication',
+        'You have an atypical parkinsonian syndrome such as progressive supranuclear palsy or multiple system atrophy — these typically respond poorly to DBS',
+        'You have a bleeding disorder, severe cardiovascular disease, or another condition that makes surgery unsafe',
+        'You are looking for a cure, or for help with non-motor symptoms — DBS is not a cure and does not address them'
+      ]
+    },
     diagnosis: "Diagnosis is clinical, supported by MRI and, in some cases, dopamine-transporter imaging (DaTscan).",
     treatment: "Treatment spans medication optimization and deep brain stimulation (DBS) for advanced cases. China's top centers perform high DBS volumes.",
     typicalCosts: [
-      { procedure: 'Deep brain stimulation (DBS)', price: 'case-specific', note: 'quote after case review' }
+      { procedure: 'Deep brain stimulation (DBS)', price: 'case-specific', note: 'quote after case review' },
+      { procedure: 'Total bilateral DBS (evaluation, device, surgery, stay, programming)', price: '$40,000–$80,000', note: 'vs $100,000–$200,000+ in the US' },
+      { procedure: 'Pre-surgical evaluation', price: '$1,500–$3,000', note: '3–5 days; includes neuropsychological testing' },
+      { procedure: 'DBS device (dual channel / bilateral)', price: '$25,000–$40,000', note: 'Chinese NMPA-approved devices cost less than imported' },
+      { procedure: 'Surgeon and operating theatre fees', price: '$8,000–$15,000', note: '' },
+      { procedure: 'Battery replacement', price: '$5,000–$12,000', note: 'non-rechargeable devices last 3–5 years; rechargeable 15–25 years' }
+    ],
+    timeline: [
+      { step: 'Pre-operative evaluation', duration: 'Days 1–5', detail: 'Brain MRI to visualise the target structures, neuropsychological testing to establish baseline cognition, a levodopa challenge test to confirm medication responsiveness, cardiac evaluation and a medication review — some drugs, especially blood thinners, need adjusting first.' },
+      { step: 'Stereotactic planning and electrode implantation', duration: 'Days 6–8', detail: 'A stereotactic head frame is fitted, a CT scan is merged with your pre-operative MRI to plan the electrode target, a burr hole of about 14mm is made, and the electrode is guided to the target with intraoperative testing to confirm position and clinical effect.' },
+      { step: 'Recovery between stages', duration: '1–2 weeks', detail: 'After the electrode is secured, you rest in hospital for several days for monitoring, then stay nearby while the wound heals and stitches or staples remain in place.' },
+      { step: 'Battery (IPG) implantation', duration: 'Week 2–3', detail: 'A shorter second procedure under general anaesthesia: the pulse generator is placed in a subcutaneous pocket below the collarbone or in the chest, and an extension wire is tunnelled under the skin to connect it to the brain electrodes. Most patients go home the next day or within two to three days.' },
+      { step: 'Programming and optimisation', duration: '2–4 weeks after implantation, then 3, 6 and 12 months', detail: 'Initial programming waits until the temporary microlesion effect has subsided, so the stimulation settings can be assessed accurately. Parameters are tested and adjusted, with follow-up at three months, six months and then annually.' },
+      { step: 'Return home', duration: 'About 3–4 weeks in China in total', detail: 'Many patients go home after the first programming session and continue adjustments remotely, with their local neurologist coordinating with the Chinese team.' }
     ],
     topHospitals: ['tiantan-hospital', 'huashan-hospital', 'xijing-hospital'],
     faq: [
-      { q: 'Can I get DBS for Parkinson\'s in China?', a: 'Yes. Tiantan and Huashan hospitals perform high volumes of deep brain stimulation for Parkinson\'s disease and other movement disorders.' },
-      { q: 'How much does DBS surgery cost in China?', a: 'DBS is priced per case (device plus surgery) and is typically well below Western self-pay rates. A case review gives a realistic estimate for your situation.' }
+      { q: 'Can I get DBS for Parkinson\'s in China?', a: 'Yes. Tiantan Hospital in Beijing is recorded in our directory as China\'s #1 neurosurgery centre and performs DBS within a dedicated functional neurosurgery department; Huashan Hospital in Shanghai is #2 nationally and uses intraoperative MRI-guided electrode placement. Xijing Hospital in Xi\'an is a further option. Whether DBS is right for you is decided by a pre-operative evaluation at the treating centre, not in advance.' },
+      { q: 'How much does DBS surgery cost in China?', a: 'Bilateral DBS typically runs $40,000–$80,000 in China against $100,000–$200,000 or more in the US without comprehensive insurance. The breakdown: pre-surgical evaluation $1,500–$3,000, the dual-channel device $25,000–$40,000, surgeon and theatre fees $8,000–$15,000, a 7–14 day hospital stay $3,000–$8,000, and six months of programming and follow-up $2,000–$4,000. Choosing a Chinese-manufactured NMPA-approved device over an imported one can cut $15,000–$30,000 from the total.' },
+      { q: 'Am I a candidate for DBS?', a: 'The strongest candidates have Parkinson\'s that responds clearly to levodopa, and have developed significant ‘off’ periods or involuntary movements from long-term medication. Age matters less than overall health — most programmes serve patients between 18 and 75, but patients in their early 80s with good general health have been treated. DBS is not suitable if you have advanced dementia, an uncontrolled psychiatric condition, or an atypical parkinsonian syndrome such as progressive supranuclear palsy or multiple system atrophy, which respond poorly. A 3–5 day evaluation at the treating centre settles it.' },
+      { q: 'How long do I need to stay in China for DBS?', a: 'Plan about 3–4 weeks. The pre-operative evaluation takes 3–5 days, electrode implantation follows on days 6–8, then there is a 1–2 week recovery period before the battery is implanted in week 2–3. Initial programming happens 2–4 weeks after implantation, once the temporary microlesion effect has passed. Many patients return home after the first programming session and continue adjustments remotely.' },
+      { q: 'What does DBS actually achieve?', a: 'It manages motor symptoms; it is not a cure and does not stop disease progression. Reported outcomes at high-volume centres include a 50–70% reduction in time spent in medication ‘off’ states, a 50–80% reduction in levodopa-induced involuntary movements, and substantial improvement in tremor, rigidity and slowness. Most patients reduce their levodopa dose by 30–60%, though some stay on their full pre-DBS dose. Non-motor symptoms such as memory loss and autonomic dysfunction are not addressed by DBS.' },
+      { q: 'What are the risks of DBS surgery?', a: 'Any brain surgery carries risk. Reported rates are an infection risk of 1–3%, treatable with antibiotics and in severe cases requiring device removal, and an intracranial bleeding risk of under 1%. Device complications and the need for battery replacement are separate: non-rechargeable batteries last 3–5 years and rechargeable devices 15–25 years, with replacement costing $5,000–$12,000 in China. Your surgical team explains the risks for your specific case.' }
     ]
   },
   {
@@ -509,15 +601,50 @@ const conditions = [
     name: 'Epilepsy',
     category: 'neurology',
     overview: "For drug-resistant epilepsy, China's top centers offer comprehensive evaluation and epilepsy surgery, including resective surgery and neuromodulation.",
+    quickAnswer: "Epilepsy surgery in China costs $8,000–$20,000 for a resection and $20,000–$35,000 for MRI-guided laser ablation, against $50,000–$150,000 and $80,000–$120,000 in the US. Vagus nerve stimulation (VNS) runs $15,000–$25,000 against $40,000–$60,000. Before any of that comes the evaluation, which is what decides whether surgery is possible at all: video-EEG monitoring for 3–7 days costs $800–$2,000, followed by a high-resolution MRI with epilepsy-specific protocols and often a PET-CT. Surgery is only considered for drug-resistant epilepsy that has failed two to three appropriate medications — and even then, only around 30% of drug-resistant patients turn out to have an identifiable, removable seizure focus. Tiantan Hospital in Beijing is recorded in our directory as China's #1 neurosurgery centre and Huashan Hospital in Shanghai as #2, with Xijing Hospital in Xi'an and West China Hospital in Chengdu as further options. Plan 3–4 weeks in China for the evaluation and surgery.",
+    candidates: {
+      good: [
+        'Your seizures have continued despite trying two or three appropriate anti-epileptic drugs — this is what defines drug-resistant epilepsy',
+        'Your seizures are focal, and imaging or EEG suggests they start in one identifiable place',
+        'You have temporal lobe epilepsy — outcomes after resection are strongest for this group',
+        'You can stay for 3–7 days of continuous video-EEG monitoring, which is how the seizure onset zone is localised',
+        'You can spend 3–4 weeks in China for the evaluation and surgery, and accept that some medication may continue afterwards'
+      ],
+      notIdeal: [
+        'Two or three appropriate medications have not yet been tried — surgery is a step taken after drug treatment fails, not before',
+        'Your seizures have no identifiable, removable focus — only around 30% of drug-resistant patients have one, which is what the evaluation establishes',
+        'You are seeking a guarantee of seizure freedom — published seizure-free rates are 70–85% for temporal lobe surgery and 50–70% for extratemporal surgery, and 15–30% of patients have seizures return even after successful surgery',
+        'Memory decline would be unacceptable to you and you have temporal lobe epilepsy — verbal memory decline occurs in 5–10% of temporal lobe surgery cases',
+        'You expect to stop all medication after surgery — many patients still need anti-epileptic drugs afterwards'
+      ]
+    },
     diagnosis: "Diagnosis uses EEG, video-EEG monitoring and high-resolution MRI to localize seizure onset.",
     treatment: "Treatment ranges from medication to epilepsy surgery (resection or VNS/DBS) for drug-resistant cases.",
     typicalCosts: [
-      { procedure: 'Epilepsy surgery', price: 'case-specific', note: 'second opinion from $199' }
+      { procedure: 'Epilepsy surgery', price: 'case-specific', note: 'second opinion from $199' },
+      { procedure: 'Epilepsy resection surgery (e.g. temporal lobectomy)', price: '$8,000–$20,000', note: 'vs $50,000–$150,000 in the US' },
+      { procedure: 'Laser ablation (MRI-guided, LITT)', price: '$20,000–$35,000', note: 'vs $80,000–$120,000 in the US' },
+      { procedure: 'VNS implantation', price: '$15,000–$25,000', note: 'vs $40,000–$60,000 in the US' },
+      { procedure: 'Video-EEG monitoring (3–5 days)', price: '$800–$2,000', note: 'vs $5,000–$15,000 in the US' },
+      { procedure: 'Anti-epileptic medication', price: '$50–$200', note: 'per month; vs $200–$1,000 in the US' },
+      { procedure: 'Ketogenic diet programme', price: '$300–$800', note: 'per month' }
+    ],
+    timeline: [
+      { step: 'Initial consultation and records review', duration: 'Before travel', detail: 'Your history, seizure types, previous treatments and EEG findings are reviewed. A written second opinion from a Grade 3A neurosurgery consultant is available from $199 without travelling.' },
+      { step: 'Video-EEG monitoring', duration: '3–7 days', detail: 'Continuous monitoring in hospital to capture your typical seizures and localise where they start. This is the single most important step, and it needs you to be present.' },
+      { step: 'Imaging and cognitive assessment', duration: 'During the same admission', detail: 'A 3T MRI with epilepsy-specific protocols to find structural lesions, a PET-CT to identify hypometabolic regions that may indicate the focus, neuropsychological testing, and MEG or intracranial EEG (SEEG) where non-invasive methods are inconclusive.' },
+      { step: 'Multidisciplinary team conference', duration: 'After the workup', detail: 'A neurosurgeon, epileptologist, neuroradiologist and neuropsychologist decide together whether there is a resectable focus and which operation fits.' },
+      { step: 'Surgery', duration: 'Week 2–3', detail: 'Resection of the identified seizure focus — a temporal or frontal lobectomy, for example, often by a minimally invasive approach — or MRI-guided laser ablation for a smaller target, or VNS implantation where resection is not suitable.' },
+      { step: 'Recovery and follow-up', duration: 'About 5–7 days inpatient, then ongoing', detail: 'The average hospital stay for epilepsy surgery is 5–7 days. Anti-epileptic medication usually continues after surgery and is reviewed over time, with follow-up coordinated between the Chinese centre and your neurologist at home.' }
     ],
     topHospitals: ['tiantan-hospital', 'huashan-hospital'],
     faq: [
-      { q: 'Which hospital is best for epilepsy surgery in China?', a: 'Tiantan Hospital and Huashan Hospital are China\'s leading centers for epilepsy evaluation and surgery.' },
-      { q: 'Can I get a second opinion on epilepsy surgery in China?', a: 'Yes. A written second opinion from a Grade 3A neurosurgery consultant is available from $199, delivered in about 4–7 business days without travel.' }
+      { q: 'Which hospital is best for epilepsy surgery in China?', a: 'Tiantan Hospital in Beijing is recorded in our directory as China\'s #1 neurosurgery centre, and Huashan Hospital in Shanghai as #2 nationally with advanced EEG and MEG monitoring. Xijing Hospital in Xi\'an is recorded among the national top five in neurosurgery and runs a comprehensive epilepsy monitoring unit, and West China Hospital in Chengdu is a further option. All are recorded as offering international patient services.' },
+      { q: 'How much does epilepsy surgery cost in China?', a: 'A resection runs $8,000–$20,000 against $50,000–$150,000 in the US, MRI-guided laser ablation $20,000–$35,000, and VNS implantation $15,000–$25,000. The evaluation is priced separately: video-EEG monitoring for 3–5 days is $800–$2,000, and anti-epileptic medication runs $50–$200 a month. A second opinion from $199 is the sensible first step.' },
+      { q: 'How do I know if I need surgery?', a: 'Surgery is considered when medication has failed to control seizures after trying two or three appropriate anti-epileptic drugs — that is the definition of drug-resistant epilepsy. A comprehensive evaluation, including video-EEG monitoring and imaging, then determines whether you are a candidate. It is worth knowing in advance that only around 30% of drug-resistant patients turn out to have an identifiable, removable seizure focus, so the evaluation can genuinely go either way.' },
+      { q: 'What are the chances of becoming seizure-free?', a: 'For resection surgery, 60–80% of patients achieve significant seizure reduction or freedom, with temporal lobe surgery at the stronger end — 70–85% seizure-free — and extratemporal surgery at 50–70%. MRI-guided laser ablation produces seizure reduction in 50–65%, VNS reduces seizures by 50% or more in about 50–60% of patients, and the ketogenic diet helps 30–50% achieve meaningful reduction. Between 15% and 30% of patients have seizures recur even after initially successful surgery.' },
+      { q: 'Can I get a second opinion on epilepsy surgery in China?', a: 'Yes. A written second opinion from a Grade 3A neurosurgery consultant is available from $199, delivered in about 4–7 business days without travel. Because the decision turns on whether a resectable focus exists — and only around 30% of drug-resistant patients have one — a second opinion before committing to travel is worth having.' },
+      { q: 'What are the risks of epilepsy surgery?', a: 'Surgical site infection carries a 1–2% risk, and bleeding or haematoma is rare but possible. Two risks are specific to the surgery rather than the operation in general: verbal memory decline, which occurs in 5–10% of temporal lobe surgery cases, and visual field deficits, which can follow temporal or occipital surgery. Corpus callosotomy, used for atonic drop seizures, reduces those by 70–90%. Your team will explain which of these apply to your case.' }
     ]
   },
   {
@@ -897,6 +1024,23 @@ const conditions = [
     name: 'Stroke Rehabilitation',
     category: 'neurology',
     overview: "Stroke care in China covers both ends of the pathway: acute intervention at national neurology and neurosurgery centres, and the rehabilitation phase at hospitals that combine modern physiotherapy with traditional Chinese medicine. Patients who travel after the acute event are usually seeking the second half — a structured rehabilitation programme with functional goals, which is where the TCM-integrated model differs from what most Western programmes offer.",
+    quickAnswer: "Stroke care splits into two halves, and only one of them can be arranged from abroad. Acute treatment is time-critical and location-bound — mechanical thrombectomy costs $10,000–$20,000 and aneurysm clipping or coiling $12,000–$25,000, but both have to be delivered within hours of symptom onset, where the patient already is. The half that patients travel for is rehabilitation: an inpatient programme costs $3,000–$7,000 per month in China, including therapy and traditional Chinese medicine, and it is quoted per month because the length is decided per patient. Most functional recovery happens in the first three to six months after a stroke, which is when the brain is most responsive to therapy — so the waiting itself is a cost. Programmes combine physiotherapy, occupational therapy, speech and language therapy and psychological support, with acupuncture and Chinese herbal medicine added alongside them rather than instead of them. Tiantan Hospital in Beijing is recorded in our directory as first in neurosurgery nationally and Huashan Hospital in Shanghai as second, with Dongzhimen Hospital (Beijing), Shuguang Hospital (Shanghai) and the First Affiliated Hospital of Guangzhou University of Chinese Medicine for the rehabilitation phase.",
+    candidates: {
+      good: [
+        'The acute phase is over and the patient is medically stable — rehabilitation is planned after the event, never instead of acute treatment',
+        'You are within the first three to six months after the stroke, when most functional recovery happens and therapy does the most good',
+        'You have specific functional goals to work on — walking, balance, dressing, eating, or speech and swallowing',
+        'Swallowing has been affected — this deserves particular attention because difficulty swallowing carries a risk of aspiration',
+        'You can commit to an inpatient programme of several weeks, and accept that the length is set after assessment rather than in advance'
+      ],
+      notIdeal: [
+        'The patient is in the acute phase now — acute stroke care must not be delayed for travel, and the treatment needed is where they already are, delivered immediately',
+        'You are looking for a guaranteed full recovery — how much function returns depends on the size and location of the stroke, age and general health, and how early therapy began; rehabilitation improves the odds but does not guarantee an outcome',
+        'You want a fixed total price before assessment — the monthly figure is an estimate and the total depends on how long the programme runs, which is decided after assessment',
+        'You are considering a programme that offers acupuncture instead of physiotherapy — TCM is an adjunct delivered alongside conventional therapy, not a replacement for it',
+        'Months have passed since the stroke and no therapy has been started — gains are still possible, but you will be working against a slower rate of change'
+      ]
+    },
     diagnosis: "Acute assessment uses CT and CT angiography to exclude haemorrhage and locate the blocked vessel, with MRI and diffusion-weighted imaging for smaller or posterior-circulation strokes. Severity is scored on the NIH Stroke Scale. Rehabilitation assessment maps motor function, swallowing, speech and independence in daily activities.",
     treatment: "Acute treatment includes intravenous thrombolysis and mechanical thrombectomy within the treatment window, aneurysm clipping or coiling for haemorrhagic stroke, decompressive surgery where swelling is life-threatening, and revascularisation such as extracranial-intracranial bypass in selected cases. The rehabilitation phase combines physiotherapy, occupational and speech therapy with acupuncture and Chinese herbal medicine, delivered as an inpatient programme with measurable function goals.",
     typicalCosts: [
@@ -905,11 +1049,22 @@ const conditions = [
       { procedure: 'Extracranial-intracranial (EC-IC) bypass', price: '$15,000–$25,000', note: 'selected cases only' },
       { procedure: 'Inpatient rehabilitation programme', price: '$3,000–$7,000', note: 'per month, including therapy and TCM' }
     ],
+    timeline: [
+      { step: 'Acute treatment (where the patient is)', duration: 'Hours from symptom onset', detail: 'For an ischaemic stroke this is clot-dissolving medication or mechanical thrombectomy; for a haemorrhagic stroke, controlling the bleed, sometimes by clipping or coiling the aneurysm. This half cannot be arranged around a flight and should not be delayed for one.' },
+      { step: 'Records review and programme planning', duration: 'Before travel', detail: 'Send the discharge summary, imaging and a description of current function. The rehabilitation centre proposes a programme with functional goals and a suggested duration.' },
+      { step: 'Assessment on arrival', duration: 'Days 1–2', detail: 'Motor function, swallowing, speech and independence in daily activities are assessed, and the programme length is set from those findings rather than from the referral.' },
+      { step: 'Inpatient rehabilitation', duration: 'Several weeks, set per patient', detail: 'A daily schedule built around agreed functional goals: physiotherapy for movement, balance and walking, which usually takes the largest share of the day; occupational therapy for dressing, eating, washing and stairs; speech and language therapy; and psychological support, because post-stroke depression is common and slows every other kind of recovery.' },
+      { step: 'Traditional Chinese medicine alongside therapy', duration: 'Throughout the programme', detail: 'Acupuncture and Chinese herbal medicine are added to the conventional schedule, commonly for pain, muscle spasticity and mood — as a complement to rehabilitation, not a substitute for it.' },
+      { step: 'Review and discharge', duration: 'End of each block of weeks', detail: 'Progress is assessed against the goals rather than assumed. Some patients continue with a second block after review; others go home with a plan for their local team.' }
+    ],
     topHospitals: ['tiantan-hospital', 'huashan-hospital', 'xijing-hospital', 'zhujiang-hospital', 'dongzhimen-hospital', 'shanghai-shuguang-hospital', 'first-affiliated-guangzhou-tcm'],
     faq: [
-      { q: 'Which hospitals in China treat stroke?', a: "For acute intervention, Tiantan Hospital (Beijing) and Huashan Hospital (Shanghai) are China's leading neurology and neurosurgery centres, with Xijing (Xi'an) and Zhujiang (Guangzhou) also performing high-volume neurovascular work. For the rehabilitation phase, Dongzhimen Hospital (Beijing) combines a neurology department with traditional Chinese medicine, and Shuguang Hospital (Shanghai) and the First Affiliated Hospital of Guangzhou University of Chinese Medicine are established TCM centres." },
-      { q: 'How much does stroke rehabilitation cost in China?', a: 'Reference ranges: mechanical thrombectomy $10,000–$20,000 in the acute phase, aneurysm clipping or coiling $12,000–$25,000, and an inpatient rehabilitation programme about $3,000–$7,000 per month including therapy. Your final quote depends on the intervention needed and how long you stay.' },
-      { q: 'How long should rehabilitation continue?', a: 'Most functional recovery happens in the first three to six months after a stroke, which is why starting early matters. Rehabilitation is planned as a block of weeks with a function goal attached, and the length of stay is set per case after assessment. We confirm the recommended duration for your case before you travel.' }
+      { q: 'Which hospitals in China treat stroke?', a: "For acute intervention, Tiantan Hospital (Beijing) is recorded in our directory as first in neurosurgery nationally and Huashan Hospital (Shanghai) as second, with Xijing (Xi'an) recorded among the national top five and Zhujiang (Guangzhou) a leading southern centre. For the rehabilitation phase, Dongzhimen Hospital (Beijing) combines a neurology department with traditional Chinese medicine, and Shuguang Hospital (Shanghai) and the First Affiliated Hospital of Guangzhou University of Chinese Medicine are established TCM centres. All are recorded as offering international patient services." },
+      { q: 'How much does stroke rehabilitation cost in China?', a: 'Our published reference range for an inpatient rehabilitation programme in China is $3,000–$7,000 per month, including therapy and traditional Chinese medicine. It is quoted per month rather than as a single sum, because the length of the programme is decided per patient after assessment. Acute interventions are priced separately: mechanical thrombectomy $10,000–$20,000, aneurysm clipping or coiling $12,000–$25,000, and EC-IC bypass $15,000–$25,000.' },
+      { q: 'Should I travel to China for acute stroke treatment or for rehabilitation?', a: 'Rehabilitation. Acute stroke care is time-critical and location-bound — clot-dissolving medication and mechanical thrombectomy must be delivered within a narrow window from symptom onset, and haemorrhagic stroke needs bleeding controlled immediately. None of that can be arranged around an international flight, and no responsible adviser would suggest otherwise. If someone is in the acute phase now, the treatment they need is where they already are. Rehabilitation is the half that can be planned in advance and is where the lasting gains are made.' },
+      { q: 'How long should rehabilitation continue?', a: 'Most functional recovery happens in the first three to six months after a stroke, when the brain is most responsive to therapy — which is why starting early matters more than choosing the perfect centre. A programme is built as a block of weeks with a functional goal attached, and the length of stay is set per patient after assessment. Some patients continue with a second block after review. We confirm the recommended duration for your case before you travel.' },
+      { q: 'What does a rehabilitation programme actually involve?', a: 'It is a daily schedule built around specific functional goals, not a single treatment. Physiotherapy for movement, balance and walking usually takes the largest share of the day. Occupational therapy works on the activities of daily living — dressing, eating, washing, managing stairs. Speech and language therapy covers both speech and swallowing, and swallowing deserves particular attention because difficulty with it carries a risk of aspiration. Psychological support is part of it too, because post-stroke depression is common and slows every other kind of recovery.' },
+      { q: 'Is traditional Chinese medicine part of the programme?', a: 'In most Chinese rehabilitation centres, yes — acupuncture and Chinese herbal medicine are added alongside conventional therapy, commonly for pain, muscle spasticity and mood. This is a genuine difference from most Western programmes, but it is worth being precise about what it is: an adjunct delivered alongside physiotherapy, occupational therapy and speech therapy on the standard schedule, not a replacement for them. The published evidence varies by outcome and is generally strongest when acupuncture complements rehabilitation rather than standing alone. Any programme offering acupuncture instead of physiotherapy is not one to choose.' }
     ]
   }
 ];
