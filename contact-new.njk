@@ -612,6 +612,11 @@ schema: |
         // Multi-step form: split into 3 visible steps, single <form> submit
         var steps = Array.prototype.slice.call(document.querySelectorAll('.form-step'));
         var stepIdx = 0;
+        // Furthest step reached, forward-only. GA4's enhanced measurement gives
+        // form_start and form_submit but cannot say WHICH step loses people, and the
+        // footer newsletter form pollutes both — which is why the 60-start/18-submit
+        // gap on this page could not be read. This makes the drop point visible.
+        var maxStepReached = 0;
         var stepBack = document.getElementById('stepBack');
         var stepNext = document.getElementById('stepNext');
         var stepNum = document.getElementById('stepNum');
@@ -640,6 +645,16 @@ schema: |
             if (stepBack) stepBack.style.display = i === 0 ? 'none' : 'inline-block';
             if (stepNext) stepNext.style.display = i === steps.length - 1 ? 'none' : 'inline-block';
             if (submitBtn) submitBtn.style.display = i === steps.length - 1 ? 'inline-block' : 'none';
+            if (i > maxStepReached) {
+                maxStepReached = i;
+                if (i >= 1 && typeof gtag === 'function') {
+                    gtag('event', 'form_step_reached', {
+                        step: i + 1,
+                        step_label: STEP_LABELS[i] || '',
+                        page_location: location.pathname
+                    });
+                }
+            }
         }
         function validateStep(i) {
             var els = steps[i].querySelectorAll('[required]');
