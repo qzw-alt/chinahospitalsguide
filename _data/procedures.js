@@ -61,7 +61,7 @@ const faqMap = {
     { q: "Which hospital is best for spine surgery in China?", a: "Jishuitan Hospital in Beijing is a nationally recognized spine center, with Peking University Third Hospital and West China Hospital as strong alternatives." }
   ],
   "lasik": [
-    { q: "How much does LASIK cost in China?", a: "LASIK typically runs $1,200–$2,800 for both eyes, depending on hospital level, laser platform, and surgeon experience — versus $3,000–$6,000 in Singapore." },
+    { q: "How much does LASIK cost in China?", a: "LASIK typically runs $1,100–$1,800 per eye — about $2,200–$3,600 for both eyes — depending on hospital level, laser platform, and surgeon experience, versus $3,000–$6,000 per eye in Singapore." },
     { q: "Is LASIK an outpatient procedure in China?", a: "Yes — LASIK is a same-day outpatient procedure. Vision stabilizes over 1–3 months, and you can usually fly home within days." },
     { q: "Which hospitals do the most LASIK in China?", a: "Beijing Tongren Hospital (a top-ranked ophthalmology hospital) and Zhongshan Ophthalmic Center (20,000+ refractive surgeries a year) lead in volume and experience." }
   ],

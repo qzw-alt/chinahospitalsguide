@@ -842,7 +842,7 @@ const conditions = [
     diagnosis: "Evaluation includes panoramic X-ray or CBCT to assess bone quality and plan implant placement.",
     treatment: "Treatment includes implant placement, abutment and crown, with options like All-on-4 for full-arch restoration.",
     typicalCosts: [
-      { procedure: 'Dental implant', price: '$800–$2,500', note: 'vs $3,000–$6,000 in the US' },
+      { procedure: 'Dental implant', price: '$620–$1,700', note: 'vs $3,000–$6,000 in the US' },
       { procedure: 'Single implant, Korean brand (Osstem, Dentium)', price: '$620–$1,000', note: 'per implant' },
       { procedure: 'Single implant, premium brand (Straumann, Nobel Biocare)', price: '$1,000–$1,700', note: 'per implant' },
       { procedure: 'All-on-4 full-arch restoration', price: '$10,000–$18,000', note: 'vs $25,000–$55,000 in the US' },

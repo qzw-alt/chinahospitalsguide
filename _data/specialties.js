@@ -87,10 +87,10 @@ const specialties = [
     name: 'Ophthalmology',
     tags: ['ophthalmology', 'lasik', 'cataract'],
     intro: "Beijing Tongren Hospital is China's #1 ophthalmology center, with Tianjin Eye Hospital and the Aier group covering laser vision correction and cataract surgery at prices well below Western self-pay rates.",
-    priceNote: 'LASIK from $1,200–$2,800; cataract surgery from $800–$1,500',
+    priceNote: 'LASIK from $1,100–$1,800 per eye; cataract surgery from $800–$1,500 per eye',
     faq: [
       { q: 'Which hospital is best for eye surgery in China?', a: 'Beijing Tongren Hospital is China\'s #1 ophthalmology hospital. Zhongshan Ophthalmic Center in Guangzhou performs 20,000+ refractive surgeries a year, and Tianjin Eye Hospital is the north\'s leading specialist eye hospital.' },
-      { q: 'How much does LASIK cost in China?', a: 'LASIK typically runs $1,200–$2,800 for both eyes in China, versus $4,000+ in the US. Cataract surgery runs about $800–$1,500 per eye depending on the lens. Prices are confirmed per case.' }
+      { q: 'How much does LASIK cost in China?', a: 'LASIK typically runs $1,100–$1,800 per eye in China — about $2,200–$3,600 for both eyes — versus $4,000+ per eye in the US. Cataract surgery runs about $800–$1,500 per eye depending on the lens. Prices are confirmed per case.' }
     ]
   },
   {
@@ -197,10 +197,10 @@ const specialties = [
     name: 'Dental & Oral Surgery',
     tags: ['dental', 'oral-surgery', 'cosmetic-dental'],
     intro: "Shanghai Jiao Tong University Dental Hospital and Guangzhou Dental Hospital are China's leading dental centers, offering implants, oral surgery and cosmetic dentistry at a fraction of Western pricing.",
-    priceNote: 'Dental implants from $800–$2,500 (vs $3,000–$6,000 in the US)',
+    priceNote: 'Dental implants from $620–$1,700 (vs $3,000–$6,000 in the US)',
     faq: [
       { q: 'Which hospital is best for dental care in China?', a: 'Shanghai Jiao Tong University Dental Hospital and Guangzhou Dental Hospital are China\'s top dental centers for implants, oral surgery and cosmetic dentistry.' },
-      { q: 'How much do dental implants cost in China?', a: 'Dental implants typically run $800–$2,500 in China, versus $3,000–$6,000 in the US, depending on the implant brand and clinic. Prices are confirmed per case.' }
+      { q: 'How much do dental implants cost in China?', a: 'Dental implants typically run $620–$1,700 in China — about $620–$1,000 for a Korean brand such as Osstem or Dentium and $1,000–$1,700 for a premium brand such as Straumann or Nobel Biocare — versus $3,000–$6,000 in the US. Prices are confirmed per case.' }
     ]
   },
   {

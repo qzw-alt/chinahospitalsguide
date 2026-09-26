@@ -325,8 +325,8 @@
       "description": "Laser vision correction. Prices reflect the hospital level, laser platform and refractive surgeon experience.",
       "recovery_time": "Same-day outpatient procedure; vision stabilizes over 1-3 months",
       "overall_price_range_usd": {
-        "low": 1200,
-        "high": 2800
+        "low": 1100,
+        "high": 1800
       },
       "usComparison": "$4,000+ in the US",
       "link": "/treatments/lasik/",
@@ -459,8 +459,8 @@
       "description": "Implant placement, abutment and crown, with imported implant brands. Price depends on implant brand and whether bone grafting is needed.",
       "recovery_time": "Implant placement is a day procedure; full restoration over 3-6 months",
       "overall_price_range_usd": {
-        "low": 800,
-        "high": 2500
+        "low": 620,
+        "high": 1700
       },
       "usComparison": "$3,000–$6,000 per implant in the US",
       "link": "/treatments/dental-implants/",
@@ -486,8 +486,8 @@
       "description": "Full-arch restoration on four implants, per arch. Uses Nobel Biocare, Straumann and other imported systems at JCI-accredited hospitals.",
       "recovery_time": "Surgery is a day procedure; temporary teeth fitted within days, final prosthesis after healing",
       "overall_price_range_usd": {
-        "low": 8000,
-        "high": 15000
+        "low": 10000,
+        "high": 18000
       },
       "usComparison": "$24,000–$50,000 per arch in the US",
       "link": "/treatments/all-on-4/",
