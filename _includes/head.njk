@@ -4,6 +4,12 @@
     <meta name="theme-color" content="#1e3c72">
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}">
+    {#- robotsMeta is opt-in so a page can ship its own directive. Anything that sets
+        it is skipped by scripts/inject-robots-meta.js (which leaves an existing robots
+        tag alone) and by scripts/generate-sitemap.js (which skips noindex pages). #}
+    {%- if robotsMeta %}
+    <meta name="robots" content="{{ robotsMeta }}">
+    {%- endif %}
     <link rel="canonical" href="{{ canonical or (site.url + page.url) }}">
     <meta property="og:title" content="{{ ogTitle or title }}">
     <meta property="og:description" content="{{ ogDescription or description }}">

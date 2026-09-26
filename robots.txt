@@ -8,48 +8,74 @@
 # Perplexity
 User-agent: PerplexityBot
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 User-agent: Perplexity-User
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 # OpenAI
 User-agent: GPTBot
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 User-agent: OAI-SearchBot
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 User-agent: ChatGPT-User
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 # Anthropic / Claude
 User-agent: ClaudeBot
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 User-agent: Claude-SearchBot
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 User-agent: Claude-User
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 # Google AI
 User-agent: Google-Extended
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 # Meta
 User-agent: Meta-ExternalAgent
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 # Apple
 User-agent: Applebot-Extended
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 # Other AI crawlers
 User-agent: DuckAssistBot
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 User-agent: CCBot
 Allow: /
+# A page that exists only to test whether automated clients honour this file
+Disallow: /robots-probe/
 
 # ============================================
 # Traditional Search Engines
@@ -86,3 +112,4 @@ Disallow: /reports/
 Disallow: /data/
 Disallow: /templates/
 Disallow: /config/
+Disallow: /robots-probe/

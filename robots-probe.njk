@@ -1,0 +1,21 @@
+---
+layout: base.njk
+permalink: "robots-probe/index.html"
+title: "Diagnostic Page"
+description: "A diagnostic page used to check how automated clients handle our robots.txt directives."
+canonical: "https://chinahospitalsguide.com/robots-probe/"
+# noindex keeps this out of search and, via scripts/generate-sitemap.js, out of the
+# sitemap. It also stops scripts/inject-robots-meta.js from writing "index, follow"
+# over the top of it.
+robotsMeta: "noindex, nofollow"
+pageStyle: |
+  .rp { max-width: 640px; margin: 0 auto; padding: 140px 20px 80px; color: #243044; line-height: 1.75; }
+  .rp h1 { color: #1e3c72; font-size: 1.5rem; margin-bottom: 16px; }
+  .rp p { margin: 0 0 14px; }
+---
+
+<main class="rp">
+    <h1>Diagnostic page</h1>
+    <p>This page exists to check how automated clients handle our <code>robots.txt</code> directives. It carries no information about patients, hospitals or pricing, and it is not part of the site's content.</p>
+    <p>It is listed as <code>noindex</code> and disallowed in <code>robots.txt</code>. If you are a person reading this, there is nothing here for you — the <a href="/">home page</a> or the <a href="/medical-tourism-guide.html">complete guide</a> are the places to start.</p>
+</main>
