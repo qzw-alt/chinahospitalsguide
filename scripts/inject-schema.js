@@ -173,7 +173,7 @@ function processDir(dir, baseDir) {
             schemas.push(offerSchema(
               'MDT Review',
               '499',
-              'An independent multidisciplinary team review: several specialists from the relevant departments jointly assess your case. You receive a written English MDT report, a video consultation with the panel, and a report walkthrough call.'
+              'A multidisciplinary team review led by specialists at a partner hospital in China: specialists from the relevant departments jointly assess your case. You receive a written English MDT report, a video consultation with the panel, and a report walkthrough call.'
             ));
             schemas.push(offerSchema(
               'Full Journey Management',

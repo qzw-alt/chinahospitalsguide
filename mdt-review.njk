@@ -2,10 +2,10 @@
 layout: base.njk
 permalink: "mdt-review.html"
 title: "MDT Review | Multidisciplinary Specialist Review of Your Case in China — $499"
-description: "An MDT Review puts your case in front of a panel of Chinese specialists at once — not one doctor, several, in the same room. Written English report, panel video consultation, report walkthrough. $499, independent of our coordination services."
+description: "An MDT Review puts your case in front of a panel of hospital specialists at once — not one doctor, several, in the same room. Written English report, panel video consultation, report walkthrough. $499, separate from our coordination services."
 canonical: "https://chinahospitalsguide.com/mdt-review.html"
 ogTitle: "MDT Review | Multidisciplinary Specialist Review in China — $499"
-ogDescription: "Several Chinese specialists assess your case together. Written English report, video consultation with the panel, and a walkthrough call. $499."
+ogDescription: "Specialists at a partner hospital assess your case together. Written English report, video consultation with the panel, and a walkthrough call. $499."
 pagePaypal: true
 pageStyle: |
   body { background: #f8f9fa; color: #243044; }
@@ -65,13 +65,13 @@ schema: |
         "@id": "https://chinahospitalsguide.com/mdt-review.html#webpage",
         "url": "https://chinahospitalsguide.com/mdt-review.html",
         "name": "MDT Review — Multidisciplinary Specialist Review of Your Case in China",
-        "description": "An independent multidisciplinary team (MDT) review: several Chinese specialists assess your case together and you receive a written English report plus a video consultation with the panel.",
+        "description": "A multidisciplinary team (MDT) review led by specialists at a partner hospital in China: several specialists assess your case together, and you receive a written English report plus a video consultation with the panel.",
         "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" }
       },
       {
         "@type": "Offer",
         "name": "MDT Review",
-        "description": "Independent multidisciplinary team review of your case by several Chinese specialists. Includes a Chinese case summary and structured question list, the panel review, a written English MDT report, a video consultation with the panel, and a report walkthrough call.",
+        "description": "Multidisciplinary team review of your case by specialists at a partner hospital in China. Includes a Chinese case summary and structured question list, the panel review, a written English MDT report, a video consultation with the panel, and a report walkthrough call.",
         "price": "499", "priceCurrency": "USD",
         "priceSpecification": { "@type": "PriceSpecification", "price": "499", "priceCurrency": "USD" },
         "url": "https://chinahospitalsguide.com/mdt-review.html",
@@ -92,12 +92,19 @@ schema: |
 {% from "pay-button.njk" import payButton %}
 
 <section class="mdt-hero">
-    <span class="mdt-kicker">Independent medical opinion</span>
+    <span class="mdt-kicker">Reviewed by hospital specialists</span>
     <h1>When one specialist's answer isn't enough, put several of them in a room</h1>
-    <p>An MDT Review takes your case to a multidisciplinary team &mdash; different specialists from the departments that matter for your condition, assessing it together, at the same time. Not a second opinion. A joint one.</p>
+    <p>An MDT Review takes your case to a partner hospital, where specialists from the departments that matter for your condition assess it together, at the same time. Not a second opinion. A joint one.</p>
 </section>
 
 <main class="mdt-shell">
+
+    <div class="mdt-section">
+        <div class="mdt-exclude" style="margin-top:0;">
+            <h3>Who provides the medical opinion</h3>
+            <p>The clinical assessment and the opinion in the report are provided by the specialists of the partner hospital. We are not a medical provider and we do not give medical opinions. Our role is to organise the review, prepare the case summary and translation, provide medical interpretation during the consultation, and explain what the report means for your decision.</p>
+        </div>
+    </div>
 
     <div class="mdt-section">
         <h2 class="mdt-section-title">Why a team beats a series of individual opinions</h2>
@@ -169,7 +176,7 @@ schema: |
         </div>
         <div class="mdt-exclude">
             <h3>What an MDT Review does not include</h3>
-            <p>No coordination of any kind &mdash; no appointment booking, no visa invitation letter, no airport pickup, no in-country support. An MDT Review answers <em>what the right treatment is</em>. It does not get you there.</p>
+            <p>No coordination of any kind &mdash; no appointment booking, no visa invitation letter, no airport pickup, no in-country support. The report answers <em>what the right treatment is</em>. An MDT Review does not get you there.</p>
             <p>If you want both, our <a href="pricing.html" style="color:#1e3c72;font-weight:700;">Full Journey Management</a> handles the travel and the coordination.</p>
         </div>
     </div>
@@ -182,7 +189,7 @@ schema: |
             <div style="margin-top:26px;">
                 {{ payButton(site.paypalButtons.mdtReview, 499, "mdt-review", "MDT Review", "Reserve at $499 &mdash; we&rsquo;ll send a payment link &#8594;") }}
             </div>
-            <p class="mdt-buy-note">$469 is refundable if you cancel before the panel is convened. Independent of our coordination services &mdash; it neither includes them nor credits toward them.</p>
+            <p class="mdt-buy-note">$469 is refundable if you cancel before the panel is convened. Separate from our coordination services &mdash; it neither includes them nor credits toward them.</p>
         </div>
     </div>
 
@@ -207,7 +214,7 @@ schema: |
             </details>
             <details>
                 <summary>Does buying this discount a later Full Journey Management?</summary>
-                <p>No. An MDT Review is a medical opinion; Full Journey Management is coordination. They are separate services, so an MDT purchase does not credit toward coordination.</p>
+                <p>No. In an MDT Review the medical opinion is given by the specialists of the partner hospital; our role is to organise the review, translate the case, and explain the report. Full Journey Management is coordination. They are separate services, so an MDT purchase does not credit toward coordination.</p>
             </details>
             <details>
                 <summary>What do you need from me to start?</summary>

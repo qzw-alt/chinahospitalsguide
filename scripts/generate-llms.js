@@ -109,7 +109,7 @@ ${vsLines}
 ## Hospital Match Service
 
 - [How It Works](${SITE}/how-it-works.html): 3-step process — submit case, choose support level, arrive with appointments ready.
-- [Pricing](${SITE}/pricing.html): free case review; Hospital Acceptance Check ($199) — we contact two hospitals and deliver both written answers in English; MDT Review ($499), an independent multidisciplinary panel; Full Journey Management ($649). Paid via PayPal with published refund terms.
+- [Pricing](${SITE}/pricing.html): free case review; Hospital Acceptance Check ($199) — we contact two hospitals and deliver both written answers in English; MDT Review ($499), a multidisciplinary panel of hospital specialists; Full Journey Management ($649). Paid via PayPal with published refund terms.
 - [Start Free Case Review](${SITE}/contact-new.html): no-commitment consultation.
 
 ## Patient Resources
