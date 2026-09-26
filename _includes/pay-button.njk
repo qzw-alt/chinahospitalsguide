@@ -28,9 +28,6 @@
         if (!el) return;
         if (window._ppLoaded) {
             paypal.HostedButtons({ hostedButtonId: "{{ buttonId }}", onApprove: function (data) {
-                if (typeof gtag === 'function') {
-                    gtag('event', 'purchase', { send_to: 'G-RVYZENK472', currency: 'USD', value: {{ amount }}, transaction_id: data.orderID, items: [{ item_id: '{{ itemId }}', item_name: '{{ itemName }}', quantity: 1, price: {{ amount }}, currency: 'USD' }] });
-                }
                 // Send the buyer to the intake prompt ourselves. The Hosted Button's own
                 // return URL lives in the PayPal dashboard and may never have been set —
                 // without this redirect a paying customer lands back here with nothing to
@@ -38,7 +35,20 @@
                 // thank-you.html know this purchase was already reported above, so the
                 // revenue event is not counted twice.
                 var tx = data && data.orderID ? '&tx=' + encodeURIComponent(data.orderID) : '';
-                window.location.href = '/thank-you.html?paid=1&tier={{ itemId }}' + tx;
+                var next = '/thank-you.html?paid=1&tier={{ itemId }}' + tx;
+                var jumped = false;
+                function go() { if (jumped) return; jumped = true; window.location.href = next; }
+                if (typeof gtag === 'function') {
+                    // Redirect from event_callback, NOT inline. Navigating on the same tick
+                    // aborts gtag's in-flight request and the purchase never reaches GA4 —
+                    // which is why no embedded-button payment had ever been recorded
+                    // (2026-09-26). transport_type beacon covers the same risk on unload;
+                    // the timeout is a floor so a gtag failure can't strand the buyer here.
+                    gtag('event', 'purchase', { send_to: 'G-RVYZENK472', currency: 'USD', value: {{ amount }}, transaction_id: data.orderID, transport_type: 'beacon', event_callback: go, items: [{ item_id: '{{ itemId }}', item_name: '{{ itemName }}', quantity: 1, price: {{ amount }}, currency: 'USD' }] });
+                    setTimeout(go, 1500);
+                } else {
+                    go();
+                }
             } }).render("#" + hostId);
         } else if (window._ppFailed) {
             el.innerHTML = '<a href="https://www.paypal.com/ncp/payment/{{ buttonId }}" target="_blank" rel="noopener" style="display:inline-block;background:#0070ba;color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:700;font-size:0.95em;">Pay ${{ amount }} with PayPal &#8594;</a>';
