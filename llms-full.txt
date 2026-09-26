@@ -1,174 +1,132 @@
-# China Hospitals Guide — Full Content Reference
+# China Hospitals Guide
 
-> chinahospitalsguide.com is an independent medical tourism resource. We help international patients research, compare, and book treatment at JCI-accredited hospitals in China — with transparent pricing and no hospital commissions.
+> An independent medical tourism resource helping international patients find appropriate hospitals in China — surgery costs, hospital rankings, and a free case review followed by fixed-price coordination and specialist-review services.
 
----
+China Hospitals Guide (chinahospitalsguide.com) publishes research-based guides on medical treatment costs, hospital rankings, and practical advice for international patients seeking healthcare in China. All content is written and updated by the founder, a medical tourism consultant. We are not affiliated with any hospital and take no hospital commission — recommendations are based on medical need, not referral fees. Figures are refreshed as new hospital rankings and pricing data are released.
 
-## Site Overview
+> **Disclaimer:** China Hospitals Guide is an independent coordination service — not a hospital or medical provider. We do not give medical advice or guarantee treatment outcomes. Prices, wait times, and visa rules change; confirm with the hospital and the relevant authorities before acting.
 
-- **Name:** China Hospitals Guide
-- **URL:** https://chinahospitalsguide.com
-- **Founded:** 2026
-- **Founder:** Medical tourism consultant (name withheld from this file)
-- **Model:** Independent coordinator — 0% hospital commission, free case review, then fixed prices ($199 acceptance check / $499 MDT review / $649 full journey)
-- **Coverage:** 40+ JCI-accredited hospitals, Fudan University rankings, 40+ medical specialties
-- **Languages:** English (primary), some Chinese-language resources available
-- **Contact:** WeChat (chinahospitalguide), Telegram (@chinahospitalguide), email, phone (+86-157-6310-7083)
-- **Social:** Twitter/X (@Chinaguide6), YouTube (@Chinahospitalsguide), GitHub (https-chinahospitalsguide-com)
+## Structured Directories — Conditions, Treatments & Imaging Costs
 
----
+### Conditions (21) — disease pages with cost ranges, top hospitals & FAQ
 
-## Structured Directory Pages (Conditions, Treatments & Imaging)
+- [Coronary Artery Disease (CABG)](https://chinahospitalsguide.com/conditions/coronary-artery-disease/): $12,000–$18,000
+- [Heart Valve Disease](https://chinahospitalsguide.com/conditions/heart-valve-disease/): $10,000–$15,000
+- [Lung Cancer](https://chinahospitalsguide.com/conditions/lung-cancer/): $8,000–$20,000
+- [Breast Cancer](https://chinahospitalsguide.com/conditions/breast-cancer/): $8,000–$20,000
+- [Liver Cancer](https://chinahospitalsguide.com/conditions/liver-cancer/): $8,000–$20,000
+- [Stomach (Gastric) Cancer](https://chinahospitalsguide.com/conditions/stomach-cancer/): $8,000–$20,000
+- [Colorectal Cancer](https://chinahospitalsguide.com/conditions/colorectal-cancer/): $8,000–$20,000
+- [Brain Tumor](https://chinahospitalsguide.com/conditions/brain-tumor/): $15,000–$35,000
+- [Knee Replacement](https://chinahospitalsguide.com/conditions/knee-replacement/): $8,000–$12,000
+- [Hip Replacement](https://chinahospitalsguide.com/conditions/hip-replacement/): $8,000–$12,000
+- [Spine Surgery & Disc Herniation](https://chinahospitalsguide.com/conditions/spine-surgery/): $10,000–$18,000
+- [Parkinson's Disease & DBS](https://chinahospitalsguide.com/conditions/parkinsons-disease/): $40,000–$80,000
+- [Epilepsy](https://chinahospitalsguide.com/conditions/epilepsy/): $8,000–$20,000
+- [IVF & Fertility Treatment](https://chinahospitalsguide.com/conditions/ivf/): $3,000–$8,000
+- [LASIK & Vision Correction](https://chinahospitalsguide.com/conditions/lasik/): $1,100–$1,800 per eye
+- [Cataract Surgery](https://chinahospitalsguide.com/conditions/cataract/): $800–$1,500 per eye
+- [Dental Implants](https://chinahospitalsguide.com/conditions/dental-implants/): $800–$2,500
+- [CAR-T Cell Therapy](https://chinahospitalsguide.com/conditions/car-t-therapy/): $89,000–$170,000
+- [Advanced Heart Failure](https://chinahospitalsguide.com/conditions/heart-failure/): $12,000–$18,000
+- [Cervical Cancer](https://chinahospitalsguide.com/conditions/cervical-cancer/): $1,200–$2,200
+- [Stroke Rehabilitation](https://chinahospitalsguide.com/conditions/stroke-rehab/): $10,000–$20,000
 
-### Conditions — /conditions/{slug}/ (17 pages, each with cost ranges, top hospitals & FAQ)
+### Treatments (17) — procedure-level cost, hospitals & recovery
 
-| Condition | URL | Typical cost |
-|---|---|---|
-| Coronary Artery Disease (CABG) | /conditions/coronary-artery-disease/ | $12,000–$18,000 |
-| Heart Valve Disease | /conditions/heart-valve-disease/ | $18,000–$40,000 |
-| Lung Cancer | /conditions/lung-cancer/ | $8,000–$20,000 |
-| Breast Cancer | /conditions/breast-cancer/ | $8,000–$20,000 |
-| Liver Cancer | /conditions/liver-cancer/ | $8,000–$20,000 |
-| Stomach (Gastric) Cancer | /conditions/stomach-cancer/ | $8,000–$20,000 |
-| Brain Tumor | /conditions/brain-tumor/ | — |
-| Knee Replacement | /conditions/knee-replacement/ | $8,000–$12,000 |
-| Hip Replacement | /conditions/hip-replacement/ | $8,000–$12,000 |
-| Spine Surgery & Disc Herniation | /conditions/spine-surgery/ | $10,000–$18,000 |
-| Parkinson's Disease & DBS | /conditions/parkinsons-disease/ | — |
-| Epilepsy | /conditions/epilepsy/ | — |
-| IVF & Fertility Treatment | /conditions/ivf/ | $3,000–$8,000 |
-| LASIK & Vision Correction | /conditions/lasik/ | $1,200–$2,800 |
-| Cataract Surgery | /conditions/cataract/ | $800–$1,500 |
-| Dental Implants | /conditions/dental-implants/ | $800–$2,500 |
-| CAR-T Cell Therapy | /conditions/car-t-therapy/ | $30,000–$89,000 |
+- [Cancer Treatment (Comprehensive)](https://chinahospitalsguide.com/treatments/cancer-treatment/): $8,000–$20,000
+- [CAR-T Cell Therapy](https://chinahospitalsguide.com/car-t-therapy.html): $89,000–$170,000
+- [Coronary Artery Bypass Grafting (CABG)](https://chinahospitalsguide.com/treatments/coronary-artery-bypass/): $12,000–$18,000
+- [Heart Valve Replacement / TAVR](https://chinahospitalsguide.com/treatments/heart-valve-replacement/): $10,000–$15,000
+- [Heart Failure Devices (CRT / ICD / LVAD)](https://chinahospitalsguide.com/heart-failure.html): $13,750–$123,600
+- [Knee Replacement](https://chinahospitalsguide.com/treatments/knee-replacement/): $8,000–$12,000
+- [Hip Replacement](https://chinahospitalsguide.com/treatments/hip-replacement/): $8,000–$12,000
+- [Spine Surgery](https://chinahospitalsguide.com/treatments/spine-surgery/): $10,000–$18,000
+- [LASIK Eye Surgery](https://chinahospitalsguide.com/treatments/lasik/): $1,200–$2,800
+- [Cataract Surgery](https://chinahospitalsguide.com/treatments/cataract-surgery/): $800–$1,500
+- [IVF Cycle](https://chinahospitalsguide.com/treatments/ivf/): $3,000–$8,000
+- [Dental Implants](https://chinahospitalsguide.com/treatments/dental-implants/): $800–$2,500
+- [All-on-4 Full-Arch Implants](https://chinahospitalsguide.com/treatments/all-on-4/): $8,000–$15,000
+- [Brain Tumor Surgery](https://chinahospitalsguide.com/treatments/brain-tumor-surgery/)
+- [Deep Brain Stimulation (DBS)](https://chinahospitalsguide.com/treatments/deep-brain-stimulation/)
+- [Plastic & Aesthetic Surgery](https://chinahospitalsguide.com/treatments/plastic-surgery/): $1,500–$3,000
+- [Hair Transplant](https://chinahospitalsguide.com/treatments/hair-transplant/): $2,400–$5,400
 
-### Treatments — /treatments/{id}/ (6 procedure-level pages)
+### Imaging Cost Guides (5) — public fee vs coordinated price
 
-| Treatment | URL | Typical cost |
-|---|---|---|
-| Knee Replacement | /treatments/knee-replacement/ | $8,000–$12,000 |
-| Hip Replacement | /treatments/hip-replacement/ | $8,000–$12,000 |
-| Coronary Artery Bypass (CABG) | /treatments/coronary-artery-bypass/ | $12,000–$18,000 |
-| Spine Surgery | /treatments/spine-surgery/ | $10,000–$18,000 |
-| LASIK Eye Surgery | /treatments/lasik/ | $1,200–$2,800 |
-| Cataract Surgery | /treatments/cataract-surgery/ | $800–$1,500 |
+- [MRI Scan Cost in China](https://chinahospitalsguide.com/cost-guides/mri-scan-china-cost/): public $70–110 · coordinated from $150
+- [CT Scan Cost in China](https://chinahospitalsguide.com/cost-guides/ct-scan-china-cost/): public $35–55 · coordinated from $180
+- [PET-CT Scan Cost in China](https://chinahospitalsguide.com/cost-guides/pet-ct-china-cost/): public $345–485 · coordinated from $650
+- [Spine MRI Cost in China](https://chinahospitalsguide.com/cost-guides/spine-mri-china-cost/): public $80–120 · coordinated from $150
+- [Brain MRI Cost in China](https://chinahospitalsguide.com/cost-guides/brain-mri-china-cost/): public $80–120 · coordinated from $150
 
-### Imaging Cost Guides — /cost-guides/{slug}/ (5 pages, public fee vs coordinated vs Western)
+## Open Datasets & Citable Data
 
-| Guide | URL | Public fee | Coordinated |
-|---|---|---|---|
-| MRI Scan | /cost-guides/mri-scan-china-cost/ | $70–110 | from $150 |
-| CT Scan | /cost-guides/ct-scan-china-cost/ | $35–55 | from $180 |
-| PET-CT Scan | /cost-guides/pet-ct-china-cost/ | $345–485 | from $650 |
-| Spine MRI | /cost-guides/spine-mri-china-cost/ | $80–120 | from $150 |
-| Brain MRI | /cost-guides/brain-mri-china-cost/ | $80–120 | from $150 |
+- [China Medical Tourism Statistics 2026](https://chinahospitalsguide.com/china-medical-tourism-statistics/): every published figure on inbound medical tourism in China — for each one, the body that published it, the definition it counts, and where the figures contradict each other. Includes treatment price ranges for 17 procedures.
+- [China Hospital Access Report 2026](https://chinahospitalsguide.com/hospital-access-report-2026/): the 57-hospital directory we work from — 12 cities, row-level sourcing, and what we deliberately leave out.
+- [Hospital directory CSV](https://chinahospitalsguide.com/downloads/china-top-hospitals-2026.csv): 57 rows, spreadsheet-ready, free to reuse with attribution.
+- [Statistics CSV](https://chinahospitalsguide.com/downloads/china-medical-tourism-statistics-2026.csv): each figure with a source column and a "what it counts" column.
+- [Hospital JSON](https://chinahospitalsguide.com/api/v1/hospitals.json): the machine-readable directory the site renders from.
 
----
+## Core Guides — Surgery Costs & Hospital Rankings
 
-## Key Content Pages
+- [LASIK Eye Surgery in China 2026](https://chinahospitalsguide.com/blog/lasik-eye-surgery-china-2026.html): SMILE vs Femto-LASIK vs ICL, top eye hospitals, safety, and recovery timeline.
+- [Plastic Surgery in China 2026](https://chinahospitalsguide.com/blog/plastic-surgery-china-guide-2026.html): rhinoplasty, double eyelid, breast augmentation, liposuction — top hospitals in Beijing, Shanghai, and Guangzhou.
+- [China Hospital Rankings 2026](https://chinahospitalsguide.com/blog/china-hospital-rankings-2026.html): Fudan University rankings — A++++ elite tier, top hospitals by specialty (orthopedics, cardiology, oncology, neurosurgery), and by city.
+- [Cataract Surgery in China](https://chinahospitalsguide.com/blog/cataract-surgery-china.html): IOL types, premium multifocal and toric options, and top eye hospitals.
+- [Hair Transplant in China 2026](https://chinahospitalsguide.com/blog/hair-transplant-china-2026.html): FUE vs DHI, cost per graft, and clinics.
+- [Breast Augmentation in China 2026](https://chinahospitalsguide.com/blog/breast-augmentation-china-2026.html): implant types, technique choices, and top hospitals.
 
-### Surgery Cost Guides
+## Procedure Cost Comparisons — China vs USA
 
-1. **LASIK Eye Surgery** — /blog/lasik-eye-surgery-china-2026.html
-   - SMILE: $2,000–$3,500 vs $4,000–$6,000 US
-   - Femto-LASIK: $1,500–$2,800 vs $3,000–$5,000 US
-   - PRK: $1,200–$2,200 vs $2,500–$4,000 US
-   - ICL: $3,500–$5,500 vs $7,000–$10,000 US
-   - Top hospitals: Fudan ENT (Shanghai), Zhongshan Ophthalmic (Guangzhou), Beijing Tongren, Shanghai Heping, Aier Group
+- [Knee Replacement Cost](https://chinahospitalsguide.com/blog/knee-replacement-cost-china.html): $8,000–$12,000 in China — vs $35,000–$50,000 in the US.
+- [Hip Replacement Cost](https://chinahospitalsguide.com/blog/hip-replacement-cost-china.html): $8,000–$12,000 in China — vs $40,000+ in the US.
+- [Heart Surgery Cost](https://chinahospitalsguide.com/blog/heart-surgery-cost-china.html): $12,000–$18,000 in China — vs $100,000+ in the US.
+- [Spine Surgery Cost](https://chinahospitalsguide.com/blog/spine-surgery-cost-china.html): $10,000–$18,000 in China.
+- [Full Cost Comparison](https://chinahospitalsguide.com/cost-comparison.html): across all major procedures.
 
-2. **Plastic Surgery** — /blog/plastic-surgery-china-guide-2026.html
-   - Liposuction: $1,500–$3,000/area vs $4,000–$8,000 US (60–65% savings)
-   - Rhinoplasty: $3,000–$6,000 vs $8,000–$15,000 US
-   - Double eyelid: $1,500–$3,000 vs $4,000–$7,000 US
-   - Breast augmentation: $4,000–$7,000 vs $10,000–$20,000 US
-   - Facelift: $4,000–$8,000 vs $12,000–$25,000 US
-   - Top Beijing hospitals: PUMCH, CAMS Plastic Surgery Hospital, Beijing United Family
+## Hospital Match Service
 
-3. **Cataract Surgery** — /blog/cataract-surgery-china.html
-   - Standard IOL: $1,500–$2,500/eye
-   - Premium multifocal IOL: $2,500–$4,000/eye
-   - Top hospitals: Zhongshan Ophthalmic, Beijing Tongren, Fudan ENT
+- [How It Works](https://chinahospitalsguide.com/how-it-works.html): 3-step process — submit case, choose support level, arrive with appointments ready.
+- [Pricing](https://chinahospitalsguide.com/pricing.html): free case review; Hospital Acceptance Check ($199) — we contact two hospitals and deliver both written answers in English; MDT Review ($499), an independent multidisciplinary panel; Full Journey Management ($649). Paid via PayPal with published refund terms.
+- [Start Free Case Review](https://chinahospitalsguide.com/contact-new.html): no-commitment consultation.
 
-4. **Hair Transplant** — /blog/hair-transplant-china-2026.html
-   - FUE: $0.80–$2.50/graft vs $4–$8/graft US
-   - DHI: $2.00–$3.50/graft
-   - Top clinics: Biliansheng, Yonghe, Barley
+## Patient Resources
 
-5. **Knee Replacement** — /blog/knee-replacement-cost-china.html
-   - $8,000–$12,000 vs $35,000+ US (65–75% savings)
-   - Top hospital: Beijing Jishuitan (#1 orthopedics nationally)
+- [Medical Visa Guide](https://chinahospitalsguide.com/blog/china-medical-visa-guide-2026.html): which visa applies, invitation letters, and the application process. Note: China has no dedicated medical visa.
+- [JCI Accredited Hospitals in China](https://chinahospitalsguide.com/blog/jci-accredited-hospitals-china.html): hospitals recorded as JCI-accredited, with our sourcing caveats.
+- [How to Choose a Hospital](https://chinahospitalsguide.com/blog/how-to-choose-hospital-china-guide.html): step-by-step evaluation framework for international patients.
+- [Patient Stories](https://chinahospitalsguide.com/stories/): experiences from international patients treated in China.
 
-6. **Hip Replacement** — /blog/hip-replacement-cost-china.html
-   - $8,000–$12,000 vs $35,000+ US
+## Practical Guides — Visa, Payment, Insurance & Apps
 
-7. **Heart Surgery** — /blog/heart-surgery-cost-china.html
-   - Bypass: $18,000–$25,000 vs $120,000+ US (80–85% savings)
-   - Top hospital: Fuwai Hospital (#1 cardiology, #1 in Asia by volume)
+- [Visa Guide](https://chinahospitalsguide.com/visa-guide.html): transit visa-free, unilateral visa-free, and the S2 and L visas, plus hospital invitation letters.
+- [Payment Guide](https://chinahospitalsguide.com/payment-guide.html): WeChat Pay and Alipay with a foreign card, cash, and how hospital billing works.
+- [Insurance Guide](https://chinahospitalsguide.com/insurance-guide.html): Bupa/MSH/Allianz direct billing vs reimbursement, pre-authorisation, and reimbursement documents.
+- [Apps & Booking Guide](https://chinahospitalsguide.com/apps-guide.html): essential apps for foreigners and how to book an appointment at a Chinese public hospital.
 
-8. **Spine Surgery** — /blog/spine-surgery-cost-china.html
-   - $15,000–$22,000 vs $80,000+ US
+## About & Trust
 
-9. **Dental Implants** — /blog/dental-implants-cost-china.html
-   - $800–$2,000/tooth vs $3,000–$5,000 US
+- [About Us](https://chinahospitalsguide.com/about.html): independent, no hospital affiliations, no hospital commission.
+- [Contact](https://chinahospitalsguide.com/contact.html): WhatsApp, Telegram, email, and phone support.
+- [Free Case Review](https://chinahospitalsguide.com/contact-new.html): tell us your case — we respond within 24 hours.
 
-10. **IVF in China** — /blog/ivf-cost-china-2026.html
-    - $3,000–$8,000/cycle vs $12,000–$25,000 US
+## Published Figures on Inbound Medical Tourism in China
 
-### Hospital Rankings & Selection
+Each line names what the figure actually counts and who published it. A figure labelled "attributed" is one we could not retrieve the underlying report for.
 
-11. **China Hospital Rankings** — /blog/china-hospital-rankings-2026.html
-    - Fudan University ranking system: A++++ (elite 20), A+++, A++, A+, A tiers
-    - #1 Overall: Peking Union Medical College Hospital (PUMCH, Beijing)
-    - #2: West China Hospital (Chengdu)
-    - #3: Ruijin Hospital (Shanghai)
-    - Top by specialty: Jishuitan (ortho), Fuwai (cardio), CAMS Cancer (oncology), Tiantan (neuro)
+- 1.28 million — International patient visits at foreign-related hospitals (China (national), 2025). Evidence: reported. Source: Attributed to the National Health Commission, 2025 report on foreign-related medical services — https://m.huxiu.com/article/4837794.html
+- 413,000 — Of the above, visits made "purely for medical treatment" (China (national), 2025). Evidence: reported. Source: Same attributed National Health Commission report, as reported by 36Kr — https://eu.36kr.com/zh/p/3993760580353025
+- over ¥80 billion — Medical revenue at key inbound hospitals (China (national), 2025 (first three quarters)). Evidence: reported. Source: Same attributed National Health Commission report, as reported by 36Kr — https://eu.36kr.com/zh/p/3993760580353025
+- possibly under 10,000 — Inbound foreign patients who travelled to China for treatment (China (national), 2025). Evidence: estimate. Source: Cai Qiang, Shengnuo Yijia (a Chinese medical-travel agency), quoted in Chinese media — https://m.huxiu.com/article/4837794.html
+- 73,200 — Foreign-passport patient visits at public hospitals (Shanghai, 2025). Evidence: official. Source: Shanghai Municipal Health Commission, published by the Shanghai Municipal Government — https://www.shanghai.gov.cn/nw4411/20260227/889d2e029aed40f99464ea79426726a9.html
+- 413,700 — Medical-tourism visits to the zone (Boao Lecheng pilot zone, Hainan, 2024). Evidence: official. Source: Hainan Provincial People's Government — https://en.hainan.gov.cn/englishsite/iind/202506/b3a75ac6a20e4c71a0e0aac1951cb361.shtml
+- over 9,300 — Overseas patients treated in the zone (Boao Lecheng pilot zone, Hainan, 2025). Evidence: reported. Source: Fu Sheng, administrator of the Lecheng zone, quoted by China News Service — https://news.qq.com/rain/a/20260127A0403Z00
+- 540+ — Unapproved-elsewhere drugs and devices introduced to the zone (Boao Lecheng pilot zone, Hainan, to January 2026). Evidence: reported. Source: Reported by China News Service from the Lecheng administration — https://news.qq.com/rain/a/20260127A0403Z00
 
-12. **JCI Hospitals** — /blog/jci-accredited-hospitals-china.html
-    - Complete list of 100+ JCI-certified hospitals in China
+## What the published record does not contain
 
-13. **How to Choose a Hospital** — /blog/how-to-choose-hospital-china-guide.html
-
-### Hospital Match Service
-
-14. **How It Works** — /how-it-works.html
-    - Step 1: Free case review with no commitment
-    - Step 2: Choose a support level — free case review, Hospital Acceptance Check ($199), Full Journey Management ($649), or an independent MDT Review ($499)
-    - Step 3: Records, appointments, and hospital arrival coordination
-
-15. **Pricing** — /pricing.html
-    - Free case review: we read your records, say honestly whether China fits, and name one hospital we would point you to
-    - Hospital Acceptance Check ($199): we contact two hospitals with your case and deliver both written answers in English
-    - Full Journey Management ($649): case file preparation, visa letter, appointment booking, airport pickup, named coordinator, English discharge summary
-    - MDT Review ($499): an independent multidisciplinary panel review, with a written English report and a panel video consultation
-    - Refund terms: clearly published per tier. PayPal accepted. Upgrade anytime.
-
-### Patient Resources
-
-16. **Medical Visa Guide** — /blog/china-medical-visa-guide-2026.html
-17. **Cost Comparison** — /cost-comparison.html
-18. **Patient Stories** — /stories/
-19. **Complete Medical Tourism Guide** — /medical-tourism-guide.html
-
-### Practical Guides
-
-20. **Visa Guide** — /visa-guide.html (240-hour transit visa-free, 30-day visa-free, S2/L visas)
-21. **Payment Guide** — /payment-guide.html (WeChat Pay/Alipay with foreign card, cash, billing)
-22. **Insurance Guide** — /insurance-guide.html (direct billing vs reimbursement, pre-authorisation)
-23. **Apps & Booking Guide** — /apps-guide.html (essential apps, booking a public hospital)
-
----
-
-## Compliance & Disclaimer
-
-China Hospitals Guide is an independent medical-tourism coordination service — **not a hospital or medical provider**. We do **not give medical advice or guarantee treatment outcomes**. Prices, wait times, and visa rules shown are reference figures that change; confirm with the hospital and relevant authorities before acting. Always consult a licensed physician for medical decisions.
-
----
-
-## Technical Info
-
-- **Stack:** Eleventy (11ty) static site generator, deployed on GitHub Pages
-- **Structured Data:** FAQPage, HowTo, Article, MedicalWebPage, MedicalCondition, MedicalProcedure, MedicalTest, ItemList, BreadcrumbList, Organization schemas
-- **Analytics:** Google Analytics 4 (G-RVYZENK472)
-- **Monetization:** Google AdSense where applicable
-- **Crawlers:** All major AI crawlers explicitly allowed in robots.txt
-- **Version:** 1.83 (see /_data/site.json)
+- **No comparable national series.** China publishes no single official inbound-medical-tourism series. The figures above are produced by different bodies, for different years, under different definitions, and are not additive.
+- **No national breakdown by source country.** Country-level detail exists only provincially and anecdotally — Mongolia at Inner Mongolia hospitals, Russia at Heilongjiang border hospitals, Central Asia and the Middle East at Lecheng. No national table is published.
+- **No national breakdown by treatment.** Reported categories are Traditional Chinese Medicine, cardiac care, oncology and rehabilitation, but no shares are published, so no treatment can be ranked by inbound volume.
+- **No current outbound figures either.** For Chinese patients travelling abroad, the only figures we could retrieve are dated or company-sourced. Note that most English-language "China medical tourism" reporting is about this outbound flow, not about patients coming to China.
