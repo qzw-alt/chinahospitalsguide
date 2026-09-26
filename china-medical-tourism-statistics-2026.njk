@@ -1,65 +1,123 @@
 ---
 layout: base.njk
 permalink: "china-medical-tourism-statistics/index.html"
-title: "China Medical Tourism Statistics 2026 | Open Hospital & Cost Dataset"
-description: "An open, citable summary of the hospital directory we work from — where coverage sits, which specialties run deepest, and indicative China vs US vs Singapore treatment prices, with a free CSV dataset."
+title: "China Medical Tourism Statistics 2026: What the Published Data Shows"
+description: "Every published figure on inbound medical tourism in China, with the definition behind each number — including where the figures disagree by a factor of forty. Plus treatment prices and a free dataset."
 canonical: "https://chinahospitalsguide.com/china-medical-tourism-statistics/"
-ogTitle: "China Medical Tourism Statistics 2026 | Open Hospital & Cost Dataset"
-ogDescription: "An open directory of Chinese hospitals for international patients: coverage, specialty depth and China vs US vs Singapore treatment prices, with a free CSV dataset for journalists and researchers."
+ogTitle: "China Medical Tourism Statistics 2026: What the Published Data Shows"
+ogDescription: "What China's inbound medical tourism numbers actually count — the report nobody can retrieve, the 'medical tourists' who are mostly domestic, and a forty-fold gap between two estimates."
 lastUpdated: "2026-09-26"
 pageStyle: |
   body { background: #f8f9fa; color: #243044; }
   .st-hero { padding: 150px 20px 64px; background: linear-gradient(135deg, #17345f 0%, #2a5298 100%); color: #fff; text-align: center; }
-  .st-hero h1 { color: #fff; font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.15; max-width: 900px; margin: 0 auto 16px; }
-  .st-hero p { color: rgba(255,255,255,.9); max-width: 780px; margin: 0 auto 20px; font-size: 1.04rem; line-height: 1.7; }
+  .st-hero h1 { color: #fff; font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.15; max-width: 940px; margin: 0 auto 16px; }
+  .st-hero p { color: rgba(255,255,255,.9); max-width: 820px; margin: 0 auto 20px; font-size: 1.04rem; line-height: 1.7; }
   .st-hero .st-meta { display: inline-block; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: 8px 18px; font-size: .86rem; font-weight: 600; }
   .st-shell { max-width: 1040px; margin: 0 auto; padding: 40px 20px 64px; }
   .st-crumb { max-width: 1040px; margin: 0 auto; padding: 24px 20px 0; font-size: .86rem; color: #8893a0; }
   .st-crumb a { color: #2a5298; text-decoration: none; }
-  .st-cite { background: #fff; border-radius: 16px; padding: 26px 30px; border: 1px solid rgba(30,60,114,.1); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin-bottom: 34px; }
-  .st-cite h2 { color: #1e3c72; margin: 0 0 12px; font-size: 1.2rem; }
-  .st-cite .fmt { background: #f4f7fb; border: 1px solid #e5eaf1; border-radius: 8px; padding: 12px 14px; margin: 0 0 10px; font-size: .9rem; line-height: 1.6; color: #3d4a5c; }
-  .st-cite .fmt strong { color: #2a5298; }
   .st-h2 { color: #1e3c72; font-size: 1.5rem; margin: 48px 0 8px; }
   .st-lead { color: #4a5568; line-height: 1.75; margin: 0 0 20px; font-size: 1rem; }
-  .st-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 18px; }
+  .st-h2 a, .st-lead a, .st-f-c a, .st-note a, .st-gap-n a { color: #2a5298; font-weight: 600; text-decoration: none; }
+  .st-h2 a:hover, .st-lead a:hover, .st-note a:hover { text-decoration: underline; }
+
+  /* The finding — the page's thesis, given the weight the tables used to take. */
+  .st-find { background: linear-gradient(135deg, #17345f 0%, #2a5298 100%); color: #fff; border-radius: 18px; padding: 32px 34px; margin: 0 0 34px; }
+  .st-find h2 { color: #fff; margin: 0 0 14px; font-size: 1.25rem; }
+  .st-find p { color: rgba(255,255,255,.92); line-height: 1.8; margin: 0 0 14px; font-size: 1rem; }
+  .st-find p:last-child { margin-bottom: 0; }
+  .st-find strong { color: #fff; }
+
+  /* Figure cards — one published statistic each, with its definition attached. */
+  .st-figs { display: grid; gap: 16px; }
+  .st-f { background: #fff; border-radius: 16px; padding: 24px 26px; border: 1px solid rgba(30,60,114,.09); box-shadow: 0 8px 20px rgba(15,23,42,.05); }
+  .st-f-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+  .st-f-v { color: #1e3c72; font-size: 1.75rem; font-weight: 800; line-height: 1.1; }
+  .st-f-s { color: #556175; font-size: .84rem; font-weight: 600; background: #eef2f8; border-radius: 999px; padding: 3px 11px; }
+  .st-f-m { color: #243044; font-size: 1.02rem; margin: 0 0 10px; line-height: 1.45; }
+  .st-f-c { color: #4a5568; line-height: 1.68; margin: 0 0 8px; font-size: .92rem; }
+  .st-f-ch { color: #3d4a5c; line-height: 1.6; margin: 0 0 8px; font-size: .88rem; }
+  .st-f-src { color: #4a5568; font-size: .84rem; line-height: 1.6; margin: 12px 0 0; padding-top: 12px; border-top: 1px solid #eef2f8; }
+  .st-f-src a { color: #2a5298; font-weight: 600; text-decoration: none; word-break: break-word; }
+  .st-f-note { color: #7a8595; font-size: .82rem; line-height: 1.6; margin: 8px 0 0; font-style: italic; }
+  .st-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; margin-right: 7px; white-space: nowrap; }
+  .st-badge--official { background: #e3f3e8; color: #1c6b36; }
+  .st-badge--reported { background: #fdf0dd; color: #9a5a00; }
+  .st-badge--estimate { background: #eef2f8; color: #556175; }
+
+  /* The forty-fold gap. */
+  .st-vs { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 18px; background: #fff; border-radius: 16px; padding: 26px; border: 1px solid rgba(30,60,114,.09); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin: 20px 0; }
+  .st-vs-col { text-align: center; }
+  .st-vs-n { font-size: 1.6rem; font-weight: 800; color: #1e3c72; line-height: 1.1; }
+  .st-vs-l { color: #66758a; font-size: .82rem; line-height: 1.5; margin-top: 6px; }
+  .st-vs-x { color: #ff6b6b; font-weight: 800; font-size: 1.05rem; white-space: nowrap; }
+
+  /* Gaps in the published record. */
+  .st-gaps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .st-gap-n { background: #fff; border-radius: 14px; padding: 20px 24px; border: 1px solid rgba(30,60,114,.08); }
+  .st-gap-n h3 { color: #1e3c72; margin: 0 0 7px; font-size: 1rem; }
+  .st-gap-n p { color: #4a5568; line-height: 1.7; margin: 0; font-size: .92rem; }
+
+  /* Tables — prices only; three or four narrow columns survive on mobile. */
+  /* Radius lives here, not on the table: `overflow: hidden` on the table would
+     clip a cell that outgrows it. */
+  .table-wrap { border-radius: 12px; }
+  table.st-t { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 8px 20px rgba(15,23,42,.05); font-size: .88rem; }
+  table.st-t th { background: #1e3c72; color: #fff; text-align: left; padding: 12px 14px; font-weight: 600; }
+  table.st-t td { padding: 11px 14px; border-bottom: 1px solid #edf1f7; color: #3d4a5c; vertical-align: top; }
+  table.st-t tr:last-child td { border-bottom: 0; }
+  table.st-t tr:nth-child(even) td { background: #fafbfd; }
+  .st-t a { color: #2a5298; font-weight: 600; text-decoration: none; }
+  .st-t a:hover { text-decoration: underline; }
+  .st-price { font-weight: 700; color: #1e3c72; white-space: nowrap; }
+  .st-pnote { color: #7a8595; font-size: .84rem; white-space: normal; }
+  .st-th-note { display: block; font-weight: 400; font-size: .75rem; opacity: .82; line-height: 1.35; margin-top: 3px; text-transform: none; letter-spacing: 0; }
+  .st-price-note { color: #66758a; font-size: .86rem; line-height: 1.7; margin: 16px 0 0; }
+  .st-price-note a { color: #2a5298; font-weight: 600; text-decoration: none; }
+  .st-price-note a:hover { text-decoration: underline; }
+
+  .st-cite { background: #fff; border-radius: 16px; padding: 26px 30px; border: 1px solid rgba(30,60,114,.1); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin: 34px 0; }
+  .st-cite h2 { color: #1e3c72; margin: 0 0 12px; font-size: 1.2rem; }
+  .st-cite .fmt { background: #f4f7fb; border: 1px solid #e5eaf1; border-radius: 8px; padding: 12px 14px; margin: 0 0 10px; font-size: .9rem; line-height: 1.6; color: #3d4a5c; word-break: break-word; }
+  .st-cite .fmt strong { color: #2a5298; }
+
+  .st-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 18px; }
   .st-fact { background: #fff; border-radius: 14px; padding: 22px; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 6px 18px rgba(15,23,42,.05); }
   .st-fact .n { color: #2a5298; font-size: 1.9rem; font-weight: 800; line-height: 1.1; }
   .st-fact .l { color: #66758a; font-size: .88rem; margin-top: 6px; line-height: 1.5; }
   .st-fact .l a { color: #2a5298; font-weight: 600; text-decoration: none; }
-  .st-fact .l a:hover { text-decoration: underline; }
-  .st-byline { color: rgba(255,255,255,.86); font-size: .88rem; margin-top: 12px; }
-  table.st-t { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 20px rgba(15,23,42,.05); font-size: .88rem; }
-  table.st-t th { background: #1e3c72; color: #fff; text-align: left; padding: 12px 14px; font-weight: 600; }
-  table.st-t td { padding: 11px 14px; border-bottom: 1px solid #edf1f7; color: #3d4a5c; }
-  table.st-t tr:last-child td { border-bottom: 0; }
-  table.st-t tr:nth-child(even) td { background: #fafbfd; }
-  .st-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
-  .st-bar .nm { flex: 0 0 180px; color: #243044; font-size: .92rem; }
-  .st-bar .tr { flex: 1; background: #eef2f8; border-radius: 999px; height: 22px; overflow: hidden; }
-  .st-bar .fl { height: 100%; background: linear-gradient(90deg, #2a5298, #4a7fd4); border-radius: 999px; }
-  .st-bar .vv { flex: 0 0 52px; text-align: right; color: #2a5298; font-weight: 700; font-size: .92rem; }
+
   .st-note { background: #fff; border-radius: 16px; padding: 24px 28px; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin: 24px 0; }
   .st-note h3 { color: #1e3c72; margin: 0 0 8px; font-size: 1.05rem; }
+  .st-note h3:not(:first-child) { margin-top: 22px; }
   .st-note p { color: #4a5568; line-height: 1.7; margin: 0; font-size: .95rem; }
   .st-note ul { margin: 8px 0 0; padding-left: 20px; }
   .st-note li { color: #4a5568; line-height: 1.7; margin-bottom: 7px; font-size: .95rem; }
-  .st-t a { color: #2a5298; font-weight: 600; text-decoration: none; }
-  .st-t a:hover { text-decoration: underline; }
-  .st-price-note { color: #66758a; font-size: .84rem; line-height: 1.65; margin: 14px 0 0; }
-  .st-price-note a { color: #2a5298; text-decoration: none; font-weight: 600; }
+  .st-srcs { list-style: none; margin: 0; padding: 0; }
+  .st-srcs li { color: #4a5568; line-height: 1.65; margin-bottom: 12px; font-size: .9rem; padding-left: 0; }
+
   .st-dl { background: linear-gradient(135deg, #17345f 0%, #2a5298 100%); color: #fff; border-radius: 18px; padding: 30px; text-align: center; margin: 36px 0; }
   .st-dl h3 { color: #fff; margin: 0 0 10px; font-size: 1.2rem; }
-  .st-dl p { color: rgba(255,255,255,.88); margin: 0 auto 20px; max-width: 620px; line-height: 1.7; font-size: .95rem; }
-  .st-dl a { display: inline-block; background: #ff6b6b; color: #fff; padding: 14px 30px; border-radius: 10px; text-decoration: none; font-weight: 700; margin: 0 6px; }
+  .st-dl p { color: rgba(255,255,255,.88); margin: 0 auto 20px; max-width: 640px; line-height: 1.7; font-size: .95rem; }
+  .st-dl a { display: inline-block; background: #ff6b6b; color: #fff; padding: 14px 26px; border-radius: 10px; text-decoration: none; font-weight: 700; margin: 6px; }
   .st-cta { background: #fff; border-radius: 18px; padding: 34px; text-align: center; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 10px 26px rgba(15,23,42,.06); margin-top: 40px; }
   .st-cta h2 { color: #1e3c72; margin: 0 0 12px; }
   .st-cta p { color: #4a5568; max-width: 620px; margin: 0 auto 22px; line-height: 1.7; }
   .st-cta a { display: inline-block; background: #ff6b6b; color: #fff; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 700; }
-  @media (max-width: 720px) { .st-hero { padding: 128px 20px 52px; } .st-bar .nm { flex: 0 0 120px; } }
+  @media (max-width: 720px) {
+    .st-hero { padding: 128px 20px 52px; }
+    .st-vs { grid-template-columns: 1fr; gap: 10px; }
+    .st-find { padding: 26px 22px; }
+  }
+  /* Reclaim enough width that the price tables wrap instead of needing a swipe. */
+  @media (max-width: 768px) {
+    table.st-t { font-size: .82rem; }
+    table.st-t th, table.st-t td { padding: 9px 8px; }
+  }
 ---
 
-<div class="st-crumb"><a href="/">Home</a> › <a href="/resources.html">Resources</a> › China Medical Tourism Statistics 2026</div>
+<div class="st-crumb"><a href="/">Home</a> › <a href="/resources">Resources</a> › China Medical Tourism Statistics 2026</div>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,146 +125,185 @@ pageStyle: |
     {
       "@type": "Dataset",
       "name": "China Medical Tourism Statistics 2026",
-      "description": {{ "An open, citable summary of the hospital directory behind China Hospitals Guide: where coverage sits, which specialties run deepest, and indicative China vs US vs Singapore treatment prices." | dump | safe }},
+      "description": {{ "Published figures on inbound medical tourism in China — for each one, the body that published it and the definition it counts, plus the figures the published record does not contain." | dump | safe }},
       "url": "https://chinahospitalsguide.com/china-medical-tourism-statistics/",
       "datePublished": "2026-09-21",
       "dateModified": {{ lastUpdated | dump | safe }},
       "creator": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
       "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
-      "keywords": ["China hospitals", "medical tourism", "hospital directory", "China healthcare costs", "treatment prices"],
+      "keywords": ["China medical tourism", "medical tourism statistics", "inbound medical tourism China", "China hospital prices", "treatment costs China"],
       "isAccessibleForFree": true,
+      "license": "https://chinahospitalsguide.com/terms.html",
       "distribution": [
+        { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://chinahospitalsguide.com/downloads/china-medical-tourism-statistics-2026.csv" },
         { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://chinahospitalsguide.com/downloads/china-top-hospitals-2026.csv" },
         { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://chinahospitalsguide.com/api/v1/hospitals.json" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": {{ "Where does the hospital directory have the deepest coverage?" | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ "Beijing, Shanghai and Guangzhou together account for more than half of the directory. The strongest specialty bench is oncology, followed by cardiac and neuroscience." | dump | safe }} } },
-        { "@type": "Question", "name": {{ "How much cheaper is treatment in China than in the US or Singapore?" | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ "Indicative international self-pay ranges in China are often a fraction of US and Singapore private care: heart bypass is about $12,000-$18,000 in China versus $100,000-$150,000 in the US and $40,000-$70,000 in Singapore. Final quotes depend on hospital, surgeon and case complexity." | dump | safe }} } },
-        { "@type": "Question", "name": {{ "Are the prices on this page quotes?" | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ "No. They are reference ranges from our published condition and treatment guides, not binding quotes. A written quote is confirmed per case after a hospital reviews your records." | dump | safe }} } },
-        { "@type": "Question", "name": {{ "Can journalists and researchers reuse the dataset?" | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ "Yes. The CSV and JSON are free to use with attribution to China Hospitals Guide. Each hospital row carries its own last-recorded date, so check older rows before relying on them." | dump | safe }} } }
-      ]
+      ],
+      "citation": "China Hospitals Guide (2026). China medical tourism statistics 2026. https://chinahospitalsguide.com/china-medical-tourism-statistics/"
     }
   ]
 }
 </script>
 
-
 <header class="st-hero">
     <h1>China Medical Tourism Statistics 2026</h1>
-    <p>An open, citable summary of the hospital directory we work from — where coverage sits, which specialties run deepest, and indicative treatment prices for international self-pay patients.</p>
-    <span class="st-meta">{{ accessReport.total }} hospitals · {{ accessReport.cityTotal }} cities · {{ accessReport.edition }} edition</span>
-    <div class="st-byline">By the China Hospitals Guide editorial team · Last updated {{ lastUpdated }} · Data edition {{ accessReport.edition }}</div>
+    <p>Every published figure we could find on patients travelling to China for treatment — with the definition behind each number, and the places where the numbers contradict each other.</p>
+    <span class="st-meta">{{ marketStats.figures.length }} published figures · {{ marketStats.gaps.length }} documented gaps · updated {{ lastUpdated }}</span>
 </header>
 
 <main class="st-shell">
 
-    <section class="st-cite">
-        <h2>Cite this page</h2>
-        <p class="fmt"><strong>APA:</strong> China Hospitals Guide. ({{ accessReport.edition }}). <em>China medical tourism statistics {{ accessReport.edition }}</em> ({{ accessReport.total }} hospitals across {{ accessReport.cityTotal }} cities). https://chinahospitalsguide.com/china-medical-tourism-statistics/</p>
-        <p class="fmt"><strong>MLA:</strong> "China Medical Tourism Statistics {{ accessReport.edition }}." <em>China Hospitals Guide</em>, {{ accessReport.edition }}, chinahospitalsguide.com/china-medical-tourism-statistics/. Accessed [date].</p>
-        <p class="fmt"><strong>Plain text:</strong> China Hospitals Guide ({{ accessReport.edition }}). {{ accessReport.total }} hospitals across {{ accessReport.cityTotal }} cities; indicative international-patient treatment prices. https://chinahospitalsguide.com/china-medical-tourism-statistics/</p>
+    <section class="st-find">
+        <h2>The headline numbers describe different things</h2>
+        <p>China's most-quoted inbound figure is <strong>1.28 million international patient visits in 2025, up 73.6%</strong>, attributed to a National Health Commission report. We could not retrieve that report, and no outlet citing it links to the commission's own site.</p>
+        <p>The most-quoted <em>medical tourism</em> figure from China's flagship medical-tourism zone — <strong>860,000 visits to Boao Lecheng in 2025</strong> — counts mostly domestic patients getting treated at home rather than abroad. The zone's own overseas-patient figure for the same year was about <strong>9,300</strong>.</p>
+        <p>And an estimate from within the industry put patients who actually travelled to China for care at <strong>under 10,000</strong> in 2025 — roughly one fortieth of the attributed national total.</p>
+        <p>We do not publish a market-size estimate of our own; we have no defensible way to produce one. What follows is every published figure we could find, what each one counts, and where they disagree — so that anyone citing a China medical-tourism number can see which number they are citing.</p>
     </section>
 
-    <h2 class="st-h2">Key figures</h2>
-    <p class="st-lead">Every count below comes from our own working directory, so the page and the downloadable dataset always agree. We publish what we can verify, and nothing we cannot.</p>
+    <h2 class="st-h2" id="figures">The published figures</h2>
+    <p class="st-lead">Three kinds of evidence appear below and they are not interchangeable: figures a government body publishes and we can retrieve, figures widely attributed to a named body that we could <em>not</em> retrieve, and estimates made by named people in the industry. Each card says which it is. The "what it counts" line matters more than the number.</p>
 
-    <div class="st-facts">
-        <div class="st-fact"><div class="n">{{ accessReport.total }}</div><div class="l"><a href="/hospital-access-report-2026/">Hospitals in the directory</a></div></div>
-        <div class="st-fact"><div class="n">{{ accessReport.cityTotal }}</div><div class="l"><a href="/hospital-access-report-2026/#data">Cities covered</a></div></div>
-        <div class="st-fact"><div class="n">{{ accessReport.coverage.grade3a }}</div><div class="l"><a href="/hospital-access-report-2026/">Grade 3A hospitals</a></div></div>
-        <div class="st-fact"><div class="n">{{ accessReport.coverage.international }}</div><div class="l"><a href="/hospital-access-report-2026/">With international departments</a></div></div>
-        <div class="st-fact"><div class="n">{{ accessReport.conditionCount }}</div><div class="l"><a href="/conditions/">Condition guides</a></div></div>
-        <div class="st-fact"><div class="n">{{ procedures.length }}</div><div class="l"><a href="/procedures.html">Treatment guides</a></div></div>
+    <div class="st-figs">
+        {% for f in marketStats.figures %}
+        <article class="st-f">
+            <div class="st-f-h">
+                <span class="st-f-v">{{ f.value }}</span>
+                <span class="st-f-s">{{ f.scope }}</span>
+            </div>
+            <h3 class="st-f-m">{{ f.metric }}</h3>
+            <p class="st-f-c"><strong>What it counts:</strong> {{ f.counts }}</p>
+            <p class="st-f-ch">{% if f.change %}{{ f.change }} · {% endif %}Year: {{ f.year }}</p>
+            <p class="st-f-src">
+                <span class="st-badge st-badge--{{ f.tier }}">{% if f.tier == 'official' %}Official{% elif f.tier == 'reported' %}Attributed{% else %}Estimate{% endif %}</span>
+                <a href="{{ f.sourceUrl }}" target="_blank" rel="noopener">{{ f.source }}</a>{% if f.sourceDate %}, {{ f.sourceDate }}{% endif %}
+            </p>
+            {% if f.sourceNote %}<p class="st-f-note">{{ f.sourceNote }}</p>{% endif %}
+        </article>
+        {% endfor %}
     </div>
+
+    <h2 class="st-h2" id="gap-figures">The gap between the two national estimates</h2>
+    <p class="st-lead">Both of these are put forward as the number of patients who came to China for treatment in 2025. Neither is a statistic we produced; both are reported. Read together they are the clearest evidence that this market is not yet measured in a way anyone can compare.</p>
+    <div class="st-vs">
+        <div class="st-vs-col">
+            <div class="st-vs-n">{{ marketStats.contradiction.high.value }}</div>
+            <div class="st-vs-l">{{ marketStats.contradiction.high.label }}</div>
+        </div>
+        <div class="st-vs-x">{{ marketStats.contradiction.ratioShort }}</div>
+        <div class="st-vs-col">
+            <div class="st-vs-n">{{ marketStats.contradiction.low.value }}</div>
+            <div class="st-vs-l">{{ marketStats.contradiction.low.label }}</div>
+        </div>
+    </div>
+
+    <section class="st-cite">
+        <h2>Cite this page</h2>
+        <p class="fmt"><strong>APA:</strong> China Hospitals Guide. ({{ marketStats.edition }}). <em>China medical tourism statistics {{ marketStats.edition }}: what the published data shows</em>. https://chinahospitalsguide.com/china-medical-tourism-statistics/</p>
+        <p class="fmt"><strong>MLA:</strong> "China Medical Tourism Statistics {{ marketStats.edition }}: What the Published Data Shows." <em>China Hospitals Guide</em>, {{ marketStats.edition }}, chinahospitalsguide.com/china-medical-tourism-statistics/. Accessed [date].</p>
+        <p class="fmt"><strong>If you are citing a specific figure:</strong> please cite the original source named on its card, not this page. We are a map of the published data, not its author.</p>
+    </section>
+
+    <h2 class="st-h2" id="gaps">What the published record does not contain</h2>
+    <p class="st-lead">These are the gaps we hit while assembling the cards above. They are as much a finding as the figures are — the absence is why the numbers do not reconcile.</p>
+    <ul class="st-gaps">
+        {% for g in marketStats.gaps %}
+        <li class="st-gap-n">
+            <h3>{{ g.label }}</h3>
+            <p>{{ g.detail }}</p>
+        </li>
+        {% endfor %}
+    </ul>
+
+    <h2 class="st-h2" id="prices">What treatment costs in China</h2>
+    <p class="st-lead">Reference ranges for international self-pay patients, taken from the condition guides we publish. Every row links to the guide it came from, so you can check the range in its full clinical context. These are starting points, not quotes.</p>
+    <div class="table-wrap">
+        <table class="st-t">
+            <thead>
+                <tr><th>Procedure</th><th>China range (USD)</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+            {% for r in treatmentPrices %}
+                <tr>
+                    <td><a href="{{ r.href }}">{{ r.procedure }}</a></td>
+                    <td class="st-price">{{ r.price }}</td>
+                    <td class="st-pnote">{{ r.note }}</td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p class="st-price-note">Indicative 2026 ranges for international self-pay patients; professional fees, travel, accommodation and complications are not included. See <a href="/procedures.html">all procedure prices</a> or the <a href="/conditions/">condition guides</a> for the full breakdown behind any row.</p>
+
+    <h2 class="st-h2" id="compare">China vs Singapore, on published benchmarks</h2>
+    <p class="st-lead">The prices above are ours. This table puts ours next to a government's own bill statistics: Singapore's Ministry of Health publishes the median total bill actually charged for each surgical procedure, which is the closest thing in the region to a published self-pay benchmark. Two procedures survive the comparison — and the two that do not are explained underneath, because the reason they fail is the same reason the market figures on this page disagree.</p>
+    <div class="table-wrap">
+        <table class="st-t">
+            <thead>
+                <tr><th>Procedure</th><th>China<br><span class="st-th-note">our published range</span></th><th>Singapore<br><span class="st-th-note">median total bill, private hospitals</span></th></tr>
+            </thead>
+            <tbody>
+            {% for row in benchmarks.rows %}
+                <tr>
+                    <td><a href="{{ row.china.href }}">{{ row.treatment }}</a></td>
+                    <td class="st-price">{{ row.china.price }}</td>
+                    <td class="st-price">{{ row.singapore }}<div class="st-pnote">{{ row.singaporeRange }} · MOH code {{ row.code }} · <a href="{{ row.url }}" target="_blank" rel="noopener">source</a></div></td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p class="st-price-note">{{ benchmarks.currencyNote }}</p>
 
     <div class="st-note">
-        <h3>Why these figures matter</h3>
+        <h3>Why there is no US column</h3>
+        <p>{{ benchmarks.usNote }}</p>
+        <h3>Why the other procedures are missing</h3>
         <ul>
-            <li><strong>Coverage is concentrated for a reason.</strong> Beijing, Shanghai and Guangzhou hold most of the directory because they also hold the largest international departments and the shortest practical flight-and-recovery paths. Patients needing a niche specialty should expect to travel outside the big three.</li>
-            <li><strong>Specialty depth predicts real access.</strong> Oncology is the deepest bench because it is the most common reason international patients contact us; cardiac and neuroscience follow. Deeper coverage means a patient has genuine alternatives, not one name.</li>
-            <li><strong>Price gaps are the decision variable.</strong> The China-vs-US-vs-Singapore table below shows why patients travel, but price is only useful when it is attached to a verified hospital and a defined procedure — which is why every figure links back to the source guide.</li>
-            <li><strong>Recency is part of the data.</strong> Each hospital row in the CSV carries its own last-recorded date. A directory assembled over months is not uniformly fresh; older rows are leads to check, not settled answers.</li>
+        {% for o in benchmarks.omitted %}
+            <li><strong>{{ o.treatment }}.</strong> {{ o.why }}</li>
+        {% endfor %}
         </ul>
+        <h3>Where the China figures come from</h3>
+        <p>Each is the range published in the linked <a href="/conditions/">condition guide</a>, which also documents what the price includes. See the country pages for <a href="/us.html">US patients</a> and <a href="/sg.html">Singapore patients</a>.</p>
     </div>
 
-    <h2 class="st-h2" id="geography">Where the hospitals sit</h2>
-    <p class="st-lead">Coverage is concentrated in the three cities international patients know best — Beijing, Shanghai and Guangzhou — with the rest spread across the country. The <a href="/hospital-access-report-2026/#data">full city-level table</a> is in the access report.</p>
-
-    {% for c in accessReport.cities %}
-      {% if loop.index <= 8 %}
-      <div class="st-bar">
-          <div class="nm">{{ c.city }}</div>
-          <div class="tr"><div class="fl" style="width: {{ (c.count / accessReport.cities[0].count * 100) | round }}%"></div></div>
-          <div class="vv">{{ c.count }}</div>
-      </div>
-      {% endif %}
-    {% endfor %}
-
-    <h2 class="st-h2" id="specialties">Which specialties run deepest</h2>
-    <p class="st-lead">How many hospitals in the directory list each specialty group. Oncology is the deepest bench, which matches what we see in practice — it is the most common reason international patients contact us. Compare costs and hospitals for the deepest groups on our <a href="/conditions/">condition guides</a> or <a href="/procedures.html">procedure pages</a>.</p>
-
-    <table class="st-t">
-        <tr><th>Specialty</th><th>Hospitals</th><th>Share of directory</th></tr>
-        {% for c in accessReport.clusters %}
-        <tr><td>{{ c.label }}</td><td>{{ c.count }}</td><td>{{ c.pct | round }}%</td></tr>
-        {% endfor %}
-    </table>
-
-    <h2 class="st-h2" id="prices">Indicative treatment prices: China vs US vs Singapore</h2>
-    <p class="st-lead">Reference ranges for international self-pay patients, drawn from our published condition guides and country comparison pages. The China column is the figure we carry in the relevant condition guide; the US and Singapore columns are indicative private self-pay ranges for the same treatment. These are starting points, not quotes.</p>
-
-    <table class="st-t">
-        <thead>
-            <tr><th>Treatment</th><th>China</th><th>United States</th><th>Singapore</th></tr>
-        </thead>
-        <tbody>
-        {% for row in costComparison %}
-            <tr>
-                <td><a href="{{ row.href }}">{{ row.treatment }}</a></td>
-                <td>{{ row.china }}</td>
-                <td>{{ row.us }}</td>
-                <td>{{ row.singapore }}</td>
-            </tr>
-        {% endfor %}
-        </tbody>
-    </table>
-    <p class="st-price-note">Indicative 2026 ranges for international self-pay patients; travel, accommodation and complications are not included. See the full country comparisons for <a href="/us.html">US patients</a> and <a href="/sg.html">Singapore patients</a>, or <a href="/procedures.html">all procedure prices</a>.</p>
+    <h2 class="st-h2" id="our-directory">Our own data</h2>
+    <p class="st-lead">We are a directory of {{ accessReport.total }} hospitals across {{ accessReport.cityTotal }} cities, and the ranges above come from that work. Composition of the directory — which cities, which specialties, how it was assembled and what we deliberately leave out — is documented separately so it is not confused with market data.</p>
+    <div class="st-facts">
+        <div class="st-fact"><div class="n">{{ accessReport.total }}</div><div class="l"><a href="/hospital-access-report-2026/">Hospitals recorded</a></div></div>
+        <div class="st-fact"><div class="n">{{ accessReport.cityTotal }}</div><div class="l"><a href="/hospital-access-report-2026/#data">Cities covered</a></div></div>
+        <div class="st-fact"><div class="n">{{ accessReport.conditionCount }}</div><div class="l"><a href="/conditions/">Condition guides</a></div></div>
+    </div>
+    <p class="st-price-note">Directory composition, row-level methodology and the full row-level dataset live in the <a href="/hospital-access-report-2026/">Hospital Access Report 2026</a>. Nothing on that page is a measurement of the market.</p>
 
     <h2 class="st-h2" id="methods">Methodology and sources</h2>
     <div class="st-note">
-        <h3>Hospital counts</h3>
-        <p>Computed from our working directory, assembled from each hospital's own website, China's published Grade 3A hospital lists and published national specialty rankings. Each row carries its own last-recorded date.</p>
-        <h3>Price ranges</h3>
-        <p>China figures are the ranges published in our condition and procedure guides. US and Singapore figures are indicative private self-pay ranges from our country comparison pages, in turn drawn from published 2026 cost comparisons. A plus sign means the source range is open-ended.</p>
+        <h3>How figures get onto this page</h3>
+        <p>Every card names the body that published the figure and links to where we read it. We add a figure only if we can point a reader at a source for it. Where we could not retrieve the underlying report we say so on the card and label the figure "attributed" rather than confirmed — a figure repeated by twenty outlets is still one attribution, not twenty confirmations.</p>
         <h3>What we deliberately leave out</h3>
-        <p>We publish no accreditation claims: a hospital's JCI status can only be stated after row-by-row verification against the accreditor's own register. We also do not publish clinical outcomes or surgeon-level data because we have no defensible source for them in China.</p>
+        <p>We publish no market-size estimate of our own, because we have no defensible method for producing one. We publish no accreditation claims: a hospital's JCI status can only be stated after row-by-row verification against the accreditor's own register. We publish no clinical outcomes or surgeon-level data, because we have no defensible source for them in China.</p>
+        <h3>Price ranges</h3>
+        <p>China figures are the ranges published in our own condition and procedure guides, and every row links to its guide. The Singapore figures in the benchmark table are medians of actual transacted bills published by Singapore's Ministry of Health, shown in the currency MOH publishes them in and linked row by row. We do not convert currencies. We publish no US column, because no comparable published self-pay benchmark exists for the United States.</p>
         <h3>Corrections</h3>
-        <p>If a hospital's details have changed, or a row is wrong, write to <a href="mailto:contact@chinahospitalsguide.com">contact@chinahospitalsguide.com</a> and we will correct and re-date it. We would rather publish a correction than carry a stale claim.</p>
+        <p>If a figure is wrong, or a source has moved, or you know of a published figure we have missed, write to <a href="mailto:contact@chinahospitalsguide.com">contact@chinahospitalsguide.com</a>. We would rather publish a correction than carry a stale claim.</p>
     </div>
 
     <section class="st-dl">
-        <h3>Download the dataset</h3>
-        <p>The full directory as a spreadsheet-ready CSV, plus the machine-readable JSON the site renders from. Free to use with attribution.</p>
-        <a href="/downloads/china-top-hospitals-2026.csv" download>Download CSV</a>
-        <a href="/api/v1/hospitals.json">View JSON</a>
+        <h3>Download the datasets</h3>
+        <p>Both are free to use with attribution. The statistics file carries a source column and a "what it counts" column for every figure, so the numbers stay checkable once they leave this page.</p>
+        <a href="/downloads/china-medical-tourism-statistics-2026.csv" download>Statistics CSV</a>
+        <a href="/downloads/china-top-hospitals-2026.csv" download>Hospital directory CSV</a>
+        <a href="/api/v1/hospitals.json">Hospital JSON</a>
     </section>
-
-    <h2 class="st-h2" id="faq">Frequently asked questions</h2>
-    <div class="st-note"><h3>Where does the hospital directory have the deepest coverage?</h3><p>Beijing, Shanghai and Guangzhou together account for more than half of the directory. The strongest specialty bench is oncology, followed by cardiac and neuroscience.</p></div>
-    <div class="st-note"><h3>How much cheaper is treatment in China than in the US or Singapore?</h3><p>Indicative international self-pay ranges in China are often a fraction of US and Singapore private care: heart bypass is about $12,000–$18,000 in China versus $100,000–$150,000 in the US and $40,000–$70,000 in Singapore. Final quotes depend on hospital, surgeon and case complexity.</p></div>
-    <div class="st-note"><h3>Are the prices on this page quotes?</h3><p>No. They are reference ranges from our published condition and treatment guides, not binding quotes. A written quote is confirmed per case after a hospital reviews your records.</p></div>
-    <div class="st-note"><h3>Can journalists and researchers reuse the dataset?</h3><p>Yes. The CSV and JSON are free to use with attribution to China Hospitals Guide. Each hospital row carries its own last-recorded date, so check older rows before relying on them.</p></div>
 
     <h2 class="st-h2" id="related">Related resources</h2>
     <div class="st-note">
         <ul>
+            <li><a href="/hospital-access-report-2026/">China Hospital Access Report 2026</a> — the full row-level methodology behind our own directory.</li>
             <li><a href="/medical-tourism-guide.html">Medical Tourism in China: Complete Patient Guide</a> — the step-by-step journey from hospital choice to visa, payment and recovery.</li>
-            <li><a href="/hospital-access-report-2026/">China Hospital Access Report 2026</a> — the full row-level methodology behind the directory.</li>
-            <li><a href="/conditions/">Condition guides</a> — diagnosis, treatment options, hospitals and costs by diagnosis.</li>
             <li><a href="/procedures.html">Procedure prices</a> — quick reference for named procedures across specialties.</li>
+            <li><a href="/conditions/">Condition guides</a> — diagnosis, treatment options, hospitals and costs by diagnosis.</li>
             <li><a href="/us.html">US vs China</a> and <a href="/sg.html">Singapore vs China</a> — country-level price and travel comparisons.</li>
         </ul>
     </div>
