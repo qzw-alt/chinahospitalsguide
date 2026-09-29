@@ -33,11 +33,12 @@ const blogGroups = {
   orthopedic: [
     'knee-replacement-surgery-china-2026', 'knee-replacement-cost-china', 'hip-replacement-cost-china',
     'spine-surgery-cost-china', 'orthopedic-surgery-china-2026', 'rotator-cuff-surgery-china-2026',
-    'neurosurgery-cost-china', 'china-orthopedic-hospital-rankings-2026', 'fuzhou-orthopedic-hospital-rankings-2026',
+    'china-orthopedic-hospital-rankings-2026', 'fuzhou-orthopedic-hospital-rankings-2026',
     '3d-printed-implants-china', '2026-08-13-chinese-3d-printed-pelvic-implant-lahore-pakistan',
   ],
   neuro: [
     'deep-brain-stimulation-china-2026', 'epilepsy-treatment-china', 'neurosurgery-brain-tumor-china-2026',
+    'neurosurgery-cost-china',
     '2026-08-11-china-brain-computer-interface-vein-implant-stairmed',
   ],
   cosmetic: [
@@ -51,8 +52,8 @@ const blogGroups = {
     'cataract-surgery-china', 'lasik-eye-surgery-china-2026', 'lasik-smile-surgery-china', 'ophthalmology-china-volume-expertise',
   ],
   fertility: [
-    'ivf-cost-china-2026', 'ivf-fertility-treatment-china-2026', 'ivf-fertility-treatment-china',
-    'ivf-china-2026-complete-guide', 'giving-birth-china-american-parents', 'endometriosis-surgery-china-2026',
+    'ivf-cost-china-2026', 'ivf-fertility-treatment-china-2026',
+    'giving-birth-china-american-parents', 'endometriosis-surgery-china-2026',
   ],
   'stem-cell': [
     'stem-cell-therapy-china-2026', 'stem-cell-therapy-china-cost-2026', 'stem-cell-therapy-china-access',
@@ -94,9 +95,6 @@ const blogGroups = {
     'why-international-patients-choose-china-medical-treatment-2026',
     'china-hospital-rankings-2026', 'medical-device-certification-singapore-vs-china-2026',
   ],
-  stories: [
-    'patient-story-ahmed-liver-transplant', 'patient-story-david-lung-cancer', 'patient-story-margaret-cataract',
-  ],
   transplant: [
     'organ-transplant-china-cost-access', 'kidney-dialysis-china',
   ],
@@ -131,7 +129,6 @@ const blogToTreatments = {
   'rotator-cuff-surgery-china-2026': 'orthopedics.html',
   'ivf-cost-china-2026': 'ivf.html',
   'ivf-fertility-treatment-china-2026': 'ivf.html',
-  'ivf-fertility-treatment-china': 'ivf.html',
   'cardiac-bypass-surgery-china-2026': 'heart-failure.html',
   'heart-surgery-cost-china': 'heart-failure.html',
   'best-cardiac-surgery-hospitals-china-2026': 'heart-failure.html',
@@ -221,6 +218,7 @@ const blogToConditions = {
   'deep-brain-stimulation-china-2026': 'parkinsons-disease',
   'epilepsy-treatment-china': 'epilepsy',
   'neurosurgery-brain-tumor-china-2026': 'brain-tumor',
+  'neurosurgery-cost-china': 'brain-tumor',
   // Cardiac
   'cardiac-bypass-surgery-china-2026': 'coronary-artery-disease',
   'heart-surgery-cost-china': 'coronary-artery-disease',
@@ -242,8 +240,6 @@ const blogToConditions = {
   // Fertility
   'ivf-cost-china-2026': 'ivf',
   'ivf-fertility-treatment-china-2026': 'ivf',
-  'ivf-fertility-treatment-china': 'ivf',
-  'ivf-china-2026-complete-guide': 'ivf',
   'giving-birth-china-american-parents': 'ivf',
   'endometriosis-surgery-china-2026': 'ivf',
   // Dental

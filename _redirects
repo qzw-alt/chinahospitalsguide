@@ -7,6 +7,14 @@
 # "费用"簇，和 LASIK 那次是同一类情况，不要互相重定向。前者 90 天有 128 曝光 / 1 点击，
 # 而 ivf-cost 页面零曝光 —— 重定向它等于把已有的曝光白送。旧版（无 2026）才是真幽灵页。
 /blog/ivf-fertility-treatment-china.html /blog/ivf-fertility-treatment-china-2026.html 301
+# 2026-09-29: ivf-china-2026-complete-guide 与上者是同一"治疗"关键词簇，页面近乎零曝光，
+# 内容（Legal Requirements / Insurance 2026）已并入 canonical 后删源。三个 patient-story 页
+# 是初始导入的模板化疗效叙事（无署名、无同意声明，同批 4 篇已于 2026-08-14 删除），删源后
+# 跳向对应病种页；刻意不把疗效内容上移。
+/blog/ivf-china-2026-complete-guide.html /blog/ivf-fertility-treatment-china-2026.html 301
+/blog/patient-story-margaret-cataract.html /conditions/cataract/ 301
+/blog/patient-story-david-lung-cancer.html /conditions/lung-cancer/ 301
+/blog/patient-story-ahmed-liver-transplant.html /conditions/liver-cancer/ 301
 /blog/dental-tourism-china-guide.html /blog/dental-tourism-china-2026.html 301
 /blog/plastic-surgery-china.html /blog/plastic-surgery-china-guide-2026.html 301
 # LASIK page is the primary page for general LASIK queries (22K+ impressions).
@@ -145,16 +153,16 @@
 /blog-articles/heart-surgery-cost-china.html /blog/heart-surgery-cost-china.html 301
 /blog-articles/hip-replacement-cost-china.html /blog/hip-replacement-cost-china.html 301
 /blog-articles/how-to-choose-hospital-china-guide.html /blog/how-to-choose-hospital-china-guide.html 301
-/blog-articles/ivf-fertility-treatment-china.html /blog/ivf-fertility-treatment-china.html 301
+/blog-articles/ivf-fertility-treatment-china.html /blog/ivf-fertility-treatment-china-2026.html 301
 /blog-articles/ivf-fertility-treatment-china-2026.html /blog/ivf-fertility-treatment-china-2026.html 301
 /blog-articles/kidney-dialysis-china.html /blog/kidney-dialysis-china.html 301
 /blog-articles/knee-replacement-cost-china.html /blog/knee-replacement-surgery-china-2026.html 301
 /blog-articles/lasik-eye-surgery-china-2026.html /blog/lasik-eye-surgery-china-2026.html 301
 /blog-articles/liver-treatment-china.html /blog/liver-treatment-china.html 301
 /blog-articles/neurosurgery-cost-china.html /blog/neurosurgery-cost-china.html 301
-/blog-articles/patient-story-ahmed-liver-transplant.html /blog/patient-story-ahmed-liver-transplant.html 301
-/blog-articles/patient-story-david-lung-cancer.html /blog/patient-story-david-lung-cancer.html 301
-/blog-articles/patient-story-margaret-cataract.html /blog/patient-story-margaret-cataract.html 301
+/blog-articles/patient-story-ahmed-liver-transplant.html /conditions/liver-cancer/ 301
+/blog-articles/patient-story-david-lung-cancer.html /conditions/lung-cancer/ 301
+/blog-articles/patient-story-margaret-cataract.html /conditions/cataract/ 301
 /blog-articles/plastic-surgery-china.html /blog/plastic-surgery-china-guide-2026.html 301
 /blog-articles/plastic-surgery-china-guide-2026.html /blog/plastic-surgery-china-guide-2026.html 301
 /blog-articles/proton-therapy-china-2026.html /blog/proton-therapy-china-2026.html 301
