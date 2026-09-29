@@ -157,7 +157,7 @@
       "id": "heart-failure-devices",
       "name": "Heart Failure Devices (CRT / ICD / LVAD)",
       "category": "cardiology",
-      "description": "Device and mechanical-support therapy for advanced heart failure — cardiac resynchronization (CRT-D), defibrillators (ICD), contractility modulation (CCM) and left ventricular assist devices (LVAD). Priced per device.",
+      "description": "Device and mechanical-support therapy for advanced heart failure — cardiac resynchronization (CRT-D), conduction system pacing (His bundle / left bundle branch), defibrillators (ICD), contractility modulation (CCM) and left ventricular assist devices (LVAD). Priced per device.",
       "recovery_time": "CRT/ICD: 2-4 day stay. LVAD: 2-4 weeks inpatient.",
       "overall_price_range_usd": {
         "low": 13750,
