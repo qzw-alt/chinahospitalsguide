@@ -167,7 +167,7 @@ Send your echocardiogram report and recent imaging. We'll tell you which of the 
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new?source=heart-valve)
+- 🌐 [Start Free Case Review](/contact?source=heart-valve)
 
 ---
 

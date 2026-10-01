@@ -10,7 +10,7 @@ China Hospitals Guide (chinahospitalsguide.com) publishes research-based guides 
 
 ### Conditions (21) — disease pages with cost ranges, top hospitals & FAQ
 
-- [Coronary Artery Disease (CABG)](https://chinahospitalsguide.com/conditions/coronary-artery-disease/): $12,000–$18,000
+- [Coronary Artery Disease (CABG)](https://chinahospitalsguide.com/conditions/coronary-artery-disease/): $18,000–$45,000
 - [Heart Valve Disease](https://chinahospitalsguide.com/conditions/heart-valve-disease/): $10,000–$15,000
 - [Lung Cancer](https://chinahospitalsguide.com/conditions/lung-cancer/): $8,000–$20,000
 - [Breast Cancer](https://chinahospitalsguide.com/conditions/breast-cancer/): $8,000–$20,000
@@ -28,7 +28,7 @@ China Hospitals Guide (chinahospitalsguide.com) publishes research-based guides 
 - [Cataract Surgery](https://chinahospitalsguide.com/conditions/cataract/): $800–$1,500 per eye
 - [Dental Implants](https://chinahospitalsguide.com/conditions/dental-implants/): $620–$1,700
 - [CAR-T Cell Therapy](https://chinahospitalsguide.com/conditions/car-t-therapy/): $89,000–$170,000
-- [Advanced Heart Failure](https://chinahospitalsguide.com/conditions/heart-failure/): $12,000–$18,000
+- [Advanced Heart Failure](https://chinahospitalsguide.com/conditions/heart-failure/): $18,000–$45,000
 - [Cervical Cancer](https://chinahospitalsguide.com/conditions/cervical-cancer/): $1,200–$2,200
 - [Stroke Rehabilitation](https://chinahospitalsguide.com/conditions/stroke-rehab/): $10,000–$20,000
 
@@ -81,7 +81,7 @@ China Hospitals Guide (chinahospitalsguide.com) publishes research-based guides 
 
 - [Knee Replacement Cost](https://chinahospitalsguide.com/blog/knee-replacement-cost-china.html): $8,000–$12,000 in China — vs $35,000–$50,000 in the US.
 - [Hip Replacement Cost](https://chinahospitalsguide.com/blog/hip-replacement-cost-china.html): $8,000–$12,000 in China — vs $40,000+ in the US.
-- [Heart Surgery Cost](https://chinahospitalsguide.com/blog/heart-surgery-cost-china.html): $12,000–$18,000 in China — vs $100,000+ in the US.
+- [Heart Surgery Cost](https://chinahospitalsguide.com/blog/heart-surgery-cost-china.html): $18,000–$45,000 in China — vs $100,000+ in the US.
 - [Spine Surgery Cost](https://chinahospitalsguide.com/blog/spine-surgery-cost-china.html): $10,000–$18,000 in China.
 - [Full Cost Comparison](https://chinahospitalsguide.com/cost-comparison.html): across all major procedures.
 
@@ -89,7 +89,7 @@ China Hospitals Guide (chinahospitalsguide.com) publishes research-based guides 
 
 - [How It Works](https://chinahospitalsguide.com/how-it-works.html): 3-step process — submit case, choose support level, arrive with appointments ready.
 - [Pricing](https://chinahospitalsguide.com/pricing.html): free case review; Hospital Acceptance Check ($199) — we contact two hospitals and deliver both written answers in English; MDT Review ($499), a multidisciplinary panel of hospital specialists; Full Journey Management ($649). Paid via PayPal with published refund terms.
-- [Start Free Case Review](https://chinahospitalsguide.com/contact-new.html): no-commitment consultation.
+- [Start Free Case Review](https://chinahospitalsguide.com/contact.html): no-commitment consultation.
 
 ## Patient Resources
 
@@ -109,7 +109,7 @@ China Hospitals Guide (chinahospitalsguide.com) publishes research-based guides 
 
 - [About Us](https://chinahospitalsguide.com/about.html): independent, no hospital affiliations, no hospital commission.
 - [Contact](https://chinahospitalsguide.com/contact.html): WhatsApp, Telegram, email, and phone support.
-- [Free Case Review](https://chinahospitalsguide.com/contact-new.html): tell us your case — we respond within 24 hours.
+- [Free Case Review](https://chinahospitalsguide.com/contact.html): tell us your case — we respond within 24 hours.
 
 ## Published Figures on Inbound Medical Tourism in China
 

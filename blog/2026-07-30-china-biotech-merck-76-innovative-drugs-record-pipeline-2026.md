@@ -252,7 +252,7 @@ China Hospitals Guide provides independent coordination for international patien
 - Coordinate pathology/biomarker review using your existing biopsy slides
 - Provide discharge summaries in English for your home oncologist to follow
 
-**[Start a free case review](/contact-new.html)** — no commitment, no fee.
+**[Start a free case review](/contact.html)** — no commitment, no fee.
 
 ## Related Reading
 

@@ -58,7 +58,7 @@ schema: |
           "name": "How much do these devices and procedures cost in China?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Reference prices: CRT-D about $20,600, single-chamber ICD about $13,750, dual-chamber ICD about $16,400, CCM about $27,500 and LVAD about $123,600. CABG runs $12,000-$18,000 and valve replacement $10,000-$15,000. Final quotes depend on the device and clinical complexity."
+            "text": "Reference prices: CRT-D about $20,600, single-chamber ICD about $13,750, dual-chamber ICD about $16,400, CCM about $27,500 and LVAD about $123,600. CABG runs $18,000–$45,000 and valve replacement $10,000-$15,000. Final quotes depend on the device and clinical complexity."
           }
         },
         {
@@ -137,7 +137,7 @@ Reference prices, converted at roughly 7.2 CNY per US dollar. These are estimate
 | ICD — dual chamber | ≈ $16,400 | sudden-death protection |
 | CRT-D (resynchronization + defibrillator) | ≈ $20,600 | for LBBB / widened QRS |
 | CCM (contractility modulation) | ≈ $27,500 | when devices and surgery fall short |
-| Coronary bypass (CABG) | $12,000–$18,000 | for ischemic heart failure |
+| Coronary bypass (CABG) | $18,000–$45,000 | for ischemic heart failure |
 | Valve repair / replacement (TAVR/TEER) | $10,000–$15,000 | for valvular heart failure |
 | LVAD | ≈ $123,600 | bridge to transplant or destination |
 | Heart transplant | case-specific | quoted after MDT review |
@@ -199,7 +199,7 @@ This pathway is for patients with an EF of 35% or lower who still have symptoms 
 An **ICD** protects against sudden cardiac death. **CRT** re-coordinates a poorly synchronized heartbeat and is often combined with an ICD (CRT-D). **CCM** strengthens the heart's contraction. An **LVAD** is an implanted pump that supports the heart when the others are no longer enough, usually as a bridge to transplant or as long-term destination therapy.
 
 ### How much do these devices and procedures cost in China?
-Reference prices: CRT-D about $20,600, single-chamber ICD about $13,750, dual-chamber ICD about $16,400, CCM about $27,500 and LVAD about $123,600. CABG runs $12,000–$18,000 and valve replacement $10,000–$15,000. Final quotes depend on the device and your clinical complexity.
+Reference prices: CRT-D about $20,600, single-chamber ICD about $13,750, dual-chamber ICD about $16,400, CCM about $27,500 and LVAD about $123,600. CABG runs $18,000–$45,000 and valve replacement $10,000–$15,000. Final quotes depend on the device and your clinical complexity.
 
 ### Which hospital is best for advanced heart failure in China?
 Foshan Fosun Chancheng is a Grade 3A hospital with a dedicated international medical center and multilingual, halal-friendly care, a strong choice for Southeast Asian patients. Fu Wai (Beijing) is China's number-one cardiology center, and Anzhen (Beijing), Zhongshan (Shanghai), Guangdong Provincial People's Hospital (Guangzhou) and Xijing (Xi'an) lead in device therapy and transplant.
@@ -217,7 +217,7 @@ Tell us your diagnosis, ejection fraction and recent test results. We'll match y
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html?source=heart-failure)
+- 🌐 [Start Free Case Review](/contact.html?source=heart-failure)
 
 ---
 

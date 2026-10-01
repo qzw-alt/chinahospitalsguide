@@ -165,7 +165,7 @@ Send your pathology report, receptor status and recent imaging. We'll tell you w
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new?source=breast-cancer)
+- 🌐 [Start Free Case Review](/contact?source=breast-cancer)
 
 ---
 

@@ -98,7 +98,7 @@
         }
 
         // Contact / Start Here CTA (any link to contact page)
-        if (href && (href.indexOf('contact.html') !== -1 || href.indexOf('contact-new') !== -1
+        if (href && (href.indexOf('contact.html') !== -1 || href.indexOf('contact') !== -1
             || href.indexOf('/contact') !== -1)) {
             gtag('event', 'cta_click', {
                 'event_category': 'conversion',
@@ -258,7 +258,7 @@
             }).observe(popup, { attributes: true, attributeFilter: ['style'] });
         }
 
-        // 点 CTA 会同时触发上面的全局 cta_click（href 含 contact-new），
+        // 点 CTA 会同时触发上面的全局 cta_click（href 含 contact），
         // 两个事件各有用途，分析时按事件名区分即可。
         popup.addEventListener('click', function(e) {
             var t = e.target && e.target.closest ? e.target.closest('a') : null;

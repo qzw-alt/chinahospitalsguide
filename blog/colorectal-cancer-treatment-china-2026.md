@@ -223,7 +223,7 @@ Send your pathology report, staging scans and molecular results. We'll tell you 
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new?source=colorectal-cancer)
+- 🌐 [Start Free Case Review](/contact?source=colorectal-cancer)
 
 ---
 

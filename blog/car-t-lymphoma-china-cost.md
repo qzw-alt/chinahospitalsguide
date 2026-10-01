@@ -170,7 +170,7 @@ All listed hospitals have dedicated hematology departments with international pa
 | **Waiting time** | 2-4 weeks (commercial) |
 | **Why recommended** | Significantly lower pricing than Tier-1 city hospitals with comparable program volume; good option for budget-conscious international patients |
 
-> **Not sure if your case qualifies?** Send the latest pathology report (within 3 months) plus CD19/CD20 antigen status and imaging — we route your case to the right hematology center within 48 hours and get a written quote back. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact-new.html) (We reply within 24 hours · 100% confidential · No obligation).
+> **Not sure if your case qualifies?** Send the latest pathology report (within 3 months) plus CD19/CD20 antigen status and imaging — we route your case to the right hematology center within 48 hours and get a written quote back. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact.html) (We reply within 24 hours · 100% confidential · No obligation).
 
 ---
 
@@ -239,7 +239,7 @@ Send us the latest pathology report — we'll check eligibility across commercia
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ## Related Reading
 

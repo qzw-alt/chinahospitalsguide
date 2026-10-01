@@ -234,7 +234,7 @@ According to published Chinese studies, two main delivery routes are used (educa
 
 Because H101 is administered by interventional oncology teams, access is centered at hospitals with strong interventional radiology and oncology programs — typically large academic cancer centers in China's major cities. Eligibility depends on tumor type, stage, organ function, and whether a combination protocol (TACE, checkpoint inhibitor, or local ablation) fits the case.
 
-> **Is your case a candidate?** Send the latest imaging and pathology reports plus your treatment history — we route your case to suitable oncology centers with interventional capacity and get a written assessment back. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact-new.html) (We reply within 24 hours · 100% confidential · No obligation).
+> **Is your case a candidate?** Send the latest imaging and pathology reports plus your treatment history — we route your case to suitable oncology centers with interventional capacity and get a written assessment back. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact.html) (We reply within 24 hours · 100% confidential · No obligation).
 
 ---
 
@@ -275,7 +275,7 @@ Tell us your diagnosis and treatment history — we'll check eligibility for imm
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ---
 

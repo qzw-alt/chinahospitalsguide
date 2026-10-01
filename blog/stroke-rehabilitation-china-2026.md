@@ -186,7 +186,7 @@ Send the discharge summary, imaging report and a note of what function has been 
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new?source=stroke-rehab)
+- 🌐 [Start Free Case Review](/contact?source=stroke-rehab)
 
 ---
 

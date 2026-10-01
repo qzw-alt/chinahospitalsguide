@@ -161,7 +161,7 @@ All four are Grade A, Class 3 (top-tier) public hospitals with international pat
 | **Waiting time** | 1-2 weeks |
 | **Why recommended** | Lowest cost among the four with modern robotic-assisted technology; convenient for patients from Hong Kong and Southeast Asia |
 
-> **Not sure which hospital fits your case?** Send your X-rays and MRI scans — we route your case to 2-3 suitable orthopedic centers and get written quotes back within 48 hours. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact-new.html) (We reply within 24 hours · 100% confidential · No obligation).
+> **Not sure which hospital fits your case?** Send your X-rays and MRI scans — we route your case to 2-3 suitable orthopedic centers and get written quotes back within 48 hours. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact.html) (We reply within 24 hours · 100% confidential · No obligation).
 
 ---
 
@@ -218,7 +218,7 @@ Send your X-rays and MRI scans — we'll match you with 2-3 top-tier orthopedic 
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ## Related Reading
 

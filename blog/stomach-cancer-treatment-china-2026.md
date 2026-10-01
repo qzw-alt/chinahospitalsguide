@@ -160,7 +160,7 @@ Send your endoscopy report, pathology and staging scans. We'll tell you which of
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new?source=stomach-cancer)
+- 🌐 [Start Free Case Review](/contact?source=stomach-cancer)
 
 ---
 

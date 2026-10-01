@@ -168,7 +168,7 @@ Send your diagnosis, staging reports and recent imaging. We'll match you with th
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html?source=cervical-cancer)
+- 🌐 [Start Free Case Review](/contact.html?source=cervical-cancer)
 
 ---
 

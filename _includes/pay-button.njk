@@ -65,7 +65,7 @@
 })();
 </script>
 {% else %}
-<a id="reserve-{{ itemId }}" href="contact-new.html?paid=1&amp;source=pricing&amp;plan={{ itemId }}" class="cta-button">{{ reserveText | safe }}</a>
+<a id="reserve-{{ itemId }}" href="contact.html?paid=1&amp;source=pricing&amp;plan={{ itemId }}" class="cta-button">{{ reserveText | safe }}</a>
 <script>
 (function () {
     var el = document.getElementById('reserve-{{ itemId }}');

@@ -40,7 +40,7 @@ schema: |
           "name": "Is heart surgery cheaper in China or Singapore?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "China is roughly 50% cheaper. Coronary bypass (CABG) costs $15,000-$30,000 in China versus $30,000-$60,000 in Singapore. Valve replacement is $12,000-$20,000 in China versus $25,000-$50,000 in Singapore. These are 2026 estimates based on published data; final quotes depend on hospital and case complexity."
+            "text": "China is roughly 50% cheaper. Coronary bypass (CABG) costs $18,000–$45,000 in China versus $30,000-$60,000 in Singapore. Valve replacement is $12,000-$20,000 in China versus $25,000-$50,000 in Singapore. These are 2026 estimates based on published data; final quotes depend on hospital and case complexity."
           }
         },
         {
@@ -95,7 +95,7 @@ China's price advantage holds across every major cardiac procedure. The gap is w
 
 | Procedure | China (USD) | Singapore (USD) | You Save |
 |---|---|---|---|
-| Coronary Bypass (CABG) | $15,000 – $30,000 | $30,000 – $60,000 | ~50% |
+| Coronary Bypass (CABG) | $18,000–$45,000 | $30,000 – $60,000 | ~50% |
 | Heart Valve Replacement | $12,000 – $20,000 | $25,000 – $50,000 | ~55% |
 | TAVR (Transcatheter Valve) | $18,000 – $30,000 | $40,000 – $70,000 | ~50% |
 | Aortic Surgery | $25,000 – $40,000 | $45,000 – $80,000 | ~45% |
@@ -181,7 +181,7 @@ Neither choice is wrong — they fit different budgets and preferences. A case r
 ## 8. Frequently Asked Questions
 
 ### Is heart surgery cheaper in China or Singapore?
-**China — by roughly 50%.** CABG: $15,000-$30,000 in China vs $30,000-$60,000 in Singapore. Valve replacement: $12,000-$20,000 vs $25,000-$50,000. TAVR: $18,000-$30,000 vs $40,000-$70,000. (2026 estimates based on published data.)
+**China — by roughly 50%.** CABG: $18,000–$45,000 in China vs $30,000-$60,000 in Singapore. Valve replacement: $12,000-$20,000 vs $25,000-$50,000. TAVR: $18,000-$30,000 vs $40,000-$70,000. (2026 estimates based on published data.)
 
 ### Is heart surgery quality comparable between China and Singapore?
 **Yes, at top-tier centers.** Fuwai, Anzhen, and Zhongshan report CABG mortality around 1% — comparable to Singapore's National Heart Centre. Both countries have Grade 3A hospitals; China's advantage is procedure volume, Singapore's is system-wide English fluency.
@@ -199,7 +199,7 @@ Tell us your diagnosis, current scans, and treatment history — we'll get writt
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ## Related Reading
 

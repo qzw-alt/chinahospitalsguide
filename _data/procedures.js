@@ -51,7 +51,7 @@ const faqMap = {
     { q: "Which hospitals are best for hip replacement in China?", a: "Jishuitan Hospital (Beijing) and Shanghai Sixth Hospital are leading joint replacement centers, with Peking University Third Hospital and West China Hospital as strong alternatives." }
   ],
   "coronary-artery-bypass": [
-    { q: "How much does CABG cost in China?", a: "Coronary artery bypass grafting typically runs $12,000–$18,000 in-hospital, versus $40,000–$70,000 in Singapore and $100,000+ self-pay in the US." },
+    { q: "How much does CABG cost in China?", a: "Coronary artery bypass grafting typically runs $18,000–$45,000 in-hospital, versus $40,000–$70,000 in Singapore and $100,000+ self-pay in the US." },
     { q: "Which hospital does the most heart surgery in China?", a: "Fu Wai Hospital in Beijing is China's #1 cardiology hospital, performing about 18,000+ cardiac surgeries a year — among the highest CABG volumes worldwide." },
     { q: "How long is CABG recovery?", a: "The hospital stay is 7–10 days, with 6–8 weeks to full recovery. We coordinate records and follow-up so you can recover at home." }
   ],

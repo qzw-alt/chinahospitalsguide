@@ -49,7 +49,7 @@ pageStyle: |
       {% if hospital.trust %}<div class="h-metric"><strong>Verified</strong><span>Data checked {{ hospital.trust.last_verified }}</span></div>{% endif %}
     </div>
     <div class="h-actions">
-      <a href="/contact-new.html" class="cta-button">Get Matched — Free Case Review</a>
+      <a href="/contact.html" class="cta-button">Get Matched — Free Case Review</a>
       <a href="/hospitals.html" class="cta-button alt">All Hospitals</a>
     </div>
   </div>
@@ -116,7 +116,7 @@ pageStyle: |
           {% if hospital.international_phone %}<div class="h-row"><b>Intl. phone</b><span>{{ hospital.international_phone }}</span></div>{% endif %}
           {% if hospital.phone %}<div class="h-row"><b>Phone</b><span>{{ hospital.phone }}</span></div>{% endif %}
           {% if hospital.email %}<div class="h-row"><b>Email</b><span>{{ hospital.email }}</span></div>{% endif %}
-          {% if hospital.website %}<div class="h-row"><b>Website</b><span><a href="{{ hospital.website }}" target="_blank" rel="noopener" style="color:#1e3c72;">{{ hospital.website }}</a><br><small style="color:#5a6c7d;">Chinese hospital sites usually load only from mainland China. If it doesn't open for you, <a href="/contact-new.html?source=hospital-website" style="color:#1e3c72;">ask us to reach the international office on your behalf →</a></small></span></div>{% endif %}
+          {% if hospital.website %}<div class="h-row"><b>Website</b><span><a href="{{ hospital.website }}" target="_blank" rel="noopener" style="color:#1e3c72;">{{ hospital.website }}</a><br><small style="color:#5a6c7d;">Chinese hospital sites usually load only from mainland China. If it doesn't open for you, <a href="/contact.html?source=hospital-website" style="color:#1e3c72;">ask us to reach the international office on your behalf →</a></small></span></div>{% endif %}
           {% if hospital.airport_info %}<div class="h-row"><b>Airport</b><span>✈️ {{ hospital.airport_info }}</span></div>{% endif %}
         </div>
 
@@ -144,7 +144,7 @@ pageStyle: |
       <h2>Planning treatment at {{ hospital.name }}?</h2>
       <p style="color:#4b5565;">Get matched to this hospital and 1–2 others selected for your case — free case review, response within 24 hours.</p>
       <div class="h-actions" style="justify-content:center;">
-        <a href="/contact-new.html" class="cta-button">Start Free Case Review</a>
+        <a href="/contact.html" class="cta-button">Start Free Case Review</a>
         <a href="/pricing.html" class="cta-button alt">View Pricing</a>
       </div>
     </div>

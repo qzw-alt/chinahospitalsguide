@@ -107,7 +107,7 @@ function classifyPage(filePath) {
   if (/^(ru|ar|id)-pricing\.html$/.test(name)) return 'pricing';
   if (name === 'hospitals.html') return 'hospitals';
   if (name === 'services.html') return 'services';
-  if (name === 'contact.html' || name === 'contact-new.html') return 'contact';
+  if (name === 'contact.html' || name === 'contact.html') return 'contact';
   if (name === 'about.html') return 'about';
   if (name === 'how-it-works.html') return 'howitworks';
 

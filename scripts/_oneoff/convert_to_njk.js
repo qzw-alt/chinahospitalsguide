@@ -2,7 +2,7 @@ const fs = require('fs');
 
 const pages = [
   'index.html', 'pricing.html', 'about.html', 'services.html',
-  'how-it-works.html', 'hospitals.html', 'contact.html', 'contact-new.html'
+  'how-it-works.html', 'hospitals.html', 'contact.html', 'contact.html'
 ];
 
 function esc(s) { return s.replace(/"/g, '\\"'); }

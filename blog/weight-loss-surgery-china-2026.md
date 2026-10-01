@@ -173,7 +173,7 @@ Send your height, weight, relevant blood results and any previous abdominal surg
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new?source=weight-loss)
+- 🌐 [Start Free Case Review](/contact?source=weight-loss)
 
 ---
 

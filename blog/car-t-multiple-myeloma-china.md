@@ -171,7 +171,7 @@ All listed hospitals have dedicated hematology departments with international pa
 | **Waiting time** | 2-4 weeks (commercial) |
 | **Why recommended** | Significantly lower pricing than Tier-1 city hospitals with comparable program volume; a strong option for budget-conscious international patients |
 
-> **Not sure if your case qualifies?** Send the latest bone marrow biopsy and serum free light chain results (within 3 months) plus prior treatment lines — we route your case to the right hematology center within 48 hours and get a written quote back. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact-new.html) (We reply within 24 hours · 100% confidential · No obligation).
+> **Not sure if your case qualifies?** Send the latest bone marrow biopsy and serum free light chain results (within 3 months) plus prior treatment lines — we route your case to the right hematology center within 48 hours and get a written quote back. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact.html) (We reply within 24 hours · 100% confidential · No obligation).
 
 ---
 
@@ -241,7 +241,7 @@ Send us your latest bone marrow biopsy and treatment history — we'll check eli
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ## Related Reading
 

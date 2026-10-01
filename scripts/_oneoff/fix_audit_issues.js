@@ -20,7 +20,7 @@ const files = [
   'ar-pricing.html', 'ar-contact.html',
   'index.html', 'pricing.html', 'about.html',
   'services.html', 'how-it-works.html', 'hospitals.html',
-  'contact.html', 'contact-new.html'
+  'contact.html', 'contact.html'
 ];
 
 for (const f of files) {
@@ -43,7 +43,7 @@ for (const f of files) {
 // ===== P1-4: Remove nav-cta-mobile from id.html =====
 let idHtml = fs.readFileSync('id.html', 'utf8');
 if (idHtml.includes('nav-cta-mobile')) {
-  idHtml = idHtml.replace(/<li><a href="\/contact-new\.html" class="nav-cta-mobile">[^<]+<\/a><\/li>/g, '');
+  idHtml = idHtml.replace(/<li><a href="\/contact\.html" class="nav-cta-mobile">[^<]+<\/a><\/li>/g, '');
   fs.writeFileSync('id.html', idHtml, 'utf8');
   console.log('P1-4: Removed nav-cta-mobile from id.html');
 }

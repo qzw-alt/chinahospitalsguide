@@ -251,7 +251,7 @@ China Hospitals Guide provides independent coordination for international patien
 - Book the sanfu appointment slot directly with the hospital's international department
 - Provide a treatment summary in English for your home physician to follow
 
-**[Start a free case review](/contact-new.html)** — no commitment, no fee.
+**[Start a free case review](/contact.html)** — no commitment, no fee.
 
 ## Related Reading
 

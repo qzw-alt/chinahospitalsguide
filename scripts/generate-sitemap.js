@@ -139,7 +139,7 @@ function hasNoindex(file) {
 function getPriority(url) {
   if (url === '/' || url === '/index.html') return '1.0';
   if (url === '/hospitals.html') return '0.95';
-  if (url === '/pricing.html' || url === '/contact-new.html') return '0.9';
+  if (url === '/pricing.html' || url === '/contact.html') return '0.9';
   if (url === '/services.html' || url === '/contact.html' || url === '/how-it-works.html') return '0.85';
   if (url.startsWith('/blog/') && url !== '/blog/') return '0.7';
   if (url.startsWith('/news/') && url !== '/news/') return '0.6';

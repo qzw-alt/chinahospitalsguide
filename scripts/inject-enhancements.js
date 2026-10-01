@@ -35,7 +35,7 @@ const exitPopupHTML = `
     <div class="exit-popup-urgency">
       <p>⏳ Most cases get a hospital match within 24 hours</p>
     </div>
-    <a href="/contact-new.html" class="exit-popup-cta">Start Free Case Review</a>
+    <a href="/contact.html" class="exit-popup-cta">Start Free Case Review</a>
     <br>
     <a href="#" class="exit-popup-dismiss" onclick="document.getElementById('exitPopup').style.display='none'; return false;">No thanks, I'll keep searching</a>
   </div>
@@ -78,7 +78,7 @@ const leadMagnetHTML = `
   <div class="lead-magnet-icon">📋</div>
   <h3 class="lead-magnet-title">Get Your Free Case Review</h3>
   <p class="lead-magnet-desc">We'll read your case and tell you honestly whether China is the right choice — and which hospital we'd point you to. Free, no commitment.</p>
-  <a href="/contact-new.html" class="lead-magnet-btn">Start Free Case Review</a>
+  <a href="/contact.html" class="lead-magnet-btn">Start Free Case Review</a>
 </div>
 `;
 

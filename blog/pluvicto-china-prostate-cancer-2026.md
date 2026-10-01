@@ -180,7 +180,7 @@ This is precisely the kind of verification we do. Because we hold the hospital r
 5. **Staging, then first infusion.** The PSMA PET/CT is repeated or confirmed at the treating centre, then cycle one is given.
 6. **Between cycles.** Most patients return home and come back every 6 weeks, rather than staying in China for eight months.
 
-To start, send your case through our [case review form](/contact-new). We will tell you plainly whether Pluvicto is realistic for your situation — including if the answer is no.
+To start, send your case through our [case review form](/contact). We will tell you plainly whether Pluvicto is realistic for your situation — including if the answer is no.
 
 ## Related reading
 

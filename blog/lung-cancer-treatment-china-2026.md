@@ -157,7 +157,7 @@ All four are top-tier oncology centers with international patient departments, E
 | **Waiting time** | 2-4 weeks after records review |
 | **Why recommended** | Exceptional trial access for lung cancer (TKI, anti-angiogenic, PD-1/PD-L1 combinations); strong for patients who have progressed on standard therapy |
 
-> **Not sure if your case is treatable?** Send the latest pathology report, CT/PET imaging, and prior treatment records — we route your case to 2-3 suitable oncology centers and get written treatment plans and quotes within 48 hours. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact-new.html) (We reply within 24 hours · 100% confidential · No obligation).
+> **Not sure if your case is treatable?** Send the latest pathology report, CT/PET imaging, and prior treatment records — we route your case to 2-3 suitable oncology centers and get written treatment plans and quotes within 48 hours. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact.html) (We reply within 24 hours · 100% confidential · No obligation).
 
 ---
 
@@ -212,7 +212,7 @@ Send your pathology report and imaging — we'll match you with 2-3 suitable onc
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ## Related Reading
 

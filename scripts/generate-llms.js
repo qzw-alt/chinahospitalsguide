@@ -110,7 +110,7 @@ ${vsLines}
 
 - [How It Works](${SITE}/how-it-works.html): 3-step process — submit case, choose support level, arrive with appointments ready.
 - [Pricing](${SITE}/pricing.html): free case review; Hospital Acceptance Check ($199) — we contact two hospitals and deliver both written answers in English; MDT Review ($499), a multidisciplinary panel of hospital specialists; Full Journey Management ($649). Paid via PayPal with published refund terms.
-- [Start Free Case Review](${SITE}/contact-new.html): no-commitment consultation.
+- [Start Free Case Review](${SITE}/contact.html): no-commitment consultation.
 
 ## Patient Resources
 
@@ -130,7 +130,7 @@ ${vsLines}
 
 - [About Us](${SITE}/about.html): independent, no hospital affiliations, no hospital commission.
 - [Contact](${SITE}/contact.html): WhatsApp, Telegram, email, and phone support.
-- [Free Case Review](${SITE}/contact-new.html): tell us your case — we respond within 24 hours.
+- [Free Case Review](${SITE}/contact.html): tell us your case — we respond within 24 hours.
 `;
 
 // llms-full.txt carries the same directory data plus the statistics page's figures,

@@ -169,7 +169,7 @@ CAR-T pricing in China has **two tiers**, which is why quotes for the same thera
 | **Waiting time** | 2-4 weeks after eligibility confirmed |
 | **Why recommended** | One of the busiest CAR-T programs in northern China; developed a bridge chemotherapy protocol that controls aggressive lymphoma while cells are manufactured; high-volume DLBCL experience |
 
-> **Not sure which CAR-T center fits your case?** Send your pathology report, prior treatment history, and recent PET-CT or bone marrow biopsy — we route your case to the right oncology center and get a written plan back within 48 hours. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact-new.html) (We reply within 24 hours · 100% confidential · No obligation).
+> **Not sure which CAR-T center fits your case?** Send your pathology report, prior treatment history, and recent PET-CT or bone marrow biopsy — we route your case to the right oncology center and get a written plan back within 48 hours. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact.html) (We reply within 24 hours · 100% confidential · No obligation).
 
 ---
 
@@ -244,7 +244,7 @@ Tell us your diagnosis and treatment history — we'll match you with 2-3 suitab
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ## Related Reading
 

@@ -166,7 +166,7 @@ Two implications are worth understanding:
 
 For patients researching advanced care — oncology, cardiology, orthopedics, or robotics-assisted surgery — the practical takeaway is that China's hospitals increasingly offer the same technology you would find in a US or European center, at a fraction of the price.
 
-> **Are you researching treatment in China?** Tell us your condition and we'll match you with 2-3 suitable hospitals with modern equipment and international patient services. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact-new.html) (We reply within 24 hours · 100% confidential · No obligation).
+> **Are you researching treatment in China?** Tell us your condition and we'll match you with 2-3 suitable hospitals with modern equipment and international patient services. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact.html) (We reply within 24 hours · 100% confidential · No obligation).
 
 ---
 
@@ -195,7 +195,7 @@ Tell us your diagnosis — we'll match you with 2-3 suitable hospitals and get w
 
 - 📧 Email: contact@chinahospitalsguide.com
 - 💬 WeChat / Telegram: +86 157 6310 7083
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ---
 

@@ -268,7 +268,7 @@ China Hospitals Guide provides independent coordination for international patien
 - Provide visa invitation letters and arrival logistics
 - Coordinate herbal prescriptions for export where regulations allow
 
-**[Start a free case review](/contact-new.html)** — no commitment, no fee.
+**[Start a free case review](/contact.html)** — no commitment, no fee.
 
 ---
 

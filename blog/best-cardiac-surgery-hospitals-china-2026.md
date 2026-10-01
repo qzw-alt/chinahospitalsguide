@@ -41,7 +41,7 @@ schema: |
           "name": "How much does heart bypass surgery cost in China in 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Coronary artery bypass grafting (CABG) in China costs $15,000-$30,000 at top cardiac centers, compared with $30,000-$60,000 in Singapore, $25,000-$45,000 in Thailand, and $100,000-$200,000 in the US. Valve replacement runs $12,000-$20,000, and TAVR $18,000-$30,000. These are 2026 estimates based on published data; final quotes depend on the hospital and case complexity."
+            "text": "Coronary artery bypass grafting (CABG) in China costs $18,000–$45,000 at top cardiac centers, compared with $30,000-$60,000 in Singapore, $25,000-$45,000 in Thailand, and $100,000-$200,000 in the US. Valve replacement runs $12,000-$20,000, and TAVR $18,000-$30,000. These are 2026 estimates based on published data; final quotes depend on the hospital and case complexity."
           }
         },
         {
@@ -83,7 +83,7 @@ schema: |
 
 ## Quick Answer: Heart Bypass Surgery in China, 2026
 
-**If you need coronary artery bypass grafting (CABG), expect $15,000-$30,000 in China** — about 40-50% below Singapore, 50-70% below the US, with a **2-4 week wait** after pre-evaluation instead of months-long queues. The three hospitals international patients choose most are **Fuwai (Beijing) for volume and complex cases, Anzhen (Beijing) for aortic disease, and Zhongshan (Shanghai) for minimally invasive options**. All three have English-speaking international departments, accept remote case review, and issue visa invitation letters. The full process — from sending records to discharge — typically takes 2-3 weeks in China.
+**If you need coronary artery bypass grafting (CABG), expect $18,000–$45,000 in China** — about 40-50% below Singapore, 50-70% below the US, with a **2-4 week wait** after pre-evaluation instead of months-long queues. The three hospitals international patients choose most are **Fuwai (Beijing) for volume and complex cases, Anzhen (Beijing) for aortic disease, and Zhongshan (Shanghai) for minimally invasive options**. All three have English-speaking international departments, accept remote case review, and issue visa invitation letters. The full process — from sending records to discharge — typically takes 2-3 weeks in China.
 
 ---
 
@@ -91,7 +91,7 @@ schema: |
 
 | Procedure | China (USD) | Singapore (USD) | Thailand (USD) | USA (USD) |
 |---|---|---|---|---|
-| Coronary Bypass (CABG) | $15,000 – $30,000 | $30,000 – $60,000 | $25,000 – $45,000 | $100,000 – $200,000 |
+| Coronary Bypass (CABG) | $18,000–$45,000 | $30,000 – $60,000 | $25,000 – $45,000 | $100,000 – $200,000 |
 | Heart Valve Replacement | $12,000 – $20,000 | $25,000 – $50,000 | $18,000 – $35,000 | $80,000 – $150,000 |
 | TAVR (Transcatheter Valve) | $18,000 – $30,000 | $40,000 – $70,000 | $25,000 – $45,000 | $150,000 – $300,000 |
 | Aortic Surgery | $25,000 – $40,000 | $45,000 – $80,000 | $30,000 – $55,000 | $150,000 – $300,000 |
@@ -138,7 +138,7 @@ schema: |
 | **Waiting time** | 2-4 weeks after pre-evaluation |
 | **Why recommended** | Fudan-affiliated innovation hub; first adopter of keyhole and robotic cardiac techniques; strong clinical trial access for valve and heart-failure patients; ideal for patients who prioritize minimally invasive recovery and Shanghai convenience |
 
-> **Not sure which hospital fits your case?** Send your echocardiogram, angiogram, and medical history — we route your case to the right cardiac center and get a written plan back within 48 hours. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact-new.html) (We reply within 24 hours · 100% confidential · No obligation).
+> **Not sure which hospital fits your case?** Send your echocardiogram, angiogram, and medical history — we route your case to the right cardiac center and get a written plan back within 48 hours. Get a free hospital recommendation and cost estimate → [Start Free Case Review](/contact.html) (We reply within 24 hours · 100% confidential · No obligation).
 
 ---
 
@@ -199,7 +199,7 @@ A doctor at the hospital will evaluate your case and recommend the appropriate t
 ## 7. Frequently Asked Questions
 
 ### How much does heart bypass surgery cost in China in 2026?
-CABG costs **$15,000-$30,000** at top Chinese cardiac centers, vs $30,000-$60,000 in Singapore, $25,000-$45,000 in Thailand, and $100,000-$200,000 in the US. Valve replacement: $12,000-$20,000. TAVR: $18,000-$30,000. (2026 estimates based on published data; final cost depends on hospital and case complexity.)
+CABG costs **$18,000–$45,000** at top Chinese cardiac centers, vs $30,000-$60,000 in Singapore, $25,000-$45,000 in Thailand, and $100,000-$200,000 in the US. Valve replacement: $12,000-$20,000. TAVR: $18,000-$30,000. (2026 estimates based on published data; final cost depends on hospital and case complexity.)
 
 ### What is the #1 heart hospital in China?
 **Fuwai Hospital (Beijing)** — consistently ranked China's #1 cardiac center, with the highest surgery volume in Asia. Anzhen leads in aortic surgery; Zhongshan (Shanghai) leads in minimally invasive techniques.
@@ -223,7 +223,7 @@ Tell us your condition — we'll match you with 2-3 suitable cardiac centers, ge
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
 - 💬 WeChat: chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new.html)
+- 🌐 [Start Free Case Review](/contact.html)
 
 ## Related Reading
 

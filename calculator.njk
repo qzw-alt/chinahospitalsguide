@@ -103,7 +103,7 @@ schema: |
       <div class="result-box"><div class="label">UK private (reference)</div><div class="value" id="r-uk">—</div></div>
     </div>
     <div class="savings-bar"><div id="savings-fill" style="width:0%"></div></div>
-    <a class="calc-cta" id="cta-link" href="/contact-new.html?source=calculator">Get an itemized quote →</a>
+    <a class="calc-cta" id="cta-link" href="/contact.html?source=calculator">Get an itemized quote →</a>
   </div>
 
   <p class="disclaimer" style="margin-top:18px">Estimates are based on published price research at top Chinese hospitals. They cover the procedure and hospital stay; international flights, visa, and non-hospital accommodation are not included. We verify current figures with each hospital before you travel.</p>
@@ -162,7 +162,7 @@ schema: |
     var savePct = Math.max(0, Math.round((usMid - chinaMid) / usMid * 100));
     document.getElementById('r-save').textContent = savePct + '%';
     document.getElementById('savings-fill').style.width = savePct + '%';
-    document.getElementById('cta-link').href = '/contact-new.html?source=calculator&proc=' + encodeURIComponent(d.name);
+    document.getElementById('cta-link').href = '/contact.html?source=calculator&proc=' + encodeURIComponent(d.name);
   }
 
   ['procedure', 'city', 'tier', 'pkg'].forEach(function (id) {

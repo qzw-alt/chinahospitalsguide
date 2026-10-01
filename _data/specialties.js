@@ -13,7 +13,7 @@ const specialties = [
     priceNote: 'Coronary artery bypass from $12,000–$18,000 (vs $100,000+ in the US)',
     faq: [
       { q: 'Which hospital is best for heart surgery in China?', a: 'Fu Wai Hospital in Beijing is China\'s #1 cardiology hospital and national cardiovascular center, performing around 18,000+ cardiac surgeries a year. Anzhen Hospital is a strong second for aortic and high-risk cases, and Zhongshan Hospital in Shanghai is a top cardiac center in the south.' },
-      { q: 'How much does heart surgery cost in China?', a: 'Coronary artery bypass grafting typically runs $12,000–$18,000 in China versus $100,000+ in the US. Final price depends on the hospital, surgeon and your clinical complexity. Prices are estimates and confirmed per case.' }
+      { q: 'How much does heart surgery cost in China?', a: 'Coronary artery bypass grafting typically runs $18,000–$45,000 in China versus $100,000+ in the US. Final price depends on the hospital, surgeon and your clinical complexity. Prices are estimates and confirmed per case.' }
     ]
   },
   {

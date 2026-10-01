@@ -3,7 +3,7 @@ const pages = {
   'index.njk': 'index.html', 'pricing.njk': 'pricing.html',
   'about.njk': 'about.html', 'services.njk': 'services.html',
   'how-it-works.njk': 'how-it-works.html', 'hospitals.njk': 'hospitals.html',
-  'contact.njk': 'contact.html', 'contact-new.njk': 'contact-new.html'
+  'contact.njk': 'contact.html', 'contact.njk': 'contact.html'
 };
 for (const [file, permalink] of Object.entries(pages)) {
   let content = fs.readFileSync(file, 'utf8');
