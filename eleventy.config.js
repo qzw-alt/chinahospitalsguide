@@ -89,6 +89,9 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.ignores.add("templates/");
   eleventyConfig.ignores.add("internal-research-notes/");
   eleventyConfig.ignores.add("scripts/");
+  // Cloudflare Pages Functions sit at the repo root and are deployed by Pages itself,
+  // never built into _site — keep Eleventy from scanning or copying them.
+  eleventyConfig.ignores.add("functions/");
 
   // Patient records and drafts are never site content. Eleventy's default
   // useGitIgnore already excludes gitignored directories, but that is the only

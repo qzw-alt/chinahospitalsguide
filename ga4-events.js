@@ -143,7 +143,11 @@
         var form = e.target;
         if (!form || form.tagName !== 'FORM') return;
         var action = form.getAttribute('action') || '';
-        if (action.indexOf('formspree.io') !== -1) {
+        // /api/contact is our own Cloudflare Function (replaced Formspree 2026-10-01).
+        // Case-review posts carry form_type=case_review and must not be counted as
+        // newsletter signups — they own the generate_lead event instead.
+        var isCaseReview = form.querySelector('input[name="form_type"][value="case_review"]');
+        if (!isCaseReview && (action.indexOf('/api/contact') !== -1 || action.indexOf('formspree.io') !== -1)) {
             gtag('event', 'newsletter_submit', {
                 'event_category': 'conversion',
                 'event_label': 'Newsletter Signup',
