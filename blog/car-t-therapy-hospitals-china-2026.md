@@ -131,7 +131,7 @@ CAR-T pricing in China has **two tiers**, which is why quotes for the same thera
 |---|---|
 | **Official English name** | Fudan University Shanghai Cancer Center (Fudan Cancer Hospital) |
 | **Specialties** | B-cell lymphoma, follicular lymphoma, Claudin18.2 solid-tumor CAR-T (gastric) |
-| **International patient services** | Yes — dedicated International Patient Center, English/Japanese/Korean/Arabic interpreters, airport pickup, 20+ international insurers for direct billing |
+| **International patient services** | Yes — dedicated International Patient Center, English/Japanese/Korean/Arabic interpreters, airport pickup, support with insurance paperwork |
 | **Cost range (commercial CAR-T)** | $95K – $140K |
 | **Waiting time** | 2-3 weeks; typically the shortest slots among top centers |
 | **Why recommended** | One of the highest-volume CAR-T programs in Asia with 800+ patients treated since 2019 and published 3-year follow-up data; exclusive access to the Claudin18.2 gastric cancer trial |
@@ -164,7 +164,7 @@ CAR-T pricing in China has **two tiers**, which is why quotes for the same thera
 |---|---|
 | **Official English name** | Peking University People's Hospital |
 | **Specialties** | Relapsed/refractory DLBCL, bridge chemotherapy protocols, GPC3 liver cancer trial |
-| **International patient services** | Yes — English-speaking coordinators, video consultation before travel, direct billing via Euro-Center and Global Medical Management |
+| **International patient services** | Yes — English-speaking coordinators, video consultation before travel, support with insurance paperwork |
 | **Cost range (commercial CAR-T)** | $95K – $138K |
 | **Waiting time** | 2-4 weeks after eligibility confirmed |
 | **Why recommended** | One of the busiest CAR-T programs in northern China; developed a bridge chemotherapy protocol that controls aggressive lymphoma while cells are manufactured; high-volume DLBCL experience |

@@ -155,7 +155,7 @@ All listed hospitals have dedicated hematology departments with international pa
 |---|---|
 | **Official English name** | Fudan University Shanghai Cancer Center (Fudan Cancer Hospital) |
 | **Specialties** | Hematologic malignancies, early BCMA CAR-T trials, high-volume cell therapy program |
-| **International patient services** | Yes — dedicated International Patient Center, English/Japanese/Korean/Arabic interpreters, 20+ insurers for direct billing |
+| **International patient services** | Yes — dedicated International Patient Center, English/Japanese/Korean/Arabic interpreters, support with insurance paperwork |
 | **Cost range** | $95K – $140K commercial |
 | **Waiting time** | 2-3 weeks; typically the shortest slots among top centers |
 | **Why recommended** | One of the highest-volume CAR-T programs in Asia with 800+ patients treated since 2019; strong clinical-trial pipeline for next-generation BCMA constructs |

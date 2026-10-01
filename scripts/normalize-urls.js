@@ -66,15 +66,45 @@ if (!fs.existsSync(ROOT)) {
 let filesChanged = 0;
 let totalEdits = 0;
 
+// 上面那条 URL_RE 只认以单个 / 开头的路径，所以页面里写成裸相对的
+// href="pricing.html" 全部漏网，上线后每条都多一跳 308。
+// 裸相对链接的正确目标取决于页面自己所在的目录（同样是 "pricing.html"，
+// 根页指向 /pricing，blog 页指向 /blog/pricing），所以必须逐文件解析，
+// 而且只在解析出来的文件真的存在时才改写 —— 否则宁可不动。
+const REL_RE = /(href|src)="([A-Za-z0-9_][A-Za-z0-9_\-./]*)\.html"/g;
+
+function cleanRelative(file, original) {
+  const dir = path.dirname(file);
+  let count = 0;
+  const out = original.replace(REL_RE, (match, attr, p) => {
+    if (p.startsWith('/') || p.includes(':')) return match;
+    const target = path.join(dir, p + '.html');
+    if (!fs.existsSync(target)) return match; // 解析不到就不碰
+    const rel = path.relative(ROOT, target).split(path.sep).join('/');
+    let url;
+    if (rel === 'index.html') url = '/';
+    else if (rel.endsWith('/index.html')) url = '/' + rel.slice(0, -'index.html'.length);
+    else url = '/' + rel.slice(0, -'.html'.length);
+    count++;
+    return `${attr}="${url}"`;
+  });
+  return { out, count };
+}
+
 for (const file of walkText(ROOT, [])) {
   const original = fs.readFileSync(file, 'utf8');
   let count = 0;
-  const out = original.replace(URL_RE, (...args) => {
+  let out = original.replace(URL_RE, (...args) => {
     const [match, host, p] = args;
     const next = toClean(match, host, p);
     if (next !== match) count++;
     return next;
   });
+  if (file.endsWith('.html')) {
+    const rel = cleanRelative(file, out);
+    out = rel.out;
+    count += rel.count;
+  }
   if (count > 0) {
     fs.writeFileSync(file, out);
     filesChanged++;

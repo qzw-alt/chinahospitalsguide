@@ -56,7 +56,7 @@ schema: |
           "name": "How do I know a hospital is actually good?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We apply a documented selection method — covering accreditation such as JCI or Grade 3A status, specialist volume, and international-patient capability — and publish 56 hospital pages with verified data. The Hospital Acceptance Check ($199) goes further by putting your case in front of two hospitals and delivering both written answers in English."
+            "text": "We apply a documented selection method — Grade 3A hospitals that run an international department (some also hold JCI accreditation), plus specialist volume and international-patient capability — and publish 57 hospital pages with verified data. The Hospital Acceptance Check ($199) goes further by putting your case in front of two hospitals and delivering both written answers in English."
           }
         },
         {
@@ -86,7 +86,7 @@ Planning a hospital visit in China from another country tends to stall on two qu
 
 When you search for the best hospital in China for your condition, what you mostly get back is marketing. Ranking pages are assembled for search traffic, not for your diagnosis, and a hospital's own website will never tell you it is the wrong fit. From another country, the usual vetting tools — reputation, referrals, a first-hand visit — are out of reach.
 
-We approach this the way a local would. Our [hospital directory](/hospitals.html) holds **56 hospital pages**, each built around verifiable facts rather than slogans: JCI accreditation or China's Grade 3A rating, the specialties the hospital is known for, and whether it runs an international department with English-speaking staff and a track record for overseas patients. The full selection logic is written out on our [methodology page](/how-we-choose-hospitals.html), so you can see the criteria instead of taking our word for it.
+We approach this the way a local would. Our [hospital directory](/hospitals.html) holds **57 hospital pages**, each built around verifiable facts rather than slogans: China's Grade 3A rating and an international department (some also hold JCI accreditation), the specialties the hospital is known for, and whether it has English-speaking staff and a track record for overseas patients. The full selection logic is written out on our [methodology page](/how-we-choose-hospitals.html), so you can see the criteria instead of taking our word for it.
 
 The deeper answer is that a shortlist is only as good as the follow-up. A hospital that looks excellent on paper may not accept your specific case, or may not answer at all. That is why our paid tiers do the part you cannot do from abroad: actually contacting the right department and getting a response.
 
@@ -94,7 +94,7 @@ The deeper answer is that a shortlist is only as good as the follow-up. A hospit
 
 Chinese public hospitals do not publish price lists aimed at international patients, and international wards are private-pay, which means the number you find online is often stale or wrong. You can spend days chasing a figure that a hospital may still revise once it sees your records.
 
-We built a [free cost calculator](/calculator.html) to give you a defensible starting point in about a minute. It covers **nine common procedures** — knee and hip replacement, heart bypass and valve surgery, cancer treatment, spine surgery, IVF, cataract, and LASIK — and adjusts by **city** (from Beijing's top-tier centers to Chengdu's value options) and **hospital tier** (a Grade 3A center, a JCI international department, or a regional value hospital). The result shows a China estimate next to a US and UK reference and your percentage savings.
+We built a [free cost calculator](/calculator.html) to give you a defensible starting point in about a minute. It covers **nine common procedures** — knee and hip replacement, heart bypass and valve surgery, cancer treatment, spine surgery, IVF, cataract, and LASIK — and adjusts by **city** (from Beijing's top-tier centers to Chengdu's value options) and **hospital tier** (a Grade 3A center, an international department, or a regional value hospital). The result shows a China estimate next to a US and UK reference and your percentage savings.
 
 The calculator is an estimate, not a quote, and it says so. A real number only comes from a hospital reviewing your records — which is exactly what the paid service arranges. This is the honest order of operations: estimate first for free, then verify with the hospital before you commit.
 
@@ -117,7 +117,7 @@ The full breakdown, including refund terms, is on the [pricing page](/pricing.ht
 The site has moved well beyond a static list this year. The pieces that matter most if you are planning a trip now:
 
 - **The cost calculator**, described above, turns an opaque process into a number you can share with your family before you spend anything.
-- **56 hospital detail pages** replace a thin directory with structured, fact-based profiles you can compare side by side.
+- **57 hospital detail pages** replace a thin directory with structured, fact-based profiles you can compare side by side.
 - **Country landing pages** in English, Russian, Arabic, and Indonesian, plus a Singapore page, speak to patients in their own language about the routes and costs that apply to them.
 - **A dedicated [heart-failure entry point](/heart-failure.html)** covers a condition where China's treatment options, including newer device and surgical routes, differ enough from Western defaults to matter.
 - **A [transit visa guide](/visa-guide.html)** and an [imaging fast-track](/medical-imaging.html) — an MRI or CT booked within a day or two — remove the two most common logistical blockers.
@@ -145,7 +145,7 @@ The [hospital directory](/hospitals.html), the [cost calculator](/calculator.htm
 No. We charge patients a flat fee and take no commission from hospitals. That keeps the recommendation independent of any hospital's marketing budget.
 
 ### How do I know a hospital is actually good?
-We apply a [documented selection method](/how-we-choose-hospitals.html) — accreditation (JCI or Grade 3A), specialist volume, and international-patient capability — and publish 56 hospital pages with verified data. The Hospital Acceptance Check ($199) goes further by getting a real answer from two hospitals about your case.
+We apply a [documented selection method](/how-we-choose-hospitals.html) — Grade 3A hospitals with an international department (some also hold JCI accreditation), specialist volume, and international-patient capability — and publish 57 hospital pages with verified data. The Hospital Acceptance Check ($199) goes further by getting a real answer from two hospitals about your case.
 
 ### How much will treatment cost in China?
 Start with the [free calculator](/calculator.html) for an estimate across nine common procedures. A written quote needs a hospital to review your records, which the Acceptance Check ($199) and Full Journey Management ($649) arrange on your behalf.

@@ -349,9 +349,9 @@ function makeRelatedLinkHTML(slug, blogDir) {
 }
 
 const treatmentTaglines = {
-  'cancer.html': 'save 70-85% at JCI-accredited hospitals',
-  'orthopedics.html': 'save 70-85% at JCI-accredited hospitals',
-  'ivf.html': 'save 70-85% at JCI-accredited hospitals',
+  'cancer.html': 'save 70-85% compared to Western prices',
+  'orthopedics.html': 'save 70-85% compared to Western prices',
+  'ivf.html': 'save 70-85% compared to Western prices',
   'heart-failure.html': "CRT, ICD, LVAD & transplant at China's top cardiac centers",
   'car-t-therapy.html': 'approved CAR-T, satri-cel & trial access',
 };

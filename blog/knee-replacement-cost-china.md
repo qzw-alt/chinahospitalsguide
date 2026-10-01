@@ -200,7 +200,7 @@ Total knee replacement costs **$8,000-$12,000**, partial $5,000-$7,000, and resu
 Most patients get surgery **within 1-2 weeks of arrival** after a 24-48 hour records review. This is dramatically faster than the 12-18 month NHS wait in the UK.
 
 ### Is the quality of knee replacement in China good?
-Yes. Top hospitals are Grade A Class 3 (the highest tier) and many hold JCI or equivalent accreditation. Surgeons perform 300-500+ knee replacements per year, and hospitals use the same international implant brands (Zimmer, Stryker, DePuy, Smith & Nephew) as US hospitals. Surgical site infection rates are comparable to Western centers (approximately 1-2%).
+Yes. Top hospitals are Grade A Class 3 (the highest tier) and the top centres hold Grade 3A status, China’s highest hospital tier. Surgeons perform 300-500+ knee replacements per year, and hospitals use the same international implant brands (Zimmer, Stryker, DePuy, Smith & Nephew) as US hospitals. Surgical site infection rates are comparable to Western centers (approximately 1-2%).
 
 ### How do I choose between hospitals?
 The right choice depends on your case: complex or revision cases suit PUMCH or Zhujiang; minimally invasive and faster recovery favors Ruijin; lowest cost with modern robotics points to Shenzhen. A free case review matches your condition, budget, and travel route to 2-3 suitable hospitals with written quotes.
