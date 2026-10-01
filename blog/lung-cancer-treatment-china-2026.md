@@ -141,7 +141,7 @@ All four are top-tier oncology centers with international patient departments, E
 |---|---|
 | **Official English name** | Fudan University Shanghai Cancer Center |
 | **Specialties** | #2 oncology center nationally; lung cancer targeted therapy, immunotherapy, minimally invasive surgery; 180+ active clinical trials |
-| **International patient services** | Yes — JCI-accredited international department, English coordinators, medical record translation |
+| **International patient services** | Yes — international department, English coordinators, medical record translation |
 | **Cost range** | $16K – $30K lobectomy; $30K – $60K full course |
 | **Waiting time** | 2-4 weeks after records review |
 | **Why recommended** | Strong molecular testing and targeted/immunotherapy programs; ideal for stage III-IV patients whose plan centers on systemic therapy |

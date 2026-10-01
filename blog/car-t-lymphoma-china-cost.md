@@ -73,7 +73,7 @@ schema: |
           "name": "Is CAR-T for lymphoma safe in China?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At JCI-accredited or NMPA-certified centers, CAR-T for lymphoma is performed with outcomes comparable to international standards. Commercial products are NMPA-approved, trial products follow ICH-GCP guidelines, and international departments provide English-speaking care with on-site management of cytokine release syndrome (CRS) and ICU monitoring."
+            "text": "At Grade 3A or NMPA-certified centers, CAR-T for lymphoma is performed with outcomes comparable to international standards. Commercial products are NMPA-approved, trial products follow ICH-GCP guidelines, and international departments provide English-speaking care with on-site management of cytokine release syndrome (CRS) and ICU monitoring."
           }
         }
       ]
@@ -227,7 +227,7 @@ Most programs target **relapsed or refractory DLBCL** after at least two prior l
 **4-6 weeks in China**: apheresis (1 day) → manufacturing (2-4 weeks) → conditioning chemo (3-5 days) → infusion (1 day) → monitoring (10-14 days). Add 2-4 weeks before for visa and travel.
 
 ### Is CAR-T for lymphoma safe in China?
-At JCI-accredited or NMPA-certified centers, outcomes are comparable to international standards. Commercial products are NMPA-approved; trial products follow ICH-GCP guidelines. International departments provide English-speaking care, CRS management, and ICU monitoring on-site.
+At Grade 3A or NMPA-certified centers, outcomes are comparable to international standards. Commercial products are NMPA-approved; trial products follow ICH-GCP guidelines. International departments provide English-speaking care, CRS management, and ICU monitoring on-site.
 
 ---
 

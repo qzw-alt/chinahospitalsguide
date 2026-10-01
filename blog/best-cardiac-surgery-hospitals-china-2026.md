@@ -65,7 +65,7 @@ schema: |
           "name": "Is cardiac surgery in China safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Top Chinese cardiac centers report operative mortality rates for CABG around 1%, with each surgeon performing 200+ procedures per year. Fuwai, Anzhen, and Zhongshan are JCI-accredited or top-tier 3A hospitals with dedicated international patient departments, English-speaking coordinators, and ICU monitoring."
+            "text": "Top Chinese cardiac centers report operative mortality rates for CABG around 1%, with each surgeon performing 200+ procedures per year. Fuwai, Anzhen, and Zhongshan are Grade 3A hospitals with dedicated international patient departments, English-speaking coordinators, and ICU monitoring."
           }
         },
         {
@@ -151,7 +151,7 @@ schema: |
 | **Surgeon experience** | 200+ procedures per surgeon per year (vs 50-100 typical elsewhere) |
 | **Technology** | Da Vinci robots, intraoperative MRI, TAVR suites — same equipment as top US centers |
 | **Rankings** | All three rank in global top 50 for cardiac surgery (QS, U.S. News) |
-| **JCI / 3A status** | JCI-accredited or top-tier 3A hospitals with international departments |
+| **JCI / 3A status** | Grade 3A hospitals with international departments |
 
 ---
 
@@ -208,7 +208,7 @@ CABG costs **$15,000-$30,000** at top Chinese cardiac centers, vs $30,000-$60,00
 **2-4 weeks** for elective CABG after pre-evaluation, vs 3-6 months in many public systems. Emergency cases are handled immediately. Add 7-14 days of pre-op workup after arrival.
 
 ### Is cardiac surgery in China safe?
-Top centers report **CABG operative mortality around 1%** (vs 2-3% international standard), with surgeons performing 200+ procedures per year. Fuwai, Anzhen, and Zhongshan are JCI-accredited or top-tier 3A hospitals with English-speaking international departments and full ICU support.
+Top centers report **CABG operative mortality around 1%** (vs 2-3% international standard), with surgeons performing 200+ procedures per year. Fuwai, Anzhen, and Zhongshan are Grade 3A hospitals with English-speaking international departments and full ICU support.
 
 ### Can I get minimally invasive or robotic heart surgery in China?
 Yes. Zhongshan specializes in keyhole bypass and valve surgery; Anzhen uses Da Vinci robots. TAVR is available at Fuwai, Anzhen, and West China Hospital — all with 500+ procedures of experience.

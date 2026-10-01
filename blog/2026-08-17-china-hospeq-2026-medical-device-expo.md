@@ -68,7 +68,7 @@ schema: |
           "name": "Is equipment used in Chinese hospitals safe and modern?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tier-1 Chinese hospitals use NMPA-approved equipment — a mix of international and domestic devices — often the same platforms available in developed markets. JCI-accredited or Grade 3A hospitals with modern imaging, robotic surgery, and intensive-care equipment report outcomes comparable to international benchmarks for eligible patients."
+            "text": "Tier-1 Chinese hospitals use NMPA-approved equipment — a mix of international and domestic devices — often the same platforms available in developed markets. Grade 3A hospitals with modern imaging, robotic surgery, and intensive-care equipment report outcomes comparable to international benchmarks for eligible patients."
           }
         }
       ]
@@ -162,7 +162,7 @@ Alongside the exhibition floor, forums covered cross-border medical collaboratio
 Two implications are worth understanding:
 
 1. **Cost.** Domestic innovation in imaging, robotics, and diagnostics lowers equipment costs at Chinese hospitals — one structural reason treatment in China often runs **40-80% below US or Western European prices** while using comparable, and in some niches newer, technology.
-2. **Quality floor.** Tier-1 hospitals in China run NMPA-approved equipment — a mix of the same international platforms used in developed markets plus locally produced systems that now also export to the Middle East, Africa, and Asia. JCI-accredited or Grade 3A hospitals combine this with international patient departments, English-speaking coordination, and visa support.
+2. **Quality floor.** Tier-1 hospitals in China run NMPA-approved equipment — a mix of the same international platforms used in developed markets plus locally produced systems that now also export to the Middle East, Africa, and Asia. Grade 3A hospitals combine this with international patient departments, English-speaking coordination, and visa support.
 
 For patients researching advanced care — oncology, cardiology, orthopedics, or robotics-assisted surgery — the practical takeaway is that China's hospitals increasingly offer the same technology you would find in a US or European center, at a fraction of the price.
 
@@ -185,7 +185,7 @@ Domestic innovation in imaging, robotics, and AI diagnostics **lowers hospital e
 **United Imaging** and **Neusoft Medical** showcased new imaging and diagnostic systems; exhibitors spanned imaging, surgical robots, AI diagnostics, IVD, rehabilitation, and medical software.
 
 ### Is equipment in Chinese hospitals safe and modern?
-Tier-1 hospitals use **NMPA-approved equipment** — international and domestic platforms, often the same as developed markets — with JCI-accredited or Grade 3A hospitals reporting outcomes comparable to international benchmarks for eligible patients.
+Tier-1 hospitals use **NMPA-approved equipment** — international and domestic platforms, often the same as developed markets — with Grade 3A hospitals reporting outcomes comparable to international benchmarks for eligible patients.
 
 ---
 

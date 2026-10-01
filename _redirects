@@ -1,4 +1,8 @@
 # 301 redirects for legacy phantom URLs
+# 2026-10-01: JCI 指南一文撤下 —— 它的核心是按城市逐家断言具名医院持有 JCI 认证，
+# 而我们的目录数据里只有 4 家 jci=true（57 家里 grade_3a 与 international 才是全覆盖的口径）。
+# 零曝光，撤下成本最低；改指向方法论页，那里讲的是我们真实的选院标准。
+/blog/jci-accredited-hospitals-china.html /how-we-choose-hospitals.html 301
 /blog/why-medical-tourism-coordinator-china.html /contact-new.html 301
 /blog/spinal-surgery-cost-china.html /blog/spine-surgery-cost-china.html 301
 /blog/china-medical-visa-guide.html /blog/china-medical-visa-guide-2026.html 301

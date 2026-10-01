@@ -88,7 +88,7 @@ const blogGroups = {
   guide: [
     'choose-hospital-china-guide', 'how-to-choose-hospital-china-guide', 'choose-hospital-china',
     'medical-guide-seeking-treatment-china', 'how-to-book-hospital-appointment-china',
-    'jci-accredited-hospitals-china', 'china-medical-visa-guide-2026', 'cost-comparison-procedures',
+    'china-medical-visa-guide-2026', 'cost-comparison-procedures',
     'china-vs-usa-medical-costs-2026', 'how-to-prepare-medical-travel-china',
     'foreigners-guide-healthcare-china', 'best-hospitals-china-international-patients',
     'top-10-questions-medical-tourism-china', 'why-choose-medical-tourism-agency-china',

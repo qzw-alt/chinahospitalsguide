@@ -48,7 +48,7 @@ schema: |
           "name": "Is heart surgery quality comparable between China and Singapore?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At top-tier centers, yes. Fuwai Hospital (Beijing), Anzhen Hospital (Beijing), and Zhongshan Hospital (Shanghai) report CABG operative mortality around 1%, comparable to National Heart Centre Singapore. Fuwai performs more cardiovascular surgeries per year than any hospital in Asia. Both countries have JCI-accredited hospitals with international patient departments."
+            "text": "At top-tier centers, yes. Fuwai Hospital (Beijing), Anzhen Hospital (Beijing), and Zhongshan Hospital (Shanghai) report CABG operative mortality around 1%, comparable to National Heart Centre Singapore. Fuwai performs more cardiovascular surgeries per year than any hospital in Asia. Both countries have Grade 3A hospitals with international patient departments."
           }
         },
         {
@@ -78,7 +78,7 @@ schema: |
 | **Valve replacement cost** | $12K – $20K | $25K – $50K |
 | **TAVR (transcatheter valve) cost** | $18K – $30K | $40K – $70K |
 | **Waiting time (elective)** | 2-4 weeks | 4-8 weeks (private); longer in public system |
-| **Hospital quality** | Fuwai, Anzhen, Zhongshan — CABG mortality ~1%; JCI-accredited or top-tier 3A | National Heart Centre Singapore, Mount Elizabeth, Gleneagles — JCI-accredited, high international standards |
+| **Hospital quality** | Fuwai, Anzhen, Zhongshan — CABG mortality ~1%; Grade 3A | National Heart Centre Singapore, Mount Elizabeth, Gleneagles — Grade 3A, high international standards |
 | **English language support** | English at international departments of top hospitals | English-first across the entire system |
 | **Visa difficulty** | Medical visa (S2/M) with hospital invitation letter; visa-free entry for many nationalities | Short-term visit pass; medical treatment arrangements via hospitals |
 | **Travel distance (from SE Asia)** | ~5-6 hours flight to Beijing/Shanghai/Guangzhou | ~1-3 hours flight |
@@ -115,7 +115,7 @@ Both countries deliver world-class cardiac care, but the strengths differ:
 - **Reported mortality:** Fuwai, Anzhen, and Zhongshan report CABG operative mortality around 1%, versus a 2-3% international standard. National Heart Centre Singapore reports comparable outcomes.
 - **Complex cases:** Anzhen Hospital (Beijing) originated the "Sun procedure" for total aortic arch replacement — complex aortic cases that some hospitals decline are routine there. Singapore's strength is in consistent, standardized care across a compact system.
 - **Technology:** Da Vinci robotic systems, TAVR suites, and hybrid operating rooms are standard at both countries' leading centers.
-- **Accreditation:** Singapore's major hospitals are JCI-accredited. In China, the top cardiac centers are JCI-accredited or top-tier Grade 3A hospitals with dedicated international departments.
+- **Accreditation:** Singapore's major hospitals are Grade 3A. In China, the top cardiac centers are Grade 3A hospitals with dedicated international departments.
 
 **Honest caveat:** Singapore's entire system operates in English, which removes a layer of complexity for English-speaking patients. In China, you'll rely on the international department's coordinators and interpreters — fine at Fuwai, Anzhen, and Zhongshan, but worth knowing before you go.
 
@@ -184,7 +184,7 @@ Neither choice is wrong — they fit different budgets and preferences. A case r
 **China — by roughly 50%.** CABG: $15,000-$30,000 in China vs $30,000-$60,000 in Singapore. Valve replacement: $12,000-$20,000 vs $25,000-$50,000. TAVR: $18,000-$30,000 vs $40,000-$70,000. (2026 estimates based on published data.)
 
 ### Is heart surgery quality comparable between China and Singapore?
-**Yes, at top-tier centers.** Fuwai, Anzhen, and Zhongshan report CABG mortality around 1% — comparable to Singapore's National Heart Centre. Both countries have JCI-accredited hospitals; China's advantage is procedure volume, Singapore's is system-wide English fluency.
+**Yes, at top-tier centers.** Fuwai, Anzhen, and Zhongshan report CABG mortality around 1% — comparable to Singapore's National Heart Centre. Both countries have Grade 3A hospitals; China's advantage is procedure volume, Singapore's is system-wide English fluency.
 
 ### Which country has shorter wait times for heart surgery?
 **China.** Elective bypass in China can be scheduled 2-4 weeks after remote pre-evaluation, versus 4-8 weeks at private Singapore hospitals and longer queues in Singapore's public system.

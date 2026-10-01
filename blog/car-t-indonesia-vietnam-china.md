@@ -107,7 +107,7 @@ CAR-T therapy is not yet commercially available in Indonesia or Vietnam. Patient
 
 | Option | Pros | Cons | 2026 Cost (USD) |
 |---|---|---|---|
-| **Singapore** | Closest to home; high English / Bahasa Indonesia / Vietnamese language coverage; JCI-accredited | CAR-T only available at 1-2 centers; mostly commercial pricing | $280K – $400K |
+| **Singapore** | Closest to home; high English / Bahasa Indonesia / Vietnamese language coverage; Grade 3A | CAR-T only available at 1-2 centers; mostly commercial pricing | $280K – $400K |
 | **China** | 7 approved products; commercial + trial pricing; multiple Tier-1 cities with direct flights from Jakarta / Ho Chi Minh | Visa required for most patients (some nationalities visa-free) | $30K – $151K |
 | **India** | Lowest commercial pricing globally; English widely spoken | Limited BCMA / Claudin18.2 access; fewer approved products; travel via connecting flight | $50K – $120K |
 

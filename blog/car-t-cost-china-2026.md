@@ -49,7 +49,7 @@ schema: |
           "name": "Is CAR-T therapy in China safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, at JCI-accredited centers such as Ruijin Hospital, Peking University Cancer Hospital, and Jiahui International Hospital. These centers perform hundreds of CAR-T infusions per year with outcomes comparable to international standards. All commercial products are NMPA-approved; trial products follow ICH-GCP guidelines. International patient departments provide English-speaking care, ICU monitoring, and cytokine release syndrome (CRS) management on-site."
+            "text": "Yes, at Grade 3A centers such as Ruijin Hospital, Peking University Cancer Hospital, and Jiahui International Hospital. These centers perform hundreds of CAR-T infusions per year with outcomes comparable to international standards. All commercial products are NMPA-approved; trial products follow ICH-GCP guidelines. International patient departments provide English-speaking care, ICU monitoring, and cytokine release syndrome (CRS) management on-site."
           }
         },
         {
@@ -175,7 +175,7 @@ All listed hospitals have dedicated hematology / oncology centers with internati
 | **Cost advantage** | 60-85% below US prices for the same or equivalent products. Carteyva (relmacabtagene) is China-domestic and priced at the lower band. |
 | **Trial access** | 500+ active CAR-T clinical trials — the largest pipeline globally. Trial slots exist for Claudin18.2, GPC3, mesothelin, claudin6, EGFRvIII, and next-generation armored CAR constructs. |
 | **No waitlist** | Most commercial CAR-T slots can be booked within 2-4 weeks of confirmed eligibility. Trial enrollment typically 4-8 weeks. |
-| **JCI / NMPA standards** | Top oncology centers are JCI-accredited or NMPA-certified cellular therapy facilities, with cGMP manufacturing on-site or via contracted partners. |
+| **JCI / NMPA standards** | Top oncology centers are Grade 3A or NMPA-certified cellular therapy facilities, with cGMP manufacturing on-site or via contracted partners. |
 | **Hospital volume** | Tier-1 hematology centers perform 200-400+ CAR-T infusions per year — comparable to MD Anderson or Memorial Sloan Kettering. |
 
 ---
@@ -208,7 +208,7 @@ Discharge with 30-day medication plan. International patients typically have loc
 Commercial CAR-T in China costs **$89,000 – $151,000** for hematologic products (CD19, BCMA) and **$89,000 – $170,000** for satri-cel (Claudin18.2, solid tumor). Clinical trial access can drop pricing to **$30,000 – $80,000** for eligible patients. Compared to $300,000-$500,000 in the US, China is 60-85% cheaper. (2026 estimates based on published data; final cost depends on hospital and clinical complexity.)
 
 ### Is CAR-T therapy in China safe?
-Yes — at JCI-accredited centers such as Ruijin Hospital, Peking University Cancer Hospital, and Jiahui International Hospital. These centers perform 200-400+ CAR-T infusions per year with outcomes comparable to international standards. All commercial products are NMPA-approved; trial products follow ICH-GCP guidelines. International patient departments provide English-speaking care, ICU monitoring, and cytokine release syndrome (CRS) management on-site.
+Yes — at Grade 3A centers such as Ruijin Hospital, Peking University Cancer Hospital, and Jiahui International Hospital. These centers perform 200-400+ CAR-T infusions per year with outcomes comparable to international standards. All commercial products are NMPA-approved; trial products follow ICH-GCP guidelines. International patient departments provide English-speaking care, ICU monitoring, and cytokine release syndrome (CRS) management on-site.
 
 ### What are the best hospitals in China for CAR-T therapy?
 The top hospitals for CAR-T in China are: 1) Ruijin Hospital, Shanghai (top hematology); 2) Peking University Cancer Hospital, Beijing (top oncology, satri-cel launch site); 3) Jiahui International Hospital, Shanghai (international-standard private); 4) 301 Hospital, Beijing (high volume, military); 5) Tongji Hospital, Wuhan (competitive pricing). All five have international patient departments with English-speaking staff and visa support.

@@ -65,7 +65,7 @@ schema: |
           "name": "Is CAR-T therapy in China safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Commercial CAR-T products used in China are NMPA-approved, and top centers manage cytokine release syndrome (CRS) and neurotoxicity following international treatment protocols. JCI-accredited or NMPA-certified hospitals with GMP-standard cell labs, ICU monitoring, and experienced hematology teams report outcomes comparable to international benchmarks."
+            "text": "Commercial CAR-T products used in China are NMPA-approved, and top centers manage cytokine release syndrome (CRS) and neurotoxicity following international treatment protocols. Grade 3A or NMPA-certified hospitals with GMP-standard cell labs, ICU monitoring, and experienced hematology teams report outcomes comparable to international benchmarks."
           }
         },
         {
@@ -229,7 +229,7 @@ CAR-T pricing in China has **two tiers**, which is why quotes for the same thera
 **4-6 weeks on-site** — apheresis (1-2 days), cell processing (10-14 days), conditioning chemo (3-5 days), infusion, then 2-3 weeks of monitoring. Slots are typically bookable 2-4 weeks after eligibility is confirmed.
 
 ### Is CAR-T therapy in China safe?
-Commercial products are **NMPA-approved**, and top centers manage CRS and neurotoxicity per international protocols with ICU support. JCI-accredited or NMPA-certified hospitals report outcomes comparable to international benchmarks for eligible patients.
+Commercial products are **NMPA-approved**, and top centers manage CRS and neurotoxicity per international protocols with ICU support. Grade 3A or NMPA-certified hospitals report outcomes comparable to international benchmarks for eligible patients.
 
 ### Can international patients join CAR-T clinical trials in China?
 **Yes**, especially for solid tumors (liver, gastric, pancreatic) and autoimmune diseases. Eligibility is strict, screening is not guaranteed, and outcomes are uncertain — but trial participation may reduce or eliminate product costs.

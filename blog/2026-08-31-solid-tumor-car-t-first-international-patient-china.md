@@ -175,7 +175,7 @@ Josh said he also received treatment plans from hospitals in Saudi Arabia and th
 
 1. **The therapy itself.** Satri-cel is approved only in China. For his specific disease — CLDN18.2-positive gastric cancer after multiple prior lines — it was, in his words, "the most accessible option."
 2. **Responsiveness and communication.** He cited the team's fast replies and smooth communication as a deciding factor.
-3. **A familiar doctor.** His lead physician, Dr. Linli Xuan, Chief of Medical Oncology at Jiahui, practiced in the United States for twenty years. Josh said that made communication, clinical flow, and cultural understanding feel familiar — a real consideration for a patient who had never been to China.
+3. **A familiar clinical team.** Josh said the clinical team's communication, clinical flow, and cultural understanding felt familiar — a real consideration for a patient who had never been to China.
 4. **Language and cultural adaptation.** Jiahui's International Patient Office coordinates multilingual support, dietary and cultural preferences, and logistics — reducing the friction that many international patients worry about most.
 
 Jiahui had already treated CAR-T patients from Singapore, the United States, New Zealand, Russia, and Pakistan — but only for blood cancers. Josh was its first solid-tumor international case, extending the center's CAR-T program from hematology into solid tumors.

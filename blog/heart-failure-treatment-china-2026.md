@@ -66,7 +66,7 @@ schema: |
           "name": "Which hospital is best for advanced heart failure in China?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Foshan Fosun Chancheng Hospital is a JCI-accredited, Grade 3A hospital with a dedicated international medical center and multilingual, halal-friendly care — a strong choice for Southeast Asian patients. Fu Wai Hospital (Beijing) is China's number-one cardiology center, and Anzhen (Beijing), Zhongshan (Shanghai), Guangdong Provincial People's Hospital (Guangzhou) and Xijing (Xi'an) lead in device therapy and transplant."
+            "text": "Foshan Fosun Chancheng Hospital is a Grade 3A hospital with a dedicated international medical center and multilingual, halal-friendly care — a strong choice for Southeast Asian patients. Fu Wai Hospital (Beijing) is China's number-one cardiology center, and Anzhen (Beijing), Zhongshan (Shanghai), Guangdong Provincial People's Hospital (Guangzhou) and Xijing (Xi'an) lead in device therapy and transplant."
           }
         },
         {
@@ -148,7 +148,7 @@ Two numbers stand out. The device tier (ICD, CRT, CCM) sits in a narrow $13,000 
 
 Different centers lead at different stages, and matching the stage to the hospital matters more than picking a single "best" name.
 
-- **Foshan Fosun Chancheng Hospital** (Foshan, near Guangzhou) — a JCI-accredited, Grade 3A hospital with a dedicated international medical center serving 124+ countries, multilingual staff, and halal-meal and prayer-room support. A strong entry point for Southeast Asian patients, including Malaysia, for assessment and device therapy. See [Fosun Chancheng](/hospitals/fosun-chancheng-hospital/).
+- **Foshan Fosun Chancheng Hospital** (Foshan, near Guangzhou) — a Grade 3A hospital with a dedicated international medical center serving 124+ countries, multilingual staff, and halal-meal and prayer-room support. A strong entry point for Southeast Asian patients, including Malaysia, for assessment and device therapy. See [Fosun Chancheng](/hospitals/fosun-chancheng-hospital/).
 - **Fu Wai Hospital** (Beijing) — China's national cardiovascular center, around 18,000+ cardiac surgeries a year across device, valve, and transplant work. See [Fu Wai](/hospitals/fuwai-hospital/).
 - **Anzhen Hospital** (Beijing) — a high-volume cardiovascular center with a dedicated heart-failure and device program. See [Anzhen](/hospitals/anzhen-hospital/).
 - **Zhongshan Hospital** (Shanghai) — strong in valve and structural heart intervention alongside heart failure. See [Zhongshan](/hospitals/zhongshan-hospital-shanghai/).
@@ -202,7 +202,7 @@ An **ICD** protects against sudden cardiac death. **CRT** re-coordinates a poorl
 Reference prices: CRT-D about $20,600, single-chamber ICD about $13,750, dual-chamber ICD about $16,400, CCM about $27,500 and LVAD about $123,600. CABG runs $12,000–$18,000 and valve replacement $10,000–$15,000. Final quotes depend on the device and your clinical complexity.
 
 ### Which hospital is best for advanced heart failure in China?
-Foshan Fosun Chancheng is a JCI-accredited, Grade 3A hospital with a dedicated international medical center and multilingual, halal-friendly care, a strong choice for Southeast Asian patients. Fu Wai (Beijing) is China's number-one cardiology center, and Anzhen (Beijing), Zhongshan (Shanghai), Guangdong Provincial People's Hospital (Guangzhou) and Xijing (Xi'an) lead in device therapy and transplant.
+Foshan Fosun Chancheng is a Grade 3A hospital with a dedicated international medical center and multilingual, halal-friendly care, a strong choice for Southeast Asian patients. Fu Wai (Beijing) is China's number-one cardiology center, and Anzhen (Beijing), Zhongshan (Shanghai), Guangdong Provincial People's Hospital (Guangzhou) and Xijing (Xi'an) lead in device therapy and transplant.
 
 ### Do you offer heart transplant for international patients?
 Heart transplant and LVAD are available at China's top cardiac centers, coordinated case by case. Eligibility, timing and cost are confirmed after a multidisciplinary review of your records.
