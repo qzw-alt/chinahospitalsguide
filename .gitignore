@@ -123,6 +123,7 @@ config/
 reports/
 # Patient records and unpublished drafts — PHI, must never be committed or published
 patients/
+clients/
 drafts/
 
 # Internal ops — pricing strategy, keyword DB, outreach templates, tool state
