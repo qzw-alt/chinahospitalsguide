@@ -18,6 +18,7 @@
     {{ payButton(site.paypalButtons.mdtReview, 499, "mdt-review", "MDT Review", "Reserve at $499 &#8594;") }}
 #}
 {% macro payButton(buttonId, amount, itemId, itemName, reserveText) %}
+{% set consent %}<p class="pay-consent" style="margin:14px 0 0;font-size:0.82rem;line-height:1.55;color:#7c8798;">By completing payment you agree to our <a href="/terms.html" style="color:#1e3c72;font-weight:600;text-decoration:none;">Terms of Service</a>, including the <a href="/pricing.html#refund" style="color:#1e3c72;font-weight:600;text-decoration:none;">refund terms</a> for your chosen service.</p>{% endset %}
 {% if buttonId %}
 <div id="paypal-container-{{ buttonId }}" style="margin-top:24px;"></div>
 <script>
@@ -64,6 +65,7 @@
     render();
 })();
 </script>
+{{ consent | safe }}
 {% else %}
 <a id="reserve-{{ itemId }}" href="contact.html?paid=1&amp;source=pricing&amp;plan={{ itemId }}" class="cta-button">{{ reserveText | safe }}</a>
 <script>
@@ -76,5 +78,6 @@
     }
 })();
 </script>
+{{ consent | safe }}
 {% endif %}
 {% endmacro %}
