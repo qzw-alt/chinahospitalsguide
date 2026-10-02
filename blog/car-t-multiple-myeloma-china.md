@@ -210,7 +210,7 @@ All listed hospitals have dedicated hematology departments with international pa
 
 A 61-year-old patient from Southeast Asia with multiple myeloma — relapsed after a proteasome inhibitor, an immunomodulatory drug, and an anti-CD38 antibody — was assessed at Lu Daopei Hospital in Beijing. BCMA expression was confirmed from a fresh bone marrow biopsy. He received a commercial BCMA CAR-T, completed apheresis and infusion within five weeks, and was discharged with a 30-day medication plan. Follow-up labs at 3 and 6 months were coordinated between his local hematologist and the Lu Daopei team via tele-consult.
 
-> Individual results vary. Outcomes depend on disease biology, prior treatment, and eligibility. A hematologist at the hospital will evaluate your case and recommend the appropriate route. More patient journeys: [Maria's case at Shanghai Ninth People's Hospital](/stories/maria-r.html) · [David's lung cancer treatment](/blog/patient-story-david-lung-cancer.html).
+> Individual results vary. Outcomes depend on disease biology, prior treatment, and eligibility. A hematologist at the hospital will evaluate your case and recommend the appropriate route. More patient journeys: [Maria's case at Shanghai Ninth People's Hospital](/stories/maria-r.html).
 
 ---
 

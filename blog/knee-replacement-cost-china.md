@@ -187,7 +187,7 @@ All four are Grade A, Class 3 (top-tier) public hospitals with international pat
 
 **Maria from Spain — bilateral knee replacement in Beijing.** Facing a 2+ year public-system wait in Spain or €40,000 for private surgery, Maria had both knees replaced in Beijing within 6 weeks of her first inquiry. Total cost was $15,000 — less than one knee would have cost in Spain.
 
-> More patient journeys: [Margaret's cataract surgery in Shanghai](/blog/patient-story-margaret-cataract.html) · [David's lung cancer treatment](/blog/patient-story-david-lung-cancer.html)
+
 
 ---
 

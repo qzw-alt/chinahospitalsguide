@@ -175,7 +175,7 @@ schema: |
 
 Klaus M., a patient from Munich, Germany, was told his aortic dissection was inoperable at his local hospital. He sent his scans to Anzhen Hospital in Beijing, which accepted the case remotely. A 4-hour Sun procedure was performed, and he was discharged in two weeks. Total cost: $35,000 — a procedure his home hospital wouldn't even attempt.
 
-> More patient journeys: [Margaret's cataract surgery in Shanghai](/blog/patient-story-margaret-cataract.html) · [David's lung cancer treatment](/blog/patient-story-david-lung-cancer.html)
+
 
 ---
 

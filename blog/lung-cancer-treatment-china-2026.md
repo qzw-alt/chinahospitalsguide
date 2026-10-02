@@ -181,7 +181,7 @@ All four are top-tier oncology centers with international patient departments, E
 
 Maria T., 52, from Barcelona, was diagnosed with Stage IV non-small cell lung cancer (NSCLC) — EGFR mutation negative, PD-L1 TPS 60%. Her Spanish oncologists recommended chemotherapy but noted that combination immunotherapy would cost an estimated €90,000+ out of pocket under local protocols. At Fudan University Shanghai Cancer Center, she received a PD-1-based regimen with molecular profiling support. Her full treatment course in China came in around $40,000, and follow-up scans were coordinated between Fudan and her oncologist in Spain via tele-consult.
 
-> More patient journeys: [David's lung cancer treatment in China](/blog/patient-story-david-lung-cancer.html) · [Margaret's cataract surgery in Shanghai](/blog/patient-story-margaret-cataract.html)
+
 
 ---
 

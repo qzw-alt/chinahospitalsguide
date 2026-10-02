@@ -208,7 +208,7 @@ All listed hospitals have dedicated hematology departments with international pa
 
 A 58-year-old patient from Southeast Asia with relapsed DLBCL — after two prior chemotherapy lines failed — was assessed at Ruijin Hospital in Shanghai. She enrolled in a CD19 CAR-T trial, completed apheresis and infusion within five weeks, and was discharged with a 30-day medication plan. Follow-up scans at 3 and 6 months were coordinated between her local oncologist and the Ruijin team via tele-consult.
 
-> More patient journeys: [Margaret's cataract surgery in Shanghai](/blog/patient-story-margaret-cataract.html) · [David's lung cancer treatment](/blog/patient-story-david-lung-cancer.html)
+
 
 ---
 
