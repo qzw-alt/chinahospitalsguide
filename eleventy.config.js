@@ -51,8 +51,6 @@ module.exports = function(eleventyConfig) {
   // so every social preview and AI crawler fetched a 404 for the site's share image.
   eleventyConfig.addPassthroughCopy("og-image.webp");
   eleventyConfig.addPassthroughCopy("og-image.jpg");
-  eleventyConfig.addPassthroughCopy("CNAME");
-  eleventyConfig.addPassthroughCopy(".nojekyll");
   eleventyConfig.addPassthroughCopy("robots.txt");
   eleventyConfig.addPassthroughCopy("_redirects");
   eleventyConfig.addPassthroughCopy("sitemap.xml");
