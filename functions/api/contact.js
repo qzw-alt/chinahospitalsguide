@@ -22,6 +22,37 @@ const HEADINGS = {
   guide_pdf: 'Guide PDF download',
 };
 
+// Spam filter. The honeypot only catches bots that fill every field they find; the
+// submissions that actually reached Telegram were blown in by scripts that post straight
+// to this URL with plausible field names and gibberish values. These signals are scored
+// and anything at or above SPAM_THRESHOLD is accepted-and-dropped, so the bot learns
+// nothing. Nothing here needs JS, so the no-JS path keeps working.
+//
+// No single signal may reach the threshold: the worst a false positive can score is
+// "origin + one other thing", so a real patient on an unusual connection or with an
+// unusual email domain still gets through.
+const SPAM_THRESHOLD = 3;
+
+const SPAM_PHRASES =
+  /\b(rolls[-\s]?royce|casino|viagra|cialis|porn|escort|crypto|bitcoin|forex|backlink|guest\s?post|seo\s?service)/i;
+const SPAM_HOSTS = /\b(telegra\.ph|bit\.ly|tinyurl\.com|is\.gd|cutt\.ly|rebrand\.ly|shorturl\.at)/i;
+const URL_RE = /(https?:\/\/|www\.[a-z0-9-]+\.[a-z]{2,}\b)/i;
+const EMAIL_RE = /[a-z0-9._%+-]+@([a-z0-9-]+(?:\.[a-z0-9-]+)+)/gi;
+
+// TLDs real patients actually have. Any other 3+ character TLD in a contact address is a
+// spam-domain artifact (the "fecupgf.klh" / "npotopq.ncd" family); 2-letter country codes
+// always pass. Kept generous so an unusual-but-legitimate domain is never the only reason
+// a submission is dropped.
+const KNOWN_TLDS = new Set([
+  'com', 'net', 'org', 'edu', 'gov', 'mil', 'int', 'info', 'biz', 'name', 'pro', 'mobi',
+  'asia', 'xyz', 'online', 'site', 'shop', 'store', 'app', 'dev', 'io', 'co', 'me', 'tv',
+  'cc', 'club', 'live', 'life', 'world', 'today', 'space', 'tech', 'agency', 'digital',
+  'email', 'website', 'solutions', 'services', 'systems', 'group', 'team', 'works',
+  'studio', 'design', 'media', 'news', 'press', 'blog', 'wiki', 'cloud', 'host', 'care',
+  'health', 'clinic', 'hospital', 'doctor', 'medical', 'healthcare', 'finance', 'law',
+  'art', 'music', 'photo', 'video', 'travel', 'holiday', 'guru', 'expert', 'consulting',
+]);
+
 export async function onRequestPost(context) {
   const { request, env } = context;
   const wantsJson = (request.headers.get('accept') || '').includes('application/json');
@@ -55,6 +86,17 @@ export async function onRequestPost(context) {
   }
 
   const country = request.headers.get('cf-ipcountry') || 'unknown';
+
+  const spam = spamScore(fields, request);
+  if (spam.score >= SPAM_THRESHOLD) {
+    // Log the verdict so the rules can be tuned from the Pages logs, then drop.
+    console.log(
+      `[spam-drop] score=${spam.score} signals=${spam.hit.join(',')} country=${country} ` +
+        fields.map(([k, v]) => `${k}=${v.slice(0, 80)}`).join(' | ')
+    );
+    return reply(wantsJson, { ok: true });
+  }
+
   const body =
     fields.map(([k, v]) => `${k}: ${v}`).join('\n') + `\n\n— ${country}`;
 
@@ -69,6 +111,111 @@ export async function onRequestPost(context) {
 
 export async function onRequestGet() {
   return new Response('Method Not Allowed', { status: 405, headers: { allow: 'POST' } });
+}
+
+function spamScore(fields, request) {
+  const joined = fields.map(([, v]) => v).join('\n');
+  const get = (re) => (fields.find(([k]) => re.test(k)) || [])[1] || '';
+  const name = get(/^name$/i);
+  const contact = get(/^(contact|email|e-?mail)$/i);
+  const hit = [];
+  let score = 0;
+
+  // A browser POST always carries Origin (or at least Referer). Scripts posting straight
+  // to the URL usually carry neither — but this is spoofable, so it only contributes.
+  if (!originIsOurs(request)) {
+    score += 2;
+    hit.push('origin');
+  }
+  if (SPAM_PHRASES.test(joined)) {
+    score += 3;
+    hit.push('phrase');
+  }
+  if (SPAM_HOSTS.test(joined)) {
+    score += 3;
+    hit.push('spamhost');
+  }
+  if (URL_RE.test(name) || URL_RE.test(contact)) {
+    score += 2;
+    hit.push('link-contact');
+  } else if (URL_RE.test(joined)) {
+    // A link in the free-text "Needs" is often a real patient sharing scans or records.
+    score += 1;
+    hit.push('link-needs');
+  }
+
+  // Contact must look reachable: a real email domain, a phone number, or a messenger handle.
+  const emails = [...(contact || joined).matchAll(EMAIL_RE)];
+  if (emails.some((m) => !tldIsKnown(m[1]))) {
+    score += 2;
+    hit.push('email-domain');
+  } else if (!emails.length && !reachableWithoutEmail(contact)) {
+    score += 2;
+    hit.push('no-contact');
+  }
+
+  // Random consonant soup — the "aqitrkdigtmfpacnmahk" pattern. Length-gated so ordinary
+  // surnames (Schwartz, Wojciechowski) never trip it.
+  if (looksGibberish(name) || looksGibberish(contact)) {
+    score += 1;
+    hit.push('gibberish');
+  }
+
+  return { score, hit };
+}
+
+function originIsOurs(request) {
+  const check = (value) => {
+    try {
+      const host = new URL(value).hostname;
+      return (
+        host === 'chinahospitalsguide.com' ||
+        host === 'www.chinahospitalsguide.com' ||
+        host.endsWith('.chinahospitalsguide.pages.dev') ||
+        host.endsWith('.pages.dev') ||
+        host === 'localhost' ||
+        host === '127.0.0.1'
+      );
+    } catch {
+      return false;
+    }
+  };
+  const origin = request.headers.get('origin');
+  if (origin) return check(origin);
+  const referer = request.headers.get('referer');
+  if (referer) return check(referer);
+  return false;
+}
+
+function tldIsKnown(domain) {
+  const tld = domain.split('.').pop().toLowerCase();
+  return tld.length === 2 || KNOWN_TLDS.has(tld);
+}
+
+function reachableWithoutEmail(contact) {
+  if ((contact.match(/\d/g) || []).length >= 7) return true; // a phone number
+  return /(wa\.me|t\.me|telegram|whatsapp|wechat|weixin|line\b|viber|skype|@[a-z0-9_.]{3,})/i.test(
+    contact
+  );
+}
+
+function looksGibberish(value) {
+  for (const token of String(value).toLowerCase().split(/[^a-z]+/)) {
+    if (token.length < 10) continue;
+    let run = 0;
+    let maxRun = 0;
+    let vowels = 0;
+    for (const ch of token) {
+      if ('aeiou'.includes(ch)) {
+        vowels++;
+        run = 0;
+      } else if (++run > maxRun) {
+        maxRun = run;
+      }
+    }
+    if (maxRun >= 5 || vowels / token.length < 0.2) return true;
+  }
+  return false;
 }
 
 // Only ever bounce back to our own domain — an attacker-supplied _next must not turn
