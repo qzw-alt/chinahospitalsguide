@@ -337,12 +337,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://chinahospitalsguide.com/blog/china-obesity-drug-prices-2026/</loc>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://chinahospitalsguide.com/blog/china-orthopedic-hospital-rankings-2026</loc>
     <lastmod>2026-10-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -813,6 +807,12 @@
   <url>
     <loc>https://chinahospitalsguide.com/blog/top-10-questions-medical-tourism-china</loc>
     <lastmod>2026-10-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://chinahospitalsguide.com/blog/weight-loss-drugs-china-2026/</loc>
+    <lastmod>2026-10-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
