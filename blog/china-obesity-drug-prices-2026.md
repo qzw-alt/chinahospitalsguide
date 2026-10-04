@@ -1,23 +1,23 @@
 ---
 layout: blog-post.njk
-title: "China's Obesity Drugs Just Repriced: 80% Cuts, a China-First Drug, and the Catch for Patients Outside China"
-description: "China cut tirzepatide and semaglutide prices by up to 80% from January 2026, and approved mazdutide, the world's first GCG/GLP-1 obesity drug. The numbers, and the limits."
-kicker: "China Obesity Drug Pricing"
-subtitle: "In January 2026 the price of the two most-used weight-loss drugs in China fell by up to 80% in a single step, and a dual-target obesity drug approved in China first went on sale. Here are the actual figures, what is still in the pipeline, and the five things this does not mean if you live somewhere else."
+title: "Weight-Loss Drugs in China 2026: What the Phase III Data Show, the China-First Drug, and What They Cost"
+description: "China's obesity drug candidates now report around 19% weight loss in Phase III. The 2026 data, tolerability, the China-first mazdutide, and what treatment costs."
+kicker: "Weight-Loss Drugs in China"
+subtitle: "China's own obesity drugs have reached the point where the interesting question is no longer whether they work, but how their numbers compare with the drugs already prescribed in the West. Here are the Phase III results as published, the tolerability data, the drug China approved first, and what a course costs."
 date: 2026-10-04
 updated: 2026-10-04
 sources:
-  - "National Medical Products Administration (NMPA) — mazdutide injection approval announcement, 27 June 2025"
-  - "China national medical insurance price adjustments effective 1 January 2026 (tirzepatide); provincial platform updates, December 2025 (semaglutide)"
-  - "EASD 2026 (62nd Annual Meeting, Milan) — late-breaking abstract, BGM0504 Phase III; Hansoh olatorepatid Phase III release"
-  - "US list prices attributed to GoodRx, April 2026"
+  - "EASD 2026 (62nd Annual Meeting, Milan) — late-breaking abstract, BGM0504 Phase III (n=652); Hansoh olatorepatid Phase III"
+  - "SURMOUNT-1: tirzepatide Phase III, 72 weeks, n=2,539 (published trial data, Lilly HCP materials)"
+  - "National Medical Products Administration (NMPA) — mazdutide injection approval, 27 June 2025"
+  - "China national medical insurance price adjustment effective 1 January 2026; provincial platform updates, December 2025"
 schema: |
   [
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "China's Obesity Drugs Just Repriced: 80% Cuts, a China-First Drug, and the Catch for Patients Outside China",
-      "description": "China cut tirzepatide and semaglutide prices by up to 80% from January 2026, and approved mazdutide, the world's first GCG/GLP-1 obesity drug. The numbers, and the limits.",
+      "headline": "Weight-Loss Drugs in China 2026: What the Phase III Data Show, the China-First Drug, and What They Cost",
+      "description": "China's obesity drug candidates now report around 19% weight loss in Phase III. The 2026 data, tolerability, the China-first mazdutide, and what treatment costs.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
       "author": { "@type": "Organization", "name": "China Hospitals Guide" },
       "publisher": {
@@ -38,42 +38,42 @@ schema: |
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How much do weight-loss drugs cost in China?",
+          "name": "How effective are Chinese weight-loss drugs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "After the January 2026 repricing, a box of four weekly tirzepatide pens costs roughly 324 to 937 yuan depending on dose, and semaglutide 231 to 1,284 yuan for the same format. That is roughly 45 to 180 US dollars a month at recent exchange rates, against US list prices of about 1,271 dollars for tirzepatide and 1,350 to 1,640 dollars for semaglutide."
+            "text": "In Phase III trials reported to date, BrightGene's BGM0504 produced 19.2% mean weight loss at 52 weeks at the 15mg dose, and Hansoh's olatorepatid 19.3% at week 48. For context, tirzepatide's pivotal SURMOUNT-1 trial reported 22.5% at 72 weeks. These are separate trials with different populations and durations, not head-to-head comparisons, so the figures should not be divided to produce a percentage-of-equivalence."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Chinese medical insurance cover weight-loss drugs?",
+          "name": "What is mazdutide and is it approved?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, not for weight loss. Tirzepatide entered China's national reimbursement list on 1 January 2026, but the covered indication is type 2 diabetes. Using it for weight management is self-paid, though at the reduced price, which a hospital in Nanjing confirmed is the same for both uses."
+            "text": "Mazdutide is a dual GCG and GLP-1 receptor agonist from Innovent Biologics, sold in China as 信尔美. NMPA approved it on 27 June 2025 for long-term weight management, and Chinese industry coverage describes it as the first GCG/GLP-1 dual agonist approved anywhere for that indication."
           }
         },
         {
           "@type": "Question",
-          "name": "What is mazdutide?",
+          "name": "How well tolerated are these drugs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mazdutide is a dual GCG and GLP-1 receptor agonist developed by Innovent Biologics, approved by China's NMPA on 27 June 2025 for long-term weight management. Chinese industry coverage describes it as the world's first GCG/GLP-1 dual agonist approved for that indication. Adding GCG receptor activity is intended to increase energy expenditure alongside the appetite suppression that GLP-1 provides."
+            "text": "Across the GLP-1 class the dominant side effects are gastrointestinal and typically transient. In the BGM0504 Phase III trial, discontinuation because of adverse events ran at 0.7% to 1.7% across dose groups, with reactions described as mild to moderate and no new safety signals. Tolerability is more directly comparable between drugs than weight-loss percentages, because the side-effect profile is reported consistently across trials."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I buy these drugs from China and have them shipped to me?",
+          "name": "Do I need a prescription for weight-loss drugs in China?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That is not something we do or advise. These are prescription medicines that require a Chinese prescription, and importing prescription drugs for personal use is restricted or prohibited in many countries. GLP-1 medicines also require dose titration, monitoring and uninterrupted supply, none of which a single shipment solves."
+            "text": "Yes. These are prescription medicines and are not sold over the counter. A Chinese physician assesses you first, and GLP-1 medicines require dose titration over weeks with monitoring. Chinese medical insurance does not cover them for weight loss."
           }
         },
         {
           "@type": "Question",
-          "name": "Are new obesity drugs coming in China?",
+          "name": "What do weight-loss drugs cost in China?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Several are close. At EASD 2026 in Milan, BrightGene reported Phase III results for BGM0504 showing 19.2% mean weight loss at 52 weeks in the 15mg group, with an NDA accepted by China's drug evaluation centre in June 2026. Hansoh reported 19.3% weight loss at week 48 for olatorepatid. Semaglutide's core patent in China expires in March 2026, and roughly ten domestic generics have filed."
+            "text": "After the January 2026 price adjustment, a box of four weekly tirzepatide pens costs about 324 to 937 yuan depending on dose, and semaglutide 231 to 1,284 yuan. Using it for weight loss is self-paid. We report these figures for information; whether they matter to you is your own comparison to make."
           }
         }
       ]
@@ -81,91 +81,107 @@ schema: |
   ]
 ---
 
-Something unusual happened to weight-loss drug pricing in China at the start of 2026. In a single adjustment, the two most widely used obesity medicines in the country became roughly a tenth of what they cost in the United States, and a dual-target obesity drug that China approved before anywhere else went on sale. This is a market story, but it has a practical edge for anyone outside China wondering what is actually accessible, so the figures below are given with their sources and the limits are spelled out rather than glossed over.
+For years the question about treatment in China was whether the quality was there at all. In obesity medicine that question has quietly been answered, because China's own drug candidates are now reporting Phase III numbers that belong in the same conversation as the drugs already prescribed in the United States and Europe. The interesting part is no longer whether they work. It is how the numbers compare, how well they are tolerated, and what happens next.
 
-## 1. What Actually Changed
+## 1. The Phase III Data
 
-Two things happened within about six months of each other.
+The most recent results arrived at **EASD 2026**, the 62nd annual meeting of the European Association for the Study of Diabetes, held in Milan and closing in early October.
 
-The first was the repricing. Tirzepatide entered China's national reimbursement list on **1 January 2026**, and its hospital price fell from ¥1,758 to **¥324.12** for the lowest-dose box — a reduction of more than 80%. The higher-dose boxes fell by similar margins. Semaglutide followed through provincial pricing platforms in late December 2025, with cuts of roughly 48% to 82% depending on dose.
+**BGM0504**, a GLP-1/GIP dual agonist from BrightGene, was presented as a late-breaking abstract. The trial enrolled **652 overweight or obese Chinese adults** in a multicentre, randomised, double-blind, placebo-controlled design, and ran for 52 weeks:
 
-The second was a launch. **Mazdutide**, developed by Innovent Biologics and sold as 信尔美, was approved by China's NMPA on **27 June 2025** for long-term weight management. Chinese industry coverage describes it as the world's first GCG/GLP-1 dual receptor agonist approved for that indication, and it became available through online pharmacy channels shortly after. It has since been discounted by roughly a third.
+| Dose | Mean weight loss at 52 weeks |
+|---|---|
+| 5mg | 14.3% |
+| 10mg | 17.3% |
+| **15mg** | **19.2%** |
+| Placebo | 3.1% |
 
-Neither of these was a price negotiation in the sense consumers usually mean. The tirzepatide cut came with the insurance listing, which covers type 2 diabetes rather than obesity. Novo Nordisk described the semaglutide change as a voluntary reduction aimed at lowering the cost burden of obesity treatment. The effect for a patient paying out of pocket is the same either way.
+Responder rates were high: 94.6% of the 15mg group lost at least 5% of body weight, 67.3% lost at least 15%, and 48.9% lost at least 20%. Waist circumference fell 16.5cm in the 15mg group against 3.3cm for placebo, and the trial also reported reductions in systolic blood pressure (12.8mmHg), uric acid (70.7μmol/L), triglycerides, HbA1c, fasting glucose and insulin. China's drug evaluation centre accepted the NDA in June 2026, so it is under review rather than available.
 
-## 2. The Numbers
+At the same meeting, **Hansoh Pharma** reported Phase III data for **olatorepatid**, a GLP-1/GIP dual agonist, showing **19.3% weight loss at week 48**.
 
-These are the figures as reported in Chinese media in January 2026, cross-checked against two independent outlets that agree on the price pairs. Yuan figures are per box of four weekly doses.
+## 2. How That Compares
 
-| Drug (China brand) | Before | After | Approx. USD/month |
+The most relevant reference point is **tirzepatide**, whose pivotal Phase III trial SURMOUNT-1 enrolled 2,539 adults over 72 weeks and reported mean weight loss of 16% at 5mg, 21.4% at 10mg and **22.5% at 15mg**, against 2.4% for placebo.
+
+Laid side by side:
+
+| | Weight loss | Trial duration | Participants |
 |---|---|---|---|
-| Tirzepatide (穆峰达) — lowest dose | ¥1,758 | ¥324 | ≈ $45 |
-| Tirzepatide — mid dose | ¥2,758 | ¥551 | ≈ $77 |
-| Tirzepatide — higher dose | ¥4,758 | ¥937 | ≈ $130 |
-| Semaglutide (诺和盈) — lowest dose | ¥1,265 | ¥231 | ≈ $32 |
-| Semaglutide — maintenance dose | ¥2,463 | ¥1,284 | ≈ $178 |
-| Mazdutide (信尔美) — 2mg, 2 pens | ¥630 | ¥430 | online, subsidised lower |
+| Tirzepatide 15mg (SURMOUNT-1) | 22.5% | 72 weeks | 2,539 |
+| BGM0504 15mg (Phase III) | 19.2% | 52 weeks | 652 |
+| Olatorepatid (Phase III) | 19.3% | 48 weeks | — |
 
-For comparison, US list prices in 2026 run at roughly **$1,271 a month for tirzepatide** and **$1,350–$1,640 for semaglutide**, before manufacturer discount programmes, which can bring semaglutide to $199–$349. Those discounted US figures are attributed to GoodRx. Even allowing for the discounts, the gap between the two markets is large, and at list price it is roughly tenfold.
+**This is not a head-to-head comparison, and it should not be read as one.** The trials differ in population, duration and design. Longer trials generally show greater cumulative loss, so the 52-week and 48-week figures are not measuring the same point on the curve as a 72-week figure. BGM0504's investigators made the same caution explicit in their own presentation, noting that cross-trial comparisons should be made carefully. Dividing 19.2 by 22.5 to produce a "percentage of equivalence" would be a misuse of the data.
 
-One cross-check on the arithmetic: a Chinese report calculated that a patient titrating tirzepatide from the starting dose up to 10mg over 16 weeks would previously have paid over ¥13,000, and now pays around ¥2,500. That is consistent with the table above.
+What the table does support is a narrower and still significant claim: Chinese Phase III candidates are reporting weight loss in the same broad range as the leading approved drug, in trials of comparable rigour. Establishing anything stronger requires a head-to-head trial, which nobody has run. For reference, head-to-head data in this class does exist elsewhere: a direct comparison of tirzepatide with semaglutide found roughly 50% greater weight loss with tirzepatide. That is what a real comparison looks like, and it is why the absence of one here matters.
 
-## 3. The Drug Approved in China First
+## 3. Tolerability, Where the Comparison Is Fairer
 
-Mazdutide is the part of this story that has no Western equivalent, so it is worth being precise about what it is.
+Weight-loss percentages are the headline, but they are also the least comparable number across trials, because they depend on dose, duration and how strictly patients adhered. **Tolerability data is more directly comparable**, because trials report it consistently.
 
-Semaglutide acts on the GLP-1 receptor. Tirzepatide acts on GLP-1 and GIP. Mazdutide acts on GLP-1 and **GCG**, the glucagon receptor. The reasoning behind adding GCG is that GLP-1 activity suppresses appetite while GCG activity increases energy expenditure, so the two are intended to work on both sides of the energy balance. That is a mechanism claim from the drug's design, not an outcome claim, and the clinical question is whether it produces better results than existing options in practice.
+Across the GLP-1 class the dominant side effects are gastrointestinal: nausea, vomiting, diarrhoea, constipation, all generally transient and worst during dose escalation. In the BGM0504 trial, **discontinuation because of adverse events was 0.7% to 1.7%** across the three dose groups, with reactions described as mild-to-moderate and no new safety signals identified. That is the kind of figure a patient can actually weigh, and it sits in the same range reported for the approved drugs in this class.
 
-What is documented is the approval: NMPA cleared it on 27 June 2025 for long-term weight management, making it the first GCG/GLP-1 dual agonist approved anywhere for that use. Approval is not the same as proven superiority over tirzepatide, and no head-to-head trial has been reported.
+Two practical points follow. First, titration matters more than the headline number: most tolerability problems are managed by escalating the dose more slowly, not by switching drugs. Second, these medicines are not a course you complete. Stopping usually means regaining the weight, so the relevant question for anyone considering treatment abroad is not just the first month, but the twelfth.
 
-## 4. What Is Still Coming
+## 4. The Drug China Approved First
 
-The pipeline behind these two is the reason to expect further movement rather than a settled market.
+**Mazdutide**, from Innovent Biologics and sold in China as 信尔美, was approved by the NMPA on **27 June 2025** for long-term weight management. Chinese industry coverage describes it as the first GCG/GLP-1 dual receptor agonist approved for that indication anywhere.
 
-At **EASD 2026**, the 62nd annual meeting held in Milan, **BrightGene** presented late-breaking Phase III data for **BGM0504**, a GLP-1/GIP dual agonist: 652 overweight or obese Chinese adults, 52 weeks, mean weight loss of 14.3% at 5mg, 17.3% at 10mg and **19.2% at 15mg**, against 3.1% for placebo. In the 15mg group, 67.3% lost at least 15% of body weight. Waist circumference fell 16.5cm against 3.3cm for placebo, and discontinuation for adverse events ran at 0.7% to 1.7%. China's drug evaluation centre accepted the NDA in June 2026, so it is under review rather than available. The trial was placebo-controlled rather than head-to-head, so it should not be read as a direct comparison with tirzepatide.
+The mechanism is the interesting part. Semaglutide acts on GLP-1; tirzepatide acts on GLP-1 and GIP; mazdutide acts on GLP-1 and **GCG**, the glucagon receptor. The rationale is that GLP-1 activity suppresses appetite while GCG activity increases energy expenditure, addressing both sides of the energy balance. That is a design rationale, not a demonstrated clinical advantage, and no head-to-head trial against tirzepatide has been reported. Approval tells you it cleared the regulatory bar, not that it is better than what came before.
 
-At the same meeting **Hansoh Pharma** reported Phase III results for **olatorepatid**, a GLP-1/GIP dual agonist, showing **19.3% weight loss at week 48**. Hengrui also had multiple metabolic programmes in the late-breaking sessions.
+## 5. What Is Available Now
 
-Underneath all of it is a patent cliff. Semaglutide's core patent in China expires on **20 March 2026**, and around ten domestic manufacturers have filed generics. Analysts quoted in the Chinese press expect generics to price at roughly a third of the originator, with volumes rising several-fold. If that plays out, the January 2026 prices are a waypoint, not a floor.
+As of October 2026, the drugs a patient in China can actually be prescribed for weight management include mazdutide, semaglutide (诺和盈) and tirzepatide (穆峰达). BGM0504 and olatorepatid are not yet approved.
 
-## 5. The Catch: Five Things This Does Not Mean
+The pipeline behind them is unusually crowded. Semaglutide's core patent in China expires on **20 March 2026**, and around ten domestic manufacturers have filed generics. Analysts quoted in the Chinese press expect generics to price at roughly a third of the originator. If that plays out, the current range is a waypoint rather than a floor.
 
-This is where a market story usually stops being useful, so the constraints deserve the same prominence as the prices.
+## 6. What It Costs
 
-**These are prescription medicines.** They are not sold over the counter in China. A Chinese physician has to assess you, and GLP-1 medicines in particular need dose titration over weeks and monitoring along the way.
+Reported for completeness, with sources. Yuan figures are per box of four weekly doses.
 
-**Chinese insurance does not cover them for weight loss.** Tirzepatide's reimbursement listing is for type 2 diabetes. Weight-management use is self-paid, at the reduced price. Reports from a Nanjing hospital confirm the price is the same for both uses, so the saving is real either way, but do not expect reimbursement.
+| Drug | Price per box (4 doses) |
+|---|---|
+| Tirzepatide (穆峰达) — lowest to higher dose | ¥324 – ¥937 |
+| Semaglutide (诺和盈) — lowest to maintenance dose | ¥231 – ¥1,284 |
+| Mazdutide (信尔美) — 2mg, 2 pens | ¥430 (online, subsidised lower) |
 
-**Importing them into your own country may be restricted.** Personal importation of prescription medicines is limited or prohibited in many jurisdictions, including for drugs that are legally sold where you bought them. That is a legal question for your own country, not a medical one, and it is the single most common misunderstanding about buying medicine abroad.
+For reference, US list prices in 2026 run at roughly $1,271 a month for tirzepatide and $1,350–$1,640 for semaglutide, before manufacturer discount programmes that can bring semaglutide to $199–$349. How much that difference matters is a judgement for you rather than a claim from us.
 
-**Supply continuity is the real problem.** Obesity treatment is not a course you finish. It is ongoing, and stopping usually means regaining the weight. A single trip or shipment does not solve month twelve.
+## 7. The Constraints Worth Knowing
 
-**Prices in the table are what Chinese patients pay, not what a visitor pays.** A foreign patient without Chinese insurance pays the self-pay price, which is the figure shown. That is the good news in this story. But it is worth confirming against a current hospital quote rather than a news article, including our own.
+**These are prescription medicines.** Not sold over the counter. A Chinese physician assesses you, and GLP-1 medicines need titration over weeks with monitoring.
 
-## 6. What We Can and Cannot Do
+**Chinese insurance does not cover them for weight loss.** Tirzepatide's reimbursement listing, effective 1 January 2026, covers type 2 diabetes. Weight-management use is self-paid at the same reduced price.
 
-China Hospitals Guide matches international patients to Chinese hospitals and helps them get there. On this subject that means we can help arrange a consultation with a bariatric or endocrinology department, get a treatment plan and a written quote, and coordinate travel and interpretation.
+**Importing them into your own country may be restricted.** Personal importation of prescription medicines is limited or prohibited in many jurisdictions. That is a question for your own country's rules, not a medical one, and it is the most common misunderstanding about buying medicine abroad.
 
-We do not sell, ship, prescribe or import medicines, and we cannot get you a prescription without a physician assessing you. We are also not able to advise you on the import rules of your own country. If your interest is surgery rather than medication, our [weight-loss surgery guide](/blog/weight-loss-surgery-china-2026/) covers how sleeve and bypass operations are chosen and what they cost.
+**Supply continuity is the real problem.** This is ongoing treatment. A single trip or shipment does not solve month twelve.
+
+## 8. What We Can and Cannot Do
+
+China Hospitals Guide matches international patients to Chinese hospitals. Here that means we can help arrange a consultation with an endocrinology or bariatric department, obtain a treatment plan and a written quote, and coordinate travel and interpretation.
+
+We do not sell, ship, prescribe or import medicines, and we cannot obtain a prescription without a physician assessing you. We cannot advise on your own country's import rules. If your interest is surgery rather than medication, our [weight-loss surgery guide](/blog/weight-loss-surgery-china-2026/) covers how sleeve and bypass operations are chosen.
 
 ---
 
-## 7. Frequently Asked Questions
+## 9. Frequently Asked Questions
 
-### How much do weight-loss drugs cost in China?
-After the January 2026 repricing, a box of four weekly tirzepatide pens costs roughly ¥324 to ¥937 depending on dose, and semaglutide ¥231 to ¥1,284 for the same format. That is roughly $45 to $180 a month at recent exchange rates, against US list prices of about $1,271 for tirzepatide and $1,350–$1,640 for semaglutide.
+### How effective are Chinese weight-loss drugs?
+In Phase III trials reported to date, BGM0504 produced 19.2% mean weight loss at 52 weeks at 15mg, and olatorepatid 19.3% at week 48. For context, tirzepatide's pivotal SURMOUNT-1 trial reported 22.5% at 72 weeks. These are separate trials with different populations and durations, not head-to-head comparisons, so the figures should not be divided to produce a percentage-of-equivalence.
 
-### Does Chinese medical insurance cover weight-loss drugs?
-Not for weight loss. Tirzepatide entered the national reimbursement list on 1 January 2026, but the covered indication is type 2 diabetes. Weight-management use is self-paid, at the reduced price, which a Nanjing hospital confirmed is the same for both uses.
+### What is mazdutide and is it approved?
+A dual GCG and GLP-1 receptor agonist from Innovent Biologics, sold in China as 信尔美. NMPA approved it on 27 June 2025 for long-term weight management, and Chinese industry coverage describes it as the first GCG/GLP-1 dual agonist approved anywhere for that indication.
 
-### What is mazdutide?
-A dual GCG and GLP-1 receptor agonist from Innovent Biologics, approved by NMPA on 27 June 2025 for long-term weight management and described in Chinese industry coverage as the world's first GCG/GLP-1 dual agonist approved for that indication. The GCG component is intended to raise energy expenditure alongside GLP-1's appetite suppression.
+### How well tolerated are these drugs?
+Across the GLP-1 class the dominant side effects are gastrointestinal and typically transient. In the BGM0504 Phase III trial, discontinuation for adverse events ran at 0.7% to 1.7% across dose groups, with reactions described as mild to moderate and no new safety signals. Tolerability is more directly comparable between drugs than weight-loss percentages, because it is reported consistently across trials.
 
-### Can I buy these drugs from China and have them shipped to me?
-That is not something we do or advise. They are prescription medicines requiring a Chinese prescription, and importing prescription drugs for personal use is restricted or prohibited in many countries. GLP-1 medicines also require titration, monitoring and uninterrupted supply, none of which a single shipment solves.
+### Do I need a prescription for weight-loss drugs in China?
+Yes. They are prescription medicines and not sold over the counter. A Chinese physician assesses you first, and GLP-1 medicines require dose titration over weeks with monitoring. Chinese medical insurance does not cover them for weight loss.
 
-### Are new obesity drugs coming in China?
-Several are close. At EASD 2026, BrightGene reported Phase III results for BGM0504 showing 19.2% mean weight loss at 52 weeks at 15mg, with an NDA accepted in June 2026. Hansoh reported 19.3% at week 48 for olatorepatid. Semaglutide's core patent expires in March 2026 and around ten domestic generics have filed.
+### What do weight-loss drugs cost in China?
+After the January 2026 price adjustment, a box of four weekly tirzepatide pens costs about ¥324 to ¥937 depending on dose, and semaglutide ¥231 to ¥1,284. Weight-loss use is self-paid. We report these figures for information; whether they matter to you is your own comparison to make.
 
 ---
 
@@ -182,15 +198,15 @@ If you are considering treatment in China for obesity or a related metabolic con
 ---
 
 > **Medical Disclaimer**
-> This article is general information about drug pricing and pharmaceutical market developments. It does **not** constitute medical advice, a prescribing recommendation, or advice on importing medicines. It cannot replace an in-person consultation with a licensed physician. Prices are as reported in Chinese media in January 2026 and will change; they are not quotes. Whether any medicine is suitable for you must be assessed by a qualified physician.
+> This article is general information about clinical trial results and pharmaceutical market developments. It does **not** constitute medical advice, a prescribing recommendation, or advice on importing medicines. It cannot replace an in-person consultation with a licensed physician. Trial results describe group averages in specific populations and do not predict an individual outcome. Whether any medicine is suitable for you must be assessed by a qualified physician.
 
 > **Source disclosure**
-> Approval details are from the National Medical Products Administration announcement of 27 June 2025. Chinese price figures are from reporting by Yangcheng Evening News and China News Service in January 2026, which agree on the price pairs cited. US list prices are attributed to GoodRx as reported in April 2026. Trial data are from presentations at the 62nd EASD Annual Meeting in Milan as reported by the presenting companies. China Hospitals Guide is an independent hospital-matching platform, does not sell or ship medicines, and does not accept commissions from hospitals.
+> Phase III data are from presentations at the 62nd EASD Annual Meeting in Milan as reported by the presenting companies. SURMOUNT-1 figures are from the published tirzepatide trial (72 weeks, n=2,539) as reported in the peer-reviewed literature and the manufacturer's clinical materials. Approval details are from the National Medical Products Administration announcement of 27 June 2025. Chinese prices are from reporting by Yangcheng Evening News and China News Service in January 2026, which agree on the figures cited. US list prices are attributed to GoodRx as reported in April 2026. China Hospitals Guide is an independent hospital-matching platform, does not sell or ship medicines, and does not accept commissions from hospitals.
 
 ## Related Reading
 
 - [Weight-Loss Surgery in China 2026: Sleeve, Bypass or Mini-Bypass](/blog/weight-loss-surgery-china-2026/)
 - [China Healthcare Costs: What Foreigners Actually Pay](/china-healthcare-costs)
-- [How We Choose Hospitals](/how-we-choose-hospitals)
 - [Pluvicto in China: Access to a Prostate Cancer Drug](/blog/pluvicto-china-prostate-cancer-2026)
+- [How We Choose Hospitals](/how-we-choose-hospitals)
 - [Medical Tourism Cost Calculator](/calculator)
