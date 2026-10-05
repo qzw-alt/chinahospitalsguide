@@ -174,6 +174,10 @@ for (const p of rawPages) {
   if (hasNoindex(p.file)) continue;
   // pagination pages live at /blog/<n>/ — thin duplicates, never index
   if (/^\/blog\/\d+\/$/.test(url)) continue;
+  // The blog index list is noindexed in inject-robots-meta.js, which runs after
+  // this script — so hasNoindex() above can't see it yet. Exclude it explicitly:
+  // listing a noindex page in the sitemap is a contradictory signal.
+  if (url === '/blog/') continue;
 
   candidates.push({ url, lastmod: lastmodFor(p.path, p.mtime) });
 }

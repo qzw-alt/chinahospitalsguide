@@ -21,8 +21,17 @@ function processDir(dir) {
       // crawled, so injecting "index, follow" onto it is a flat contradiction.
       if (path.relative('_site', full).split(path.sep)[0] === 'api') continue;
 
+      // The blog index is a navigation list, not an answer page: Google was
+      // surfacing it for long-tail "china ... market" queries where it earned
+      // ~500 impressions and zero clicks. Page 2+ of the same list is already
+      // noindexed inside paginate-blog.js — keep both in sync.
+      const rel = path.relative('_site', full).split(path.sep).join('/');
+      const robotsDirective = rel === 'blog/index.html'
+        ? 'noindex, follow'
+        : 'index, follow, max-snippet:-1, max-image-preview:large';
+
       // Inject after charset or viewport meta
-      const robotsMeta = '\n    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">';
+      const robotsMeta = `\n    <meta name="robots" content="${robotsDirective}">`;
       if (html.includes('<meta charset="UTF-8">')) {
         html = html.replace('<meta charset="UTF-8">', '<meta charset="UTF-8">' + robotsMeta);
       } else if (html.includes('<meta charset="utf-8">')) {
