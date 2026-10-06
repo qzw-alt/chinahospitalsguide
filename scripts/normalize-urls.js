@@ -112,29 +112,64 @@ for (const file of walkText(ROOT, [])) {
   }
 }
 
-// _redirects 的目标列：留着 .html 的话，每条 301 落地后还要再跳一次 308。
-// 源列不动 —— 那些是外部还在使用的旧地址，必须继续匹配。
+// _redirects：目标列去掉 .html（否则每条 301 落地后还要再跳一次 308）；
+// 源列保留 .html（外部旧链接仍在用），并为每条 .html 源补一条**无后缀孪生**。
+// 原因：Cloudflare 按请求路径精确匹配，而站内链接与 Google 走的都是无后缀形式
+// （canonical 现在就是无后缀）。只留 .html 源的话，无后缀请求匹配不到规则，
+// 会落到 generate-redirects.js 物化的 meta-refresh 壳上 —— 返回 200 而非 301。
+const stripHtml = (p) =>
+  p.endsWith('/index.html') ? p.slice(0, -'index.html'.length) : p.slice(0, -'.html'.length);
+
+// 孪生源会不会撞上真实页面？真页面必须让路，只有重定向壳才可被覆盖。
+// 壳是 generate-redirects.js 生成的，特征是有 meta refresh。
+const isRealPage = (p) => {
+  const files = p.endsWith('/')
+    ? [path.join(ROOT, p, 'index.html')]
+    : [path.join(ROOT, p + '.html'), path.join(ROOT, p, 'index.html')];
+  return files.some((f) => {
+    if (!fs.existsSync(f)) return false;
+    return !/http-equiv=["']refresh/i.test(fs.readFileSync(f, 'utf8').slice(0, 600));
+  });
+};
+
 const redirectsPath = path.join(ROOT, '_redirects');
 if (fs.existsSync(redirectsPath)) {
-  let count = 0;
-  const out = fs
-    .readFileSync(redirectsPath, 'utf8')
-    .split('\n')
-    .map((line) => {
-      const trimmed = line.trim();
-      if (!trimmed || trimmed.startsWith('#')) return line;
-      const parts = line.split(/\s+/);
-      if (parts.length < 2 || !/^\/\S*\.html$/.test(parts[1])) return line;
-      parts[1] = parts[1].endsWith('/index.html')
-        ? parts[1].slice(0, -'index.html'.length)
-        : parts[1].slice(0, -'.html'.length);
-      count++;
-      return parts.join(' ');
-    });
-  if (count > 0) {
-    fs.writeFileSync(redirectsPath, out.join('\n'));
-    totalEdits += count;
+  const lines = fs.readFileSync(redirectsPath, 'utf8').split('\n');
+  const existingSources = new Set();
+  for (const line of lines) {
+    const t = line.trim();
+    if (!t || t.startsWith('#')) continue;
+    const p = line.split(/\s+/);
+    if (p.length >= 2) existingSources.add(p[0]);
   }
+
+  let count = 0;
+  let added = 0;
+  const out = [];
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) { out.push(line); continue; }
+    const parts = line.split(/\s+/);
+    if (parts.length < 2) { out.push(line); continue; }
+
+    const src = parts[0];
+    const dest = parts[1];
+    const newDest = /\.html$/.test(dest) ? stripHtml(dest) : dest;
+    if (newDest !== dest) count++;
+    out.push([src, newDest, ...parts.slice(2)].join(' '));
+
+    if (/\.html$/.test(src)) {
+      const twin = stripHtml(src);
+      if (!existingSources.has(twin) && !isRealPage(twin)) {
+        out.push([twin, newDest, ...parts.slice(2)].join(' '));
+        existingSources.add(twin);
+        added++;
+      }
+    }
+  }
+  fs.writeFileSync(redirectsPath, out.join('\n'));
+  totalEdits += count;
+  console.log(`normalize-urls: _redirects 目标列改写 ${count} 条、补无后缀源 ${added} 条`);
 }
 
 console.log(
