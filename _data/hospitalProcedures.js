@@ -10,7 +10,7 @@ const map = {};
 procedures.forEach(function(p) {
   (p.hospitals || []).forEach(function(hp) {
     if (!map[hp.hospital_id]) map[hp.hospital_id] = [];
-    map[hp.hospital_id].push({ name: p.name, id: p.id, priceText: fmt(hp.price_range_usd), dept: hp.department || '' });
+    map[hp.hospital_id].push({ name: p.name, id: p.id, href: p.href, priceText: fmt(hp.price_range_usd), dept: hp.department || '' });
   });
 });
 module.exports = map;

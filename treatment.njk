@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 pagination:
-  data: procedures
+  data: treatmentPages
   size: 1
   alias: procedure
 permalink: "treatments/{{ procedure.id }}/index.html"
@@ -168,7 +168,7 @@ pageStyle: |
     <div class="sp-all">
         <span style="color:#8893a0;font-size:.86rem;padding:5px 0">All treatments:</span>
         {% for p in procedures %}
-        <a href="/treatments/{{ p.id }}/">{{ p.name }}</a>
+        <a href="{{ p.href }}">{{ p.name }}</a>
         {% endfor %}
     </div>
 </main>

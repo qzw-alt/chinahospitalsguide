@@ -18,12 +18,21 @@ function fmt(r) {
 const hospitals = require('./hospitals.js');
 const byId = {};
 hospitals.forEach(function (h) { byId[h.id] = h; });
+
+// A procedure whose slug also exists as a /conditions/ page is *the same topic*
+// as that page — both would target the identical "X Cost in China 2026" phrase
+// and split signals. The conditions page is canonical for those, so procedures
+// point there instead and get no /treatments/ page of their own (see
+// _data/treatmentPages.js). Measured 2026-10-05: conditions beat treatments on
+// all 7 shared slugs (365 vs 145 impressions, 7 vs 1 clicks over 59 days).
+const conditionSlugs = new Set(require('./conditions.js').map(function (c) { return c.slug; }));
+
 procedures.forEach(function (p) {
   p.priceText = fmt(p.overall_price_range_usd);
   // Display fallback for procedures priced per case (no published range) — used in
   // templates that print a price inline, so they never render a dangling "from ".
   p.priceDisplay = p.priceText || p.priceNote || 'Priced per case';
-  p.href = p.link || '';
+  p.href = conditionSlugs.has(p.id) ? '/conditions/' + p.id + '/' : (p.link || '');
   p.usNote = p.usComparison || '';
   p.costNote = p.priceNote || '';
   p.hospitalObjects = (p.hospitals || []).map(function (hp) {

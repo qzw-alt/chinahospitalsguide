@@ -287,3 +287,14 @@
 /blog/knee-replacement-cost-china.html /blog/knee-replacement-cost-china/ 301
 /blog/china-obesity-drug-prices-2026/ /blog/weight-loss-drugs-china-2026/ 301
 /blog/china-obesity-drug-prices-2026 /blog/weight-loss-drugs-china-2026/ 301
+# 2026-10-06: 7 个 slug 同时存在 /treatments/X/ 与 /conditions/X/，两份页面标题
+# 都是 "X Cost in China 2026"，互相抢同一个词。59 天实测 conditions 全胜
+# （365 曝光/7 点击 vs treatments 145/1），故 /treatments/ 版不再生成并 301 到
+# conditions。数据层同步见 _data/procedures.js 与 _data/treatmentPages.js。
+/treatments/lasik/ /conditions/lasik/ 301
+/treatments/ivf/ /conditions/ivf/ 301
+/treatments/knee-replacement/ /conditions/knee-replacement/ 301
+/treatments/hip-replacement/ /conditions/hip-replacement/ 301
+/treatments/spine-surgery/ /conditions/spine-surgery/ 301
+/treatments/dental-implants/ /conditions/dental-implants/ 301
+/treatments/car-t-therapy/ /conditions/car-t-therapy/ 301
