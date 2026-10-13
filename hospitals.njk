@@ -2,10 +2,10 @@
 permalink: hospitals.html
 layout: base.njk
 title: "57 Hospitals in China for International Patients 2026 | Ranked by Specialty"
-description: "Browse 57 hospitals in China for international patients — Grade 3A hospitals with international departments, ranked by specialty (cardiology, oncology, orthopedics, neurosurgery, OB-GYN). Knee replacement from $8,000, heart surgery from $15,000. Filter by specialty, city & international services. Free hospital match."
+description: "Browse 57 Grade 3A hospitals in China for international patients — ranked by specialty (cardiology, oncology, orthopedics, neurosurgery, OB-GYN) — plus a provincial rehabilitation and medical qigong specialty hospital for non-surgical recovery. Knee replacement from $8,000, heart surgery from $15,000. Free hospital match."
 canonical: "https://chinahospitalsguide.com/hospitals.html"
 ogTitle: "57 Hospitals in China for International Patients (2026) | Ranked by Specialty"
-ogDescription: "Browse 57 hospitals in China for international patients — Grade 3A hospitals with international departments, by specialty and city. Knee replacement $8K, heart surgery $15K. Updated 2026."
+ogDescription: "Browse 57 Grade 3A hospitals in China for international patients, by specialty and city — plus a provincial rehabilitation and medical qigong specialty hospital. Knee replacement $8K, heart surgery $15K. Updated 2026."
 pageStyle: |
   body {
               background: var(--bg);
@@ -386,6 +386,10 @@ pageStyle: |
               background: #e8eef9;
               color: #1e3c72;
           }
+          .badge-rehab {
+              background: #f0e9fb;
+              color: #5b2d8e;
+          }
           .hospital-tags {
               display: flex;
               flex-wrap: wrap;
@@ -583,9 +587,10 @@ schema: |
 <header class="page-header">
         <span class="hero-kicker">Hospitals in China for international patients</span>
         <h1>57 Hospitals in China for Foreigners &amp; International Patients</h1>
-        <p>Compare hospitals in Beijing, Shanghai, Guangzhou, Shenzhen, Foshan, and other major cities by specialty, international support, and practical planning details.</p>
+        <p>Compare hospitals in Beijing, Shanghai, Guangzhou, Shenzhen, Foshan, and other major cities by specialty, international support, and practical planning details — plus one provincial rehabilitation hospital for non-surgical recovery.</p>
         <div class="hero-metrics">
-            <div class="hero-metric"><strong>57 hospitals</strong><span>Across major cities and specialties</span></div>
+            <div class="hero-metric"><strong>57 hospitals</strong><span>Grade 3A, across major cities and specialties</span></div>
+            <div class="hero-metric"><strong>1 rehab specialty</strong><span>Non-surgical rehabilitation &amp; medical qigong</span></div>
             <div class="hero-metric"><strong>City + specialty view</strong><span>Built for faster shortlisting before you travel</span></div>
         </div>
     </header>
@@ -661,6 +666,12 @@ schema: |
         <div class="hospital-grid" id="hospitalGrid"></div>
     </main>
 
+    <section class="hospitals-section" id="rehab-section" hidden>
+        <h2>Rehabilitation &amp; Wellness — Specialty (Non-Surgical)</h2>
+        <p>Listed separately from the 57 Grade 3A surgical hospitals above: these are specialty rehabilitation institutions we cover for recovery, chronic-disease management and traditional medical qigong. They are not Grade 3A surgical centres, and we label them as such.</p>
+        <div class="hospital-grid" id="wellnessGrid"></div>
+    </section>
+
     <section class="hospitals-section" id="all-hospitals">
         <h2>All {{ hospitals | length }} Hospitals in China — Full Directory</h2>
         <p>Prefer to browse without filters? Every hospital we cover is listed below by city. Each hospital page covers specialties, accreditation, English-language service and typical procedure costs.</p>
@@ -679,6 +690,11 @@ schema: |
     <script>
     (function() {
         var allHospitals = [];
+        // Specialty rehabilitation entries are listed in their own block below the
+        // surgical grid, so the specialty filters and counts stay scoped to the
+        // Grade 3A surgical hospitals they were built for.
+        var surgicalHospitals = [];
+        var wellnessHospitals = [];
         var activeRegion = 'all';
         var activeSearch = '';
         var activeSpecialty = '';
@@ -718,10 +734,13 @@ schema: |
                 fetch('/api/v1/procedures.json').then(function(r) { return r.json(); }).catch(function() { return { procedures: [] }; })
             ]).then(function(results) {
                 allHospitals = results[0].hospitals || [];
+                wellnessHospitals = allHospitals.filter(function(h) { return h.category === 'rehabilitation'; });
+                surgicalHospitals = allHospitals.filter(function(h) { return h.category !== 'rehabilitation'; });
                 buildProcedureMap(results[1].procedures || []);
                 buildSpecialtyIndex();
                 buildSpecialtyTags();
                 render();
+                renderWellness();
             })
             .catch(function(e) {
                 grid.innerHTML = '<p style="text-align:center;color:#c00;padding:2rem;grid-column:1/-1">Failed to load hospital data. Please try again later.</p>';
@@ -789,7 +808,7 @@ schema: |
             all.forEach(function(g) { groupBySlug[g.slug] = g; });
 
             specByHospital = {};
-            allHospitals.forEach(function(h) {
+            surgicalHospitals.forEach(function(h) {
                 var seen = {};
                 (h.tags || []).forEach(function(t) {
                     if (byTag[t]) seen[byTag[t]] = true;
@@ -858,7 +877,7 @@ schema: |
         }
 
         function filterHospitals() {
-            return allHospitals.filter(function(h) {
+            return surgicalHospitals.filter(function(h) {
                 if (activeRegion === 'all') { /* pass */ }
                 else {
                     var cities = REGION_MAP[activeRegion] || [];
@@ -879,18 +898,9 @@ schema: |
             });
         }
 
-        function render() {
-            var filtered = filterHospitals();
-            resultsCount.textContent = 'Showing ' + filtered.length + ' of ' + allHospitals.length + ' hospitals';
-
-            if (filtered.length === 0) {
-                grid.innerHTML = '<p style="text-align:center;color:#888;padding:3rem;grid-column:1/-1">No hospitals match your filters. Try a different search or region.</p>';
-                return;
-            }
-
-            // One photo per city; every hospital in that city shares it. These are
-            // Wikimedia Commons files (credits: /image-credits.html) except Qionghai.
-            var cityImages = {
+        // One photo per city; every hospital in that city shares it. These are
+        // Wikimedia Commons files (credits: /image-credits.html) except Qionghai.
+        var cityImages = {
                 'Beijing':   'images/hospitals/beijing-city.jpg',
                 'Shanghai':  'images/hospitals/shanghai-city.jpg',
                 'Guangzhou': 'images/hospitals/guangzhou-city.jpg',
@@ -902,10 +912,11 @@ schema: |
                 'Jinan':     'images/hospitals/jinan-city.jpg',
                 'Nanjing':   'images/hospitals/nanjing-city.jpg',
                 'Foshan':    'images/hospitals/foshan-city.jpg',
-                'Qionghai':  'images/hospitals/qionghai-city.jpg'
+                'Qionghai':  'images/hospitals/qionghai-city.jpg',
+                'Qinhuangdao':'images/hospitals/qinhuangdao-city.jpg'
             };
 
-            grid.innerHTML = filtered.map(function(h) {
+        function buildCard(h) {
                 var imageHtml = '';
                 if (cityImages[h.city]) {
                     var cityImg = cityImages[h.city];
@@ -923,6 +934,7 @@ schema: |
 
                 var badges = '';
                 if (h.international) badges += '<span class="badge badge-intl">🌐 International Dept</span>';
+                if (h.category === 'rehabilitation') badges += '<span class="badge badge-rehab">♻️ Rehab specialty</span>';
                 var rankCore = shortRank(h.rank);
                 if (rankCore) badges += '<span class="badge badge-3a">🏆 ' + rankCore + '</span>';
 
@@ -989,7 +1001,26 @@ schema: |
                         '</div>' +
                     '</div>' +
                 '</div>';
-            }).join('');
+        }
+
+        function render() {
+            var filtered = filterHospitals();
+            resultsCount.textContent = 'Showing ' + filtered.length + ' of ' + surgicalHospitals.length + ' hospitals';
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '<p style="text-align:center;color:#888;padding:3rem;grid-column:1/-1">No hospitals match your filters. Try a different search or region.</p>';
+                return;
+            }
+
+            grid.innerHTML = filtered.map(buildCard).join('');
+        }
+
+        function renderWellness() {
+            var section = document.getElementById('rehab-section');
+            var wgrid = document.getElementById('wellnessGrid');
+            if (!section || !wgrid || !wellnessHospitals.length) return;
+            wgrid.innerHTML = wellnessHospitals.map(buildCard).join('');
+            section.hidden = false;
         }
 
         var EVIDENCE_LABELS = {

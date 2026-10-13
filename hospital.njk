@@ -44,7 +44,9 @@ pageStyle: |
     {% if hospital.name_zh %}<p>{{ hospital.name_zh }}</p>{% endif %}
     <div class="h-metrics">
       {% if hospital.grade_3a %}<div class="h-metric"><strong>Grade 3A</strong><span>China's top hospital classification</span></div>{% endif %}
-      {% if hospital.jci %}<div class="h-metric"><strong>Grade 3A</strong><span>International quality certification</span></div>{% endif %}
+      {% if hospital.grade_2a %}<div class="h-metric"><strong>Grade 2A</strong><span>TCM specialty hospital</span></div>{% endif %}
+      {% if hospital.beds %}<div class="h-metric"><strong>{{ hospital.beds }}</strong><span>Beds</span></div>{% endif %}
+      {% if hospital.jci %}<div class="h-metric"><strong>JCI</strong><span>International quality certification</span></div>{% endif %}
       {% if hospital.international %}<div class="h-metric"><strong>Intl. Dept.</strong><span>Serves international patients</span></div>{% endif %}
       {% if hospital.trust %}<div class="h-metric"><strong>Verified</strong><span>Data checked {{ hospital.trust.last_verified }}</span></div>{% endif %}
     </div>

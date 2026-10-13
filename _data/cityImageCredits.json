@@ -94,5 +94,13 @@
     "license": "In-house",
     "licenseUrl": "",
     "source": ""
+  },
+  "qinhuangdao": {
+    "city": "Qinhuangdao (Beidaihe)",
+    "file": "qinhuangdao-city.jpg",
+    "author": "Charlie fong",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beidaihe_skyline_from_the_north2021.jpg"
   }
 }

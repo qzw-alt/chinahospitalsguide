@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "1.4",
+    "version": "1.5",
     "generated": "2026-04-06",
-    "updated": "2026-09-15",
-    "note": "Expanded from 53 to 56 hospitals — added three Boao Lecheng pilot-zone hospitals in Hainan: Ruijin Hospital Hainan (海南博鳌研究型医院), West China Lecheng Hospital (华西乐城医院) and Boao Super Hospital (博鳌超级医院) | 2026-08-18: added grade_3a (network standard per site published criteria), english_level + estimated_wait_weeks (derived from international_dept where present).",
+    "updated": "2026-10-13",
+    "note": "Expanded from 53 to 56 hospitals — added three Boao Lecheng pilot-zone hospitals in Hainan: Ruijin Hospital Hainan (海南博鳌研究型医院), West China Lecheng Hospital (华西乐城医院) and Boao Super Hospital (博鳌超级医院) | 2026-08-18: added grade_3a (network standard per site published criteria), english_level + estimated_wait_weeks (derived from international_dept where present). | 2026-10-13: added Hebei Rehabilitation Hospital (秦皇岛北戴河) - the directory's first non-surgical specialty entry. It is Grade 2A and carries a 'category: rehabilitation' flag so the hospitals page can list it in a separate rehabilitation block instead of the 57 Grade 3A surgical hospitals.",
     "description": "China Hospitals Guide - Hospital Directory API",
     "contact": "https://chinahospitalsguide.com/contact"
   },
@@ -2468,6 +2468,77 @@
       },
       "address": "海南省琼海市博鳌乐城国际医疗旅游先行区康祥路6号",
       "grade_3a": true
+    },
+    {
+      "id": "hebei-rehabilitation-hospital",
+      "name": "Hebei Rehabilitation Hospital",
+      "name_zh": "河北省康复医院（河北省医疗气功医院）",
+      "city": "Qinhuangdao",
+      "district": "Beidaihe",
+      "category": "rehabilitation",
+      "airport_info": "Beidaihe is ~2-3h from Beijing by high-speed rail; Qinhuangdao Beidaihe Airport (BPE) serves the area",
+      "tags": [
+        "rehabilitation",
+        "medical-qigong",
+        "tcm",
+        "wellness",
+        "geriatrics",
+        "gastroenterology"
+      ],
+      "rank": "Rehabilitation & medical qigong hospital",
+      "phone": "0335-7166936",
+      "website": "http://hbskfyy.com/",
+      "international": false,
+      "jci": false,
+      "grade_3a": false,
+      "grade_2a": true,
+      "beds": 218,
+      "founded": 1956,
+      "trust": {
+        "score": 0.82,
+        "level": "high",
+        "verified_fields": [
+          "name",
+          "name_zh",
+          "city",
+          "district",
+          "tags",
+          "phone",
+          "website",
+          "address",
+          "beds",
+          "grade_2a"
+        ],
+        "data_source": "multi_source",
+        "cross_validated": [
+          "official_website"
+        ],
+        "last_verified": "2026-10-13",
+        "notes": [
+          "Grade 2A TCM specialty hospital; passed its Grade 2A review on 2025-12-31, notice published 2026-01-05",
+          "Official site (hbskfyy.com) confirms 218 rehabilitation beds, two campuses, East Campus 90,878 sqm at Dongjing Rd 17, Beidaihe",
+          "Cross-checked against the Hebei Provincial TCM Administration page (hebtcm.cn)",
+          "Medical qigong treatment entered Hebei provincial medical insurance as a Class A item in March 2023 - applies to Hebei-insured residents only, NOT to international patients",
+          "The widely repeated '305 international classes / 60,000 graduates' figure comes from a 2006 China TCM News article; it counts five class types combined, not international students alone",
+          "'1985 National Medical Qigong Education Base' is the hospital's own institutional wording; the national TCM administration body it names was not established until 1986",
+          "No English-language site and no standing international department - international study groups are handled via the hospital office / journal office"
+        ]
+      },
+      "address": "河北省秦皇岛市北戴河区海滨东经路17号",
+      "key_specialties": {
+        "medical-qigong": "Neiyanggong (内养功) medical qigong and taiji, delivered alongside acupuncture, tuina and modern rehabilitation equipment",
+        "rehabilitation": "Rehabilitation medicine; 218 rehabilitation beds and a 3,000+ sqm rehabilitation therapy area",
+        "tcm": "TCM specialty hospital; provincial key specialty in preventive treatment (治未病)",
+        "geriatrics": "Long-stay recovery for chronic and age-related conditions - digestive disorders, sleep and nervous conditions, hypertension, diabetes"
+      },
+      "international_dept": {
+        "name": "International exchange and study programs (via hospital office / journal office)",
+        "languages": [
+          "Chinese (interpreting arranged per group)"
+        ],
+        "phone": "0335-7166936 (hospital office)",
+        "services": "Short study and training programs in Neiyanggong medical qigong. The hospital reports past visiting groups from Germany, France, Belgium, Japan and Russia. No standing English-language patient service - arrangements must be made in advance."
+      }
     }
   ]
 }
