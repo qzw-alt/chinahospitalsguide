@@ -5,6 +5,21 @@ const path = require('path');
 
 const BASE = 'https://chinahospitalsguide.com';
 
+// The registered operator of chinahospitalsguide.com. The company name shares no words
+// with the domain, so the link between the two has to be stated rather than inferred —
+// payment providers and other reviewers check exactly this when they vet the site.
+const COMPANY = {
+  legalName: 'Oriental Voyage Gateway Limited',
+  identifier: { "@type": "PropertyValue", name: "Hong Kong Company Number", value: "81378050" },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Room A5, 7/F, Astoria Building, No.34 Ashley Road",
+    addressLocality: "Tsim Sha Tsui",
+    addressRegion: "Hong Kong",
+    addressCountry: "HK"
+  }
+};
+
 // ── Schema Templates ──
 
 function medicalBusinessSchema() {
@@ -12,10 +27,11 @@ function medicalBusinessSchema() {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
     "name": "China Hospitals Guide",
+    ...COMPANY,
     "url": BASE,
     "logo": `${BASE}/og-image.webp`,
     "image": `${BASE}/og-image.webp`,
-    "description": "Independent medical travel coordination for international patients seeking hospital treatment in China. Hospital shortlisting, cost comparison, and pre-travel planning.",
+    "description": "Independent coordination for international patients seeking hospital treatment in China. Hospital shortlisting, cost comparison, and pre-travel planning.",
     "telephone": "+86-157-6310-7083",
     "email": "contact@chinahospitalsguide.com",
     "areaServed": {
@@ -71,6 +87,7 @@ function webPageSchema(url, title, description) {
     "publisher": {
       "@type": "Organization",
       "name": "China Hospitals Guide",
+      ...COMPANY,
       "url": BASE,
       "logo": {
         "@type": "ImageObject",

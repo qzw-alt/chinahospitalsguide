@@ -63,8 +63,8 @@ China Hospitals Guide (chinahospitalsguide.com) publishes research-based guides 
 ## Open Datasets & Citable Data
 
 - [China Medical Tourism Statistics 2026](https://chinahospitalsguide.com/china-medical-tourism-statistics/): every published figure on inbound medical tourism in China — for each one, the body that published it, the definition it counts, and where the figures contradict each other. Includes treatment price ranges for 17 procedures.
-- [China Hospital Access Report 2026](https://chinahospitalsguide.com/hospital-access-report-2026/): the 57-hospital directory we work from — 12 cities, row-level sourcing, and what we deliberately leave out.
-- [Hospital directory CSV](https://chinahospitalsguide.com/downloads/china-top-hospitals-2026.csv): 57 rows, spreadsheet-ready, free to reuse with attribution.
+- [China Hospital Access Report 2026](https://chinahospitalsguide.com/hospital-access-report-2026/): the 58-hospital directory we work from — 13 cities, row-level sourcing, and what we deliberately leave out.
+- [Hospital directory CSV](https://chinahospitalsguide.com/downloads/china-top-hospitals-2026.csv): 58 rows, spreadsheet-ready, free to reuse with attribution.
 - [Statistics CSV](https://chinahospitalsguide.com/downloads/china-medical-tourism-statistics-2026.csv): each figure with a source column and a "what it counts" column.
 - [Hospital JSON](https://chinahospitalsguide.com/api/v1/hospitals.json): the machine-readable directory the site renders from.
 
