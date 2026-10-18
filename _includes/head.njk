@@ -2,6 +2,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="trustpilot-one-time-domain-verification-id" content="aa1ec133-05d6-4d4e-adb1-c925af1556e2">
     <meta name="theme-color" content="#1e3c72">
+    {#- 图标：此前站上一个 favicon 都没有，/favicon.ico 一直 404。
+        品牌标本来就有（assets/logo/logo-earth-cross-circle.svg），只是没人接到页面上。
+        SVG 优先、PNG 兜底，.ico 用真容器（scripts/make-favicon.js 生成），
+        这样浏览器、iOS 主屏、以及无脑抓 /favicon.ico 的爬虫和链接检查器都有东西可拿。 #}
+    <link rel="icon" href="{{ '/favicon.ico' | url }}" sizes="32x32">
+    <link rel="icon" href="{{ '/favicon.svg' | url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | url }}">
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}">
     {#- robotsMeta is opt-in so a page can ship its own directive. Anything that sets

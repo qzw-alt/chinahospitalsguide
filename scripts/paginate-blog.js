@@ -131,6 +131,11 @@ function paginateBlog(dir) {
       seoLinks += `\n    <link rel="next" href="${BASE}/blog/${page + 1}/">`;
     }
     if (page > 1) {
+      // Page 1 already carries "noindex, follow" from scripts/inject-robots-meta.js,
+      // which runs earlier in the build. Simply appending here shipped two robots
+      // metas per paginated page with two spellings of the same directive. Replace
+      // instead of append so every page ends up with exactly one.
+      html = html.replace(/\s*<meta\s+name=["']robots["'][^>]*>/gi, '');
       seoLinks += `\n    <meta name="robots" content="noindex,follow">`;
     }
     html = html.replace('</head>', seoLinks + '\n</head>');

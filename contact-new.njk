@@ -349,10 +349,13 @@ schema: |
         var action = form.getAttribute('action') || '';
 
         // Heading pages pass ?source= / ?treatment= so a lead arrives already labelled.
+        // The homepage hero form posts ?treatment= and ?country=; `country` was missing
+        // from this list, so the one thing the visitor actively selected — where they
+        // are coming from — never reached the lead record.
         try {
             var params = new URLSearchParams(window.location.search);
             var bits = [];
-            ['source', 'treatment', 'proc', 'condition'].forEach(function(k) {
+            ['source', 'treatment', 'country', 'proc', 'condition'].forEach(function(k) {
                 var v = params.get(k);
                 if (v) bits.push(k + '=' + v);
             });

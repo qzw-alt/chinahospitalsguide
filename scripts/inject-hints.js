@@ -9,6 +9,16 @@ const hints = `
     <link rel="dns-prefetch" href="//pagead2.googlesyndication.com">
     <link rel="preload" href="/styles.css" as="style">`;
 
+// 图标只在 _includes/head.njk 里有，也就是只有走 .njk 模板的页面才带。
+// 站上还有三百多个手写的旧 HTML 页面（blog/*.html、stories/、zh/ 等）各自
+// 写死了 <head>，它们一个 favicon 都没有，浏览器只能盲请求 /favicon.ico。
+// 现在 /favicon.ico 是真的存在了（scripts/make-favicon.js），但显式声明图标
+// 还能省掉那次盲请求，并让 iOS 主屏图标对。所以在产物里统一补一次。
+const icons = `
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">`;
+
 function injectHints(dir) {
   const entries = fs.readdirSync(dir, { withFileTypes: true });
   for (const entry of entries) {
@@ -17,11 +27,24 @@ function injectHints(dir) {
       if (!entry.name.startsWith('_')) injectHints(full);
     } else if (entry.name.endsWith('.html')) {
       let html = fs.readFileSync(full, 'utf8');
+      let changed = false;
+
       // 判据从"有没有字体链接"改成"有没有这些提示"，否则本脚本会在每次构建时重复注入
-      if (html.includes('rel="preload" href="/styles.css"')) continue; // 已有提示
-      html = html.replace('</title>', '</title>' + hints);
-      fs.writeFileSync(full, html);
-      console.log('Injected:', full);
+      if (!html.includes('rel="preload" href="/styles.css"') && html.includes('</title>')) {
+        html = html.replace('</title>', '</title>' + hints);
+        changed = true;
+      }
+
+      // 已有 <link rel="icon"> 的页面（走 head.njk 的那批）跳过，避免重复声明
+      if (!/rel=["'](?:icon|apple-touch-icon)["']/i.test(html) && html.includes('</title>')) {
+        html = html.replace('</title>', '</title>' + icons);
+        changed = true;
+      }
+
+      if (changed) {
+        fs.writeFileSync(full, html);
+        console.log('Injected:', full);
+      }
     }
   }
 }

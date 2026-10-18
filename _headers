@@ -1,0 +1,22 @@
+# Response headers for Cloudflare Pages.
+# Parsed by Cloudflare at deploy time — it must sit at the root of the published
+# output (_site/_headers), which is why eleventy.config.js passthrough-copies it.
+#
+# Deliberately NOT included, and why:
+#   * Content-Security-Policy — the site runs inline <style>/<script> blocks on most
+#     pages plus GA4, Clarity, AdSense and the PayPal SDK. An enforced CSP without a
+#     nonce/hash migration would break the checkout flow. Track as separate work.
+#   * Cross-Origin-Opener-Policy — PayPal's hosted buttons rely on window.opener in
+#     some flows; don't take the risk on the revenue path for a header nobody needs.
+
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: accelerometer=(), autoplay=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), usb=()
+
+# Never let a crawler or a link checker index the raw JSON API surface.
+/api/*
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: https://chinahospitalsguide.com

@@ -71,7 +71,15 @@ let totalEdits = 0;
 // 裸相对链接的正确目标取决于页面自己所在的目录（同样是 "pricing.html"，
 // 根页指向 /pricing，blog 页指向 /blog/pricing），所以必须逐文件解析，
 // 而且只在解析出来的文件真的存在时才改写 —— 否则宁可不动。
-const REL_RE = /(href|src)="([A-Za-z0-9_][A-Za-z0-9_\-./]*)\.html"/g;
+//
+// 2026-10-18: action / formaction 也要一起改。
+// 首页 hero 的 match-quick 表单是 <form action="contact.html" method="get">，
+// 漏掉 action 的后果是它一直打到 /contact.html，靠 Cloudflare 的 308 兜底。
+// 虽然 Cloudflare 会保留查询串（?treatment=&country= 没丢），但那是别人的实现
+// 细节，我们自己的产物不该依赖一次重定向：每跳一次就多一个失败点，
+// 而且 GET 表单在 308 之后的查询串保留行为并不由 RFC 保证。
+// \b 是必需的：没有它，"formaction=" 里的 "action=" 会被当成完整属性名匹配到。
+const REL_RE = /\b(href|src|action|formaction)="([A-Za-z0-9_][A-Za-z0-9_\-./]*)\.html"/g;
 
 function cleanRelative(file, original) {
   const dir = path.dirname(file);
