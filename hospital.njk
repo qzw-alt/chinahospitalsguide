@@ -36,6 +36,9 @@ pageStyle: |
   .h-proc:last-child{ border-bottom:0; }
   .h-proc .pprice { color:#2e7d32; font-weight:600; white-space:nowrap; float:right; margin-left:10px; }
   .h-proc .pname { font-weight:600; color:#1e3c72; }
+  .h-city-photo { max-width:1080px; margin:-40px auto 0; padding:0 20px; position:relative; z-index:1; }
+  .h-city-photo img { width:100%; aspect-ratio:3 / 2; object-fit:cover; display:block; border-radius:16px; box-shadow:0 12px 32px rgba(15,23,42,.18); }
+  .h-city-photo figcaption { font-size:.78rem; color:#8893a0; padding:8px 2px 0; }
 ---
 <section class="h-hero">
   <div class="h-shell">
@@ -56,6 +59,18 @@ pageStyle: |
     </div>
   </div>
 </section>
+
+{% set cityImg = cityImages[hospital.city] %}
+{% if cityImg %}
+<figure class="h-city-photo">
+  <img src="/images/hospitals/{{ cityImg.file }}.jpg"
+       srcset="/images/hospitals/{{ cityImg.file }}-480.webp 480w, /images/hospitals/{{ cityImg.file }}.webp 800w"
+       sizes="(max-width: 820px) 100vw, 1040px"
+       alt="{{ hospital.city }}, China — city view"
+       loading="lazy">
+  <figcaption>{{ hospital.city }}, China · Photo: {{ cityImg.author }} · {{ cityImg.license }} · <a href="/image-credits.html" style="color:#8893a0;">credits</a></figcaption>
+</figure>
+{% endif %}
 
 <main class="h-shell">
   <section class="h-section">

@@ -663,7 +663,37 @@ schema: |
     </section>
 
     <main class="hospitals-section">
-        <div class="hospital-grid" id="hospitalGrid"></div>
+        <div class="hospital-grid" id="hospitalGrid">
+            {%- for h in hospitals %}{% if h.category != 'rehabilitation' %}
+            {%- set img = cityImages[h.city] %}
+            <article class="hospital-card">
+                {% if img %}
+                <div class="hospital-image-wrap">
+                    <img class="hospital-image" src="/images/hospitals/{{ img.file }}.jpg" srcset="/images/hospitals/{{ img.file }}-480.webp 480w, /images/hospitals/{{ img.file }}.webp 800w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 383px" alt="{{ h.city }}, China" loading="lazy">
+                    <span class="hospital-image-label">{{ h.city }}</span>
+                </div>
+                {% endif %}
+                <div class="hospital-content">
+                    <div class="hospital-name">{{ h.name }}</div>
+                    {% if h.name_zh %}<div class="hospital-name-zh">{{ h.name_zh }}</div>{% endif %}
+                    <div class="hospital-location">📍 {{ h.city }}{% if h.district %}, {{ h.district }}{% endif %}</div>
+                    {% if h.rank or h.international %}
+                    <div class="badge-row">
+                        {% if h.international %}<span class="badge badge-intl">🌐 International Dept</span>{% endif %}
+                        {% if h.rank %}<span class="badge badge-3a">🏆 {{ h.rank }}</span>{% endif %}
+                    </div>
+                    {% endif %}
+                    {% if h.estimated_wait_weeks %}<div class="hospital-info">⏱ Est. wait: {{ h.estimated_wait_weeks }}</div>{% endif %}
+                    {% if h.address %}<div class="hospital-info" style="font-size:0.82rem;color:#8893a0">{{ h.address }}</div>{% endif %}
+                    <div class="hospital-actions">
+                        {% if h.website %}<a href="{{ h.website }}" target="_blank" rel="noopener" class="view-details-btn">🌐 Website</a>{% endif %}
+                        <a href="/hospitals/{{ h.id }}/" class="view-details-btn">📄 View Details</a>
+                        <a href="/contact" class="view-details-btn">📋 Get Matched</a>
+                    </div>
+                </div>
+            </article>
+            {%- endif %}{% endfor %}
+        </div>
     </main>
 
     <section class="hospitals-section" id="rehab-section" hidden>
@@ -728,7 +758,10 @@ schema: |
         }
 
         function fetchHospitals() {
-            grid.innerHTML = '<p style="text-align:center;color:#888;padding:2rem;grid-column:1/-1">Loading hospitals...</p>';
+            // Eleventy renders a static card for every hospital. The fetch below
+            // upgrades those cards with trust evidence and procedure prices; if it
+            // fails, the static cards stay in place rather than being replaced by
+            // an error message.
             Promise.all([
                 fetch('/api/v1/hospitals.json').then(function(r) { return r.json(); }),
                 fetch('/api/v1/procedures.json').then(function(r) { return r.json(); }).catch(function() { return { procedures: [] }; })
@@ -743,7 +776,6 @@ schema: |
                 renderWellness();
             })
             .catch(function(e) {
-                grid.innerHTML = '<p style="text-align:center;color:#c00;padding:2rem;grid-column:1/-1">Failed to load hospital data. Please try again later.</p>';
                 console.error(e);
             });
         }
