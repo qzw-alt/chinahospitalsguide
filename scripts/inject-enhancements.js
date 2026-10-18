@@ -21,7 +21,11 @@ const claritySnippet = `<script type="text/javascript">
     // 所以走同一套同意标记 chg_cookie_consent。未同意不加载，
     // 本次会话首次点 "Got it" 时由 ga4-events.js 调 chgLoadClarity()。
     var chgOk = false;
-    try { chgOk = localStorage.getItem('chg_cookie_consent') === '1'; } catch (e) {}
+    try {
+        var v = localStorage.getItem('chg_cookie_consent');
+        // '1' is the pre-2026 value; 'granted' is what the current banner writes.
+        chgOk = (v === '1' || v === 'granted');
+    } catch (e) {}
     if (chgOk) window.chgLoadClarity();
 </script>`;
 

@@ -16,7 +16,30 @@
 
 (function() {
     'use strict';
-    if (typeof gtag === 'undefined') return;
+
+    // gtag.js is consent-gated and may not have loaded yet. Keep a dataLayer
+    // stub so events queue instead of throwing, and so the consent banner below
+    // still runs on pages that no longer load the library up front.
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag !== 'function') {
+        window.gtag = function() { window.dataLayer.push(arguments); };
+    }
+    var gtag = window.gtag;
+
+    // Build-time gate (scripts/gate-tracking-consent.js) rewrites GA4 and
+    // AdSense to type="text/plain". Activate them only after acceptance.
+    function activateConsentScripts() {
+        document.querySelectorAll('script[type="text/plain"][data-consent]').forEach(function(old) {
+            if (old.getAttribute('data-activated')) return;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = old.getAttribute('data-src');
+            var co = old.getAttribute('data-crossorigin');
+            if (co) s.crossOrigin = co;
+            old.parentNode.insertBefore(s, old.nextSibling);
+            old.setAttribute('data-activated', '1');
+        });
+    }
 
     var PAGE_TYPE = document.body.getAttribute('data-page-type')
         || (location.pathname.indexOf('/blog/') === 0 ? 'article'
@@ -208,7 +231,10 @@
                 'analytics_storage': value
             });
         }
-        if (localStorage.getItem(CHOICE_KEY)) return;
+        var savedChoice = null;
+        try { savedChoice = localStorage.getItem(CHOICE_KEY); } catch (e) {}
+        if (savedChoice === 'granted' || savedChoice === '1') activateConsentScripts();
+        if (savedChoice) return;
         var bar = document.createElement('div');
         bar.id = 'cookieConsentBar';
         bar.innerHTML = '<div style="position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;z-index:99999;padding:14px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;font-family:Inter,sans-serif;font-size:0.88rem;box-shadow:0 -2px 20px rgba(0,0,0,0.3);">'
@@ -221,8 +247,12 @@
             try { localStorage.setItem(CHOICE_KEY, mode); } catch (e) {}
             applyConsent(mode);
             // Clarity 走同一套同意。构建时注入的 snippet 只在"上次已同意"时自动加载，
-            // 本次会话首次同意要在这里补触发。
-            if (mode === 'granted' && typeof window.chgLoadClarity === 'function') window.chgLoadClarity();
+            // 本次会话首次同意要在这里补触发。GA4/AdSense 同理：build-time gate
+            // 把它们的 script 改成 text/plain，同意后才在这里激活。
+            if (mode === 'granted') {
+                activateConsentScripts();
+                if (typeof window.chgLoadClarity === 'function') window.chgLoadClarity();
+            }
             bar.style.display = 'none';
         }
         document.getElementById('cookieConsentAccept').addEventListener('click', function() { choose('granted'); });
