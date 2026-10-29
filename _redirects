@@ -298,3 +298,29 @@
 /treatments/spine-surgery/ /conditions/spine-surgery/ 301
 /treatments/dental-implants/ /conditions/dental-implants/ 301
 /treatments/car-t-therapy/ /conditions/car-t-therapy/ 301
+
+# 2026-10-29: 20 legacy .html URLs that were still in Google's index but returned 404.
+# Source: GSC page dimension 2025-06-01..2026-10-28, regex .html -> 254 URLs.
+# 234 already resolved (96x301 + 138x308 via Cloudflare's automatic .html handling); these 20 did not.
+# Every target was verified to return 200 before this block was written.
+/course.html /medical-tourism-guide 308
+/course/ /medical-tourism-guide 308
+/course/index.html /medical-tourism-guide 308
+/course/chapter-1-healthcare-system.html /medical-tourism-guide 308
+/course/chapter-2-choosing-hospital.html /how-we-choose-hospitals 308
+/course/chapter-3-appointment.html /medical-tourism-guide 308
+/course/chapter-4-common-treatments.html /medical-tourism-guide 308
+/course/chapter-5-visa-travel.html /blog/china-medical-visa-guide-2026 308
+/course/chapter-6-translation-services.html /medical-chinese-phrases 308
+/course/chapter-7-cost-payment.html /payment-guide 308
+/course/chapter-9-follow-up.html /medical-tourism-guide 308
+/blog/best-hospitals-international-patients.html /blog/best-hospitals-china-international-patients 308
+/blog/best-hospital-china-international-patients.html /blog/best-hospitals-china-international-patients 308
+/blog/hospitals-for-international-patients.html /blog/best-hospitals-china-international-patients 308
+/blog/hospitals-for-international-patients-beijing-pumch.html /blog/hospitals-in-beijing-for-international-patients 308
+/blog/hospitals-in-guangzhou-international-patients.html /blog/hospitals-in-guangzhou-for-international-patients 308
+/blog/hospitals-xian-for-international-patients.html /blog/hospitals-in-xian-for-international-patients 308
+/blog/lasik-eye-surgery-2026.html /blog/lasik-eye-surgery-china-2026 308
+/blog/autonomous-robotics-surgery-china.html /blog/autonomous-robotic-surgery-china 308
+/blog/beijing-liposution-hospitals-2026.html /blog/beijing-liposuction-hospitals-2026 308
+/report-carlos-mendoza-1782620864897.html /stories/ 308
