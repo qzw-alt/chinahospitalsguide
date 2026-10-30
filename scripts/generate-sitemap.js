@@ -105,15 +105,59 @@ if (gitDates) {
   );
 }
 
+// A date the page itself declares. This is the most portable source: the file is
+// in the checkout no matter how the host builds the site, and it means "when the
+// content changed" rather than "when the repo was touched".
+function declaredDate(file) {
+  let text;
+  try { text = fs.readFileSync(file, 'utf8'); } catch { return null; }
+  const head = text;
+
+  if (head.startsWith('---')) {
+    const end = head.indexOf('\n---', 3);
+    const fm = end > 0 && end < 4000 ? head.slice(0, end) : head.slice(0, 2000);
+    const m = fm.match(/^updated:\s*"?(\d{4}-\d{2}-\d{2})/m)
+           || fm.match(/^date:\s*"?(\d{4}-\d{2}-\d{2})/m);
+    if (m) return m[1];
+  }
+
+  // Hand-written legacy posts carry JSON-LD instead of front matter. Several
+  // were seeded with a placeholder datePublished of 2026-01-01, so dateModified
+  // is the honest field to read first.
+  const dm = head.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})/);
+  if (dm) return dm[1];
+
+  const dp = head.match(/"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})/);
+  if (dp) return dp[1];
+
+  const lu = head.match(/Last updated:\s*([A-Z][a-z]+)\s+(\d{1,2}),?\s+(\d{4})/);
+  if (lu) {
+    const months = ['January','February','March','April','May','June','July',
+                    'August','September','October','November','December'];
+    const mi = months.indexOf(lu[1]);
+    if (mi >= 0) return `${lu[3]}-${String(mi + 1).padStart(2, '0')}-${lu[2].padStart(2, '0')}`;
+  }
+
+  return null;
+}
+
 function lastmodFor(sitePath, fallback) {
+  const sources = sourceCandidates(sitePath);
+
+  for (const src of sources) {
+    const d = declaredDate(src);
+    if (d) return d;
+  }
+
   if (gitDates) {
     let best = null;
-    for (const src of sourceCandidates(sitePath)) {
+    for (const src of sources) {
       const d = gitDates.get(src);
       if (d && (!best || d > best)) best = d;
     }
     if (best) return best;
   }
+
   return fallback.toISOString().slice(0, 10);
 }
 
