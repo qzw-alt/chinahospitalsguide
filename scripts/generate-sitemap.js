@@ -1,58 +1,8 @@
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
 
 const BASE = 'https://chinahospitalsguide.com';
 
-// ── lastmod ──────────────────────────────────────────────────────────────
-// A <lastmod> of the build date tells Google nothing: every URL changes at
-// once on every deploy. Use the last commit that touched the page's SOURCE
-// instead. One `git log` call builds the whole map — per-file `git log`
-// would be ~300 subprocesses.
-function buildGitDates() {
-  const map = new Map();
-  let out;
-  try {
-    out = execSync('git log --pretty=format:COMMIT:%cI --name-only --no-merges', {
-      encoding: 'utf8',
-      maxBuffer: 128 * 1024 * 1024,
-      stdio: ['ignore', 'pipe', 'ignore'],
-    });
-  } catch (e) {
-    console.warn('sitemap: git history unavailable, lastmod falls back to file mtime');
-    return null;
-  }
-  let cur = null;
-  for (const line of out.split('\n')) {
-    if (line.startsWith('COMMIT:')) { cur = line.slice(7, 17); continue; }  // YYYY-MM-DD
-    const p = line.trim();
-    if (!p || !cur) continue;
-    if (!map.has(p)) map.set(p, cur);   // newest commit first, so first wins
-  }
-  return map;
-}
-
-// Cloudflare Pages builds from a checkout without usable git history, so the
-// git path above fails there and every URL would get the build date. Fall back to
-// a map committed to the repo, refreshed whenever a build runs with git available.
-const DATE_CACHE = path.join(__dirname, 'lastmod-dates.json');
-
-function readDateCache() {
-  try {
-    const raw = JSON.parse(fs.readFileSync(DATE_CACHE, 'utf8'));
-    return new Map(Object.entries(raw));
-  } catch {
-    return null;
-  }
-}
-
-function writeDateCache(map) {
-  try {
-    fs.writeFileSync(DATE_CACHE, JSON.stringify(Object.fromEntries(map), null, 0));
-  } catch {
-    // A read-only checkout is fine — the cache is an optimisation, not a dependency.
-  }
-}
 
 // Pages produced by a paginated template have no source file of their own.
 // Date them off the template plus the data that feeds it.
@@ -78,31 +28,6 @@ function sourceCandidates(sitePath) {
     if (sitePath.startsWith(fam.prefix)) out.push(...fam.sources);
   }
   return out;
-}
-
-// Cloudflare clones shallow, so `git log` succeeds there but returns a single
-// commit — every file it does not know about would fall back to the build date,
-// which is exactly the problem this cache exists to avoid. Merge instead of
-// choosing: the committed map carries real history, and any newer date git can
-// see wins.
-const cachedDates = readDateCache();
-const freshDates = buildGitDates();
-let gitDates = cachedDates;
-
-if (freshDates) {
-  if (!gitDates) gitDates = new Map();
-  for (const [file, date] of freshDates) {
-    const prev = gitDates.get(file);
-    if (!prev || date > prev) gitDates.set(file, date);
-  }
-  writeDateCache(gitDates);
-}
-
-if (gitDates) {
-  console.log(
-    `sitemap: ${gitDates.size} source dates ` +
-    `(${cachedDates ? 'committed map' : 'git only'}${freshDates ? ' + git' : ''})`
-  );
 }
 
 // A date the page itself declares. This is the most portable source: the file is
@@ -171,15 +96,6 @@ function lastmodFor(sitePath, fallback) {
   for (const src of sources) {
     const d = declaredDate(src);
     if (d) { lastmodSource.declared++; return d; }
-  }
-
-  if (gitDates) {
-    let best = null;
-    for (const src of sources) {
-      const d = gitDates.get(src);
-      if (d && (!best || d > best)) best = d;
-    }
-    if (best) { lastmodSource.git++; return best; }
   }
 
   const cluster = clusterDate(sitePath);
@@ -314,8 +230,6 @@ const urls = candidates.filter(c => {
 }).sort((a, b) => a.url.localeCompare(b.url));
 
 let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
-xml += `<!-- lastmod sources: declared=${lastmodSource.declared} git=${lastmodSource.git} cluster=${lastmodSource.cluster} default=${lastmodSource.default} -->\n`;
-xml += `<!-- diag mapSize=${gitDates ? gitDates.size : 'null'} hospital.njk=${gitDates ? gitDates.get('hospital.njk') : '-'} hospitals.json=${gitDates ? gitDates.get('api/v1/hospitals.json') : '-'} condition.njk=${gitDates ? gitDates.get('condition.njk') : '-'} -->\n`;
 xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
 
 for (const { url, lastmod } of urls) {
