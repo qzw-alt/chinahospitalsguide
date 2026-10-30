@@ -141,6 +141,28 @@ function declaredDate(file) {
   return null;
 }
 
+// Template-generated pages have no date of their own; their content comes from a
+// data file plus a template. Hosts that build from a shallow clone cannot read
+// that file's history, and stamping all of them with the build date is the exact
+// signal this script exists to avoid, so each family carries its last real edit.
+// Bump the date when the data behind the family changes.
+const DEFAULT_PAGE_DATE = '2026-10-01';
+
+const CLUSTER_DATES = [
+  { prefix: '/hospitals/',   date: '2026-10-18' },
+  { prefix: '/conditions/',  date: '2026-10-01' },
+  { prefix: '/specialties/', date: '2026-10-01' },
+  { prefix: '/treatments/',  date: '2026-10-06' },
+  { prefix: '/cost-guides/', date: '2026-10-01' },
+];
+
+function clusterDate(sitePath) {
+  for (const c of CLUSTER_DATES) {
+    if (sitePath.startsWith(c.prefix)) return c.date;
+  }
+  return null;
+}
+
 function lastmodFor(sitePath, fallback) {
   const sources = sourceCandidates(sitePath);
 
@@ -158,7 +180,13 @@ function lastmodFor(sitePath, fallback) {
     if (best) return best;
   }
 
-  return fallback.toISOString().slice(0, 10);
+  const cluster = clusterDate(sitePath);
+  if (cluster) return cluster;
+
+  // Never fall back to mtime: on a fresh checkout that is the build date for
+  // every file, which is the whole problem. Most of the loose static pages last
+  // changed in the 2026-10-01 pass; a slightly stale date beats a fake fresh one.
+  return DEFAULT_PAGE_DATE;
 }
 
 // Top-level directories that are internal, dead, or otherwise non-indexable.
