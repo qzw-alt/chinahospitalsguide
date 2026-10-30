@@ -163,12 +163,14 @@ function clusterDate(sitePath) {
   return null;
 }
 
+const lastmodSource = { declared: 0, git: 0, cluster: 0, default: 0 };
+
 function lastmodFor(sitePath, fallback) {
   const sources = sourceCandidates(sitePath);
 
   for (const src of sources) {
     const d = declaredDate(src);
-    if (d) return d;
+    if (d) { lastmodSource.declared++; return d; }
   }
 
   if (gitDates) {
@@ -177,15 +179,16 @@ function lastmodFor(sitePath, fallback) {
       const d = gitDates.get(src);
       if (d && (!best || d > best)) best = d;
     }
-    if (best) return best;
+    if (best) { lastmodSource.git++; return best; }
   }
 
   const cluster = clusterDate(sitePath);
-  if (cluster) return cluster;
+  if (cluster) { lastmodSource.cluster++; return cluster; }
 
   // Never fall back to mtime: on a fresh checkout that is the build date for
   // every file, which is the whole problem. Most of the loose static pages last
   // changed in the 2026-10-01 pass; a slightly stale date beats a fake fresh one.
+  lastmodSource.default++;
   return DEFAULT_PAGE_DATE;
 }
 
@@ -311,6 +314,7 @@ const urls = candidates.filter(c => {
 }).sort((a, b) => a.url.localeCompare(b.url));
 
 let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
+xml += `<!-- lastmod sources: declared=${lastmodSource.declared} git=${lastmodSource.git} cluster=${lastmodSource.cluster} default=${lastmodSource.default} -->\n`;
 xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
 
 for (const { url, lastmod } of urls) {
