@@ -7,11 +7,11 @@ subtitle: "Most hospitals we cover are places you go when something is wrong and
 date: 2026-10-13
 updated: 2026-10-13
 sources:
-  - "Hebei Rehabilitation Hospital official site — hospital profile (hbskfyy.com/introduce/)"
-  - "Hebei Rehabilitation Hospital official site — institutional history, '回首辉煌，走近河北省医疗气功医院' (hbskfyy.com/article/19.html, 2013-08-07)"
-  - "Hebei Provincial Administration of Traditional Chinese Medicine listing for the hospital (hebtcm.cn)"
+  - "Hebei Rehabilitation Hospital — [hospital profile](https://www.hbskfyy.com/introduce/)"
+  - "Hebei Rehabilitation Hospital — [institutional history, '回首辉煌，走近河北省医疗气功医院' (2013-08-07)](https://www.hbskfyy.com/article/19.html)"
+  - "Hebei Provincial Administration of Traditional Chinese Medicine — [hospital listing](https://www.hebtcm.cn)"
   - "Hebei Provincial Healthcare Security Administration notice, March 2023 — '医疗气功治疗' added to the provincial medical insurance payment list as a Class A item (reported by Cangzhou Daily, 2023-03-30)"
-  - "China News of Traditional Chinese Medicine, 2006-09-28 — training programme counts, reproduced by the Shanghai Qigong Research Institute (shqigong.com)"
+  - "China News of Traditional Chinese Medicine, 2006-09-28 — training programme counts, reproduced by the [Shanghai Qigong Research Institute](https://www.shqigong.com)"
   - "Hebei Rehabilitation Hospital news releases — Belgian medical qigong study group, July 2026; 2026 International Medical Qigong Academic Exchange, May 2026"
 schema: |
   [
@@ -21,7 +21,7 @@ schema: |
       "headline": "Medical Qigong in China 2026: Inside the Only Government-Run Qigong Hospital",
       "description": "There is a public hospital in Beidaihe that has been treating patients with qigong for seventy years. What it is, what it is not, and what it means for an international patient.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

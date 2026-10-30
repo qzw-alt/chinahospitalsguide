@@ -8,7 +8,7 @@ date: 2026-09-20
 updated: 2026-09-20
 sources:
   - "National Health Commission of the PRC — regulation of cellular immunotherapy clinical application"
-  - "Hainan Boao Lecheng International Medical Tourism Pilot Zone — approved biomedical new-technology projects"
+  - "Hainan Boao Lecheng International Medical Tourism Pilot Zone — approved biomedical new-technology projects — [Hainan FTP: overseas patients in the special medical zone](https://en.hnftp.gov.cn/News2024/Latest/202601/t20260130_3489443.html)"
   - "Regulations on the Administration of Clinical Research and Clinical Translation of New Biomedical Technologies (effective 1 May 2026)"
 schema: |
   [
@@ -18,7 +18,7 @@ schema: |
       "headline": "Dendritic Cell Therapy in China 2026: What's Legal, Who Can Get It",
       "description": "Dendritic cell (DC) therapy is not routine care anywhere in mainland China. Where it is legal, how the 2026 rules tightened, and how to spot a clinic selling a cure.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

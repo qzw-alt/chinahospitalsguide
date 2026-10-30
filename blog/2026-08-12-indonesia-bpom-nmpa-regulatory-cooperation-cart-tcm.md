@@ -19,7 +19,7 @@ schema: |
       "headline": "China Supplies 30% of Indonesia's Herbal Medicine Imports: New BPOM-NMPA Pact Speeds CAR-T and TCM Access",
       "description": "Indonesia's BPOM and China's NMPA are renewing their drug-regulation MoU, covering CAR-T (ATMP), clinical trials and traditional medicine. What this means for Indonesian patients heading to China.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

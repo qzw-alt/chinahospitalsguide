@@ -7,9 +7,9 @@ subtitle: "Stroke care has two halves, and most international patients travel fo
 date: 2026-09-23
 updated: 2026-09-23
 sources:
-  - "World Health Organization and AHA/ASA guidance on early stroke rehabilitation and the post-stroke recovery window"
-  - "China Hospitals Guide condition directory and hospital records (conditions/stroke-rehab)"
-  - "China Hospitals Guide published cost ranges (stroke treatment and rehabilitation reference ranges)"
+  - "World Health Organization — [Stroke fact sheet](https://www.who.int/news-room/fact-sheets/detail/stroke)"
+  - "American Heart Association / American Stroke Association — [Guidelines for Adult Stroke Rehabilitation and Recovery](https://pubmed.ncbi.nlm.nih.gov/27145936/)"
+  - "China Hospitals Guide — [Stroke Rehabilitation: hospitals and cost ranges](https://chinahospitalsguide.com/conditions/stroke-rehab/)"
 schema: |
   [
     {
@@ -18,7 +18,7 @@ schema: |
       "headline": "Stroke Rehabilitation in China 2026: Why the First Six Months Decide the Outcome, and What a Programme Costs",
       "description": "Stroke rehabilitation in China: why the first three to six months matter most, what an inpatient programme involves, where TCM fits, and what it costs.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

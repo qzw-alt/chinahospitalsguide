@@ -19,7 +19,7 @@ schema: |
       "headline": "China's Biotech Boom Hits a New Milestone: 76 Innovative Drugs in 2025, 30% of Global Pipeline",
       "description": "NMPA approved 76 innovative drugs in 2025 (up from 48 in 2024), and Chinese biopharma now accounts for 30% of the global pipeline. What this means for international cancer patients and clinical-trial access.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

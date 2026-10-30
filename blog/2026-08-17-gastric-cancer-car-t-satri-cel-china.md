@@ -7,8 +7,8 @@ subtitle: "The world's first CAR-T cell therapy for a solid tumor — targeting 
 date: 2026-08-17
 updated: 2026-08-17
 sources:
-  - "NMPA approval announcement for satri-cel (satricabtagene autoleucel), June 2026"
-  - "Qi et al., The Lancet — CT041-ST-01 phase II trial data"
+  - "NMPA approval of satri-cel, June 2026 — [A Historic Milestone in Oncology: World's First Solid Tumor CAR-T Therapy Approved in China](https://jicc.jiahui.com/en_US/news/214)"
+  - "Qi et al., The Lancet — [CT041-ST-01 phase II trial](https://pubmed.ncbi.nlm.nih.gov/40460847/)"
 
 schema: |
   [
@@ -18,7 +18,7 @@ schema: |
       "headline": "World's First CAR-T for Gastric Cancer: Satri-cel (CLDN18.2) in China — Trial Data, Eligibility & Risks",
       "description": "Satri-cel, the world's first CAR-T for gastric cancer (CLDN18.2), is NMPA-approved in China. Lancet CT041-ST-01 data: PFS HR 0.37, ORR 22% vs 4%. Who qualifies, risks, how to apply.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

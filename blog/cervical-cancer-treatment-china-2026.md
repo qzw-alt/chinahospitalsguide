@@ -7,8 +7,8 @@ subtitle: "Few cancers hinge as much on one fact as cervical cancer does: how fa
 date: 2026-09-19
 updated: 2026-09-19
 sources:
-  - "NCCN Clinical Practice Guidelines in Oncology — Cervical Cancer (FIGO 2018 staging)"
-  - "China Hospitals Guide condition directory and hospital profiles (conditions/cervical-cancer, hospital detail pages)"
+  - "NCCN Clinical Practice Guidelines in Oncology — Cervical Cancer (FIGO 2018 staging) — [NCCN Guidelines index](https://www.nccn.org/guidelines/category_1), [NCCN patient guideline: Cervical Cancer](https://www.nccn.org/patients/guidelines/content/PDF/cervical-patient.pdf)"
+  - "China Hospitals Guide condition directory and hospital profiles — [conditions/cervical-cancer](https://chinahospitalsguide.com/conditions/cervical-cancer/)"
   - "Hospital official profiles: Cancer Hospital CAMS, Sun Yat-sen University Cancer Center, Fudan University Shanghai Cancer Center, Tianjin Medical University Cancer Institute, Fudan Women's Hospital"
 schema: |
   [
@@ -18,7 +18,7 @@ schema: |
       "headline": "Cervical Cancer Treatment in China 2026: Surgery, Chemoradiation or Brachytherapy — How Staging Decides, and What It Costs",
       "description": "Cervical cancer in China: surgery for early stage, chemoradiation plus brachytherapy for locally advanced disease. Costs, top hospitals, and the staging path.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

@@ -19,7 +19,7 @@ schema: |
       "headline": "China Clears a New Immunotherapy for 'Cold' Colorectal Cancer: PD-L1 × 4-1BB Bispecific Gets IND for MSS/pMMR mCRC",
       "description": "China approved Leads Biolabs' Opamtistomig (LBL-024) PD-L1 × 4-1BB bispecific for combination trials in MSS/pMMR metastatic colorectal cancer — the 95% of CRC patients who do not respond to standard checkpoint inhibitors.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

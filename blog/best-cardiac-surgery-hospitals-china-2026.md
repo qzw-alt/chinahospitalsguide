@@ -7,8 +7,8 @@ subtitle: "CABG in China: $15K-$30K, wait 2-4 weeks, top hospitals with internat
 date: 2026-08-14
 updated: 2026-08-14
 sources:
-  - "Hospital official websites"
-  - "Fudan University hospital rankings"
+  - "Fuwai Hospital — [official website](https://www.fuwaihospital.org/)"
+  - "Fudan University hospital rankings — [中国医院排行榜](https://www.yyranking.com/)"
   - "Published 2026 cardiac surgery cost data"
 
 schema: |
@@ -19,7 +19,7 @@ schema: |
       "headline": "Heart Bypass Surgery in China 2026: $15K-$30K, Top Hospitals & How to Get Treatment",
       "description": "Heart bypass (CABG) in China costs $15K-$30K vs $30K-$60K Singapore, $100K-$200K US. Fuwai, Anzhen, Zhongshan: costs, waiting times, and how international patients book surgery.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

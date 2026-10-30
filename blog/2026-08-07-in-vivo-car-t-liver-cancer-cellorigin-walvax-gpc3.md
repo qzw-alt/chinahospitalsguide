@@ -19,7 +19,7 @@ schema: |
       "headline": "In Vivo CAR-T for Liver Cancer Reaches Patients in China: GPC3 mRNA Program + Walvax Manufacturing Deal",
       "description": "CellOrigin is testing mRNA-LNP 'in vivo CAR' therapy for liver cancer — T cells programmed inside the body, not in a lab. GPC3 target, Walvax manufacturing deal, first patients already dosed in 2026.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

@@ -7,8 +7,8 @@ subtitle: "A 66-patient randomised trial from the Second Affiliated Hospital of 
 date: 2026-07-27
 updated: 2026-07-27
 sources:
-  - "WHO — Traditional Medicine and acupuncture references"
-  - "Published randomized controlled trial on electroacupuncture for facial paralysis"
+  - "WHO — [Traditional, complementary and integrative medicine](https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine)"
+  - "News-Medical — [Gentle electroacupuncture effectively promotes nerve repair in facial paralysis](https://www.news-medical.net/news/20260720/Gentle-electroacupuncture-effectively-promotes-nerve-repair-in-facial-paralysis.aspx)"
 permalink: "/blog/2026-07-27-electroacupuncture-facial-paralysis-gentle-current-china-rct-2026.html"
 canonical: "https://chinahospitalsguide.com/blog/2026-07-27-electroacupuncture-facial-paralysis-gentle-current-china-rct-2026.html"
 ogType: "article"
@@ -24,7 +24,7 @@ schema: |
       "headline": "Gentle Electroacupuncture Matches Strong Current for Long-Term Facial Paralysis: 2026 Chinese RCT",
       "description": "A 2026 randomised trial from Guangzhou University of Chinese Medicine found gentle electroacupuncture worked as well as strong stimulation for chronic facial paralysis, with 66 patients across three arms. What the finding changes for international patients considering acupuncture in China.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

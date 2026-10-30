@@ -19,7 +19,7 @@ schema: |
       "headline": "Ivonescimab Cuts EGFR Lung Cancer Death Risk 24%: FDA Decision Due November 14, 2026",
       "description": "Updated HARMONi data show China-developed ivonescimab cut death risk 24% in EGFR-mutant lung cancer. FDA decision November 14, 2026; the drug is already in routine use in China.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

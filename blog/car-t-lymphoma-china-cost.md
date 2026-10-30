@@ -7,8 +7,8 @@ subtitle: "Relapsed or refractory lymphoma is the most common indication for CAR
 date: 2026-08-14
 updated: 2026-08-14
 sources:
-  - "NMPA — approved CAR-T products"
-  - "Official hospital websites"
+  - "NMPA — approved CAR-T products — [Xinhua: domestic CD19 CAR-T approval (2025-07-31)](http://www.news.cn/health/20250731/187283bee73a46b0b08f9faae84b1574/c.html)"
+  - "Official hospital websites — [Ruijin Hospital](https://www.ruijin.com/), [Renji Hospital](https://www.renji.com/)"
   - "Published 2026 CAR-T pricing reports"
 
 schema: |
@@ -19,7 +19,7 @@ schema: |
       "headline": "CAR-T Therapy for Lymphoma in China 2026: $89K-$151K, Top Hospitals & How to Get Treatment",
       "description": "CAR-T for lymphoma (DLBCL) in China: $89K-$151K commercial, $30K-$80K clinical trials. Top hospitals, waiting time, and how international patients get treated.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

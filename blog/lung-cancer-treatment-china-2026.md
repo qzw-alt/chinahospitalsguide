@@ -7,8 +7,8 @@ subtitle: "Lung cancer treatment in China costs $15,000-$30,000 for lobectomy an
 date: 2026-08-14
 updated: 2026-08-14
 sources:
-  - "National Cancer Center of China (国家癌症中心) — lung cancer treatment guidelines"
-  - "Published 2026 cost data for lobectomy and immunotherapy in China vs US"
+  - "National Cancer Center of China — [Cancer Hospital, Chinese Academy of Medical Sciences](https://www.cicams.ac.cn/)"
+  - "China Hospitals Guide — [procedure cost comparison](https://chinahospitalsguide.com/blog/cost-comparison-procedures)"
 
 schema: |
   [
@@ -18,7 +18,7 @@ schema: |
       "headline": "Lung Cancer Treatment in China 2026: $15K-$30K Surgery, Top Hospitals & How to Get Care",
       "description": "Lung cancer treatment in China: lobectomy $15K-$30K, full course $30K-$60K — 75-80% below US. Top 4 hospitals, timeline, and how to start. 2026 guide.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

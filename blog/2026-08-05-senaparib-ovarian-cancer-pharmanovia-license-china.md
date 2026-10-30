@@ -19,7 +19,7 @@ schema: |
       "headline": "Senaparib: China-Approved Ovarian Cancer Drug Now Licensed Across 66 Countries — Cost and Access in China",
       "description": "China's PARP inhibitor senaparib was licensed to Pharmanovia for 66 countries on July 31, 2026. NRDL pricing, treatment costs, and access for international ovarian cancer patients in China.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

@@ -7,10 +7,10 @@ subtitle: "Relapsed/refractory multiple myeloma is treated with BCMA-targeted CA
 date: 2026-08-17
 updated: 2026-08-17
 sources:
-  - "National Medical Products Administration (NMPA) — approved CAR-T product database"
-  - "U.S. FDA — BCMA CAR-T product labeling (Abecma, Carvykti)"
+  - "National Medical Products Administration (NMPA) — approved CAR-T product database — [Xinhua: domestic CD19 CAR-T approval (2025-07-31)](http://www.news.cn/health/20250731/187283bee73a46b0b08f9faae84b1574/c.html)"
+  - "U.S. FDA — BCMA CAR-T product labeling — [Abecma (FDA)](https://www.fda.gov/vaccines-blood-biologics/abecma), [Carvykti (DailyMed)](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d040b91-3fb8-41db-ba7f-60a36f06e2c2)"
   - "Published 2026 pricing reports for commercial BCMA CAR-T in China"
-  - "Official hospital websites for top CAR-T centers"
+  - "Official hospital websites for top CAR-T centers — [Ruijin Hospital](https://www.ruijin.com/), [Renji Hospital](https://www.renji.com/)"
 
 schema: |
   [
@@ -20,7 +20,7 @@ schema: |
       "headline": "CAR-T Therapy for Multiple Myeloma in China 2026: $89K-$151K, Top Hospitals & How to Get Treatment",
       "description": "BCMA CAR-T for multiple myeloma in China: $89K-$151K commercial, $30K-$80K clinical trials. Approved products, top hospitals, waiting time, and how international patients get treated.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

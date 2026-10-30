@@ -19,7 +19,7 @@ schema: |
       "headline": "Chinese 3D-Printed Implant Rebuilds a Pelvis After Bone Cancer: The Lahore Case and How to Get Custom Implant Surgery in China",
       "description": "A Lahore hospital rebuilt a 26-year-old's hip with a Chinese 3D-printed pelvic implant after chondrosarcoma. Why China leads custom implant surgery — and how international patients access it.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

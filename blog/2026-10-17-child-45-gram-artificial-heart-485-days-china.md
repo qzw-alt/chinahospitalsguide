@@ -7,11 +7,11 @@ subtitle: "The hospital calls it the longest pediatric biventricular support on 
 date: 2026-10-17
 updated: 2026-10-17
 sources:
-  - "Hubei Daily, 2026-10-15 — '护航485天创全球记录'"
-  - "Changjiang Daily, 2026-10-16 — '中国心为8岁男童续命485天'"
+  - "Hubei Daily — [护航485天创全球记录 “中国心”陪患儿等来“第二次心跳”](https://news.hubeidaily.net/pc/c_6075106.html)"
+  - "Changjiang Daily — [“中国心”为8岁男童续命485天](https://cjrb.cjn.cn/html/2026-10/16/content_151732_3922429.htm)"
   - "Hubei Broadcasting and Television, 2026-10-15 — '全球首例！最小人工心485天后桥接心脏移植成功'"
-  - "Guangming Online, 2026-10-17 — '植入全球最轻最小人工心的俊俊，迎来好消息'"
-  - "Xinhua, 2025-04-15 (English) — 'Chinese doctors implant world's smallest artificial heart in 7-year-old boy'"
+  - "Guangming Online — [植入全球最轻最小“人工心”的俊俊，迎来好消息！](https://m.gmw.cn/toutiao/2026-10/17/content_1304576421.htm)"
+  - "Xinhua, 2025-04-15 (English) — [Chinese doctors implant world's smallest artificial heart in 7-year-old boy](https://english.news.cn/20250415/50d303afc0a34f1080010656e2a23d70/c.html)"
   - "Xinhua, 2025-09-25 — '中国自主研发儿童型人工双心成功植入' (separate Nanjing case)"
 schema: |
   [
@@ -21,7 +21,7 @@ schema: |
       "headline": "A 45-Gram Artificial Heart Ran for 485 Days in an 8-Year-Old Boy",
       "description": "Wuhan's Union Hospital says a child lived 485 days on a fully magnetically levitated biventricular pump before receiving a donor heart. What the hospital claimed, what the device is, and what has not been verified.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

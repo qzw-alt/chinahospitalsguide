@@ -25,7 +25,7 @@ layout: base.njk
         <p style="font-weight:700;margin:14px 0 6px;">Sources</p>
         <ol style="margin:0 0 6px;padding-left:20px;font-size:0.9rem;color:#4b5565;">
         {%- for s in sources %}
-            <li>{{ s }}</li>
+            <li>{{ s | linkifySources | safe }}</li>
         {%- endfor %}
         </ol>
     </div>
@@ -33,6 +33,7 @@ layout: base.njk
     {%- if reviewed %}
     <p>Reviewed for medical accuracy: {{ reviewed }}.</p>
     {%- endif %}
+    <p>Written and maintained by the China Hospitals Guide editorial team. Operated by Oriental Voyage Gateway Limited, Hong Kong company no. 81378050.</p>
     <p>China Hospitals Guide provides independent coordination for international patients seeking treatment in China. We are not a hospital, doctor, or medical provider — we do not diagnose, guarantee treatment outcomes, or replace professional medical advice. Prices are estimates; final quotes come from hospitals.</p>
     <p><a href="{{ '/about.html' | url }}">Editorial policy</a></p>
     <p><a href="{{ '/blog/' | url }}">Back to Blog</a> | <a href="{{ '/contact.html' | url }}">Start Free Case Review</a></p>

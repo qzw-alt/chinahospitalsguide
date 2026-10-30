@@ -7,8 +7,8 @@ subtitle: "China has more NMPA-approved CAR-T products than any other country. C
 date: 2026-08-15
 updated: 2026-08-15
 sources:
-  - "National Medical Products Administration (NMPA) — approved CAR-T product database"
-  - "Official hospital websites for top CAR-T centers with international departments"
+  - "National Medical Products Administration (NMPA) — approved CAR-T product database — [Xinhua: domestic CD19 CAR-T approval (2025-07-31)](http://www.news.cn/health/20250731/187283bee73a46b0b08f9faae84b1574/c.html)"
+  - "Official hospital websites for top CAR-T centers with international departments — [Ruijin Hospital](https://www.ruijin.com/), [Renji Hospital](https://www.renji.com/)"
   - "Published 2026 pricing reports for commercial and clinical CAR-T in China"
 
 schema: |
@@ -19,7 +19,7 @@ schema: |
       "headline": "CAR-T Therapy Hospitals in China 2026: $89K-$151K, Top 5 Centers & How to Get Treatment",
       "description": "CAR-T in China: $89K-$151K commercial, $30K-$80K trials. Top 5 hospitals with international departments, wait times, and how to apply. 2026 guide.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

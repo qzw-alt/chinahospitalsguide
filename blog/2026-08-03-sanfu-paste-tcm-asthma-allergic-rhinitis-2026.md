@@ -18,7 +18,7 @@ schema: |
       "headline": "Sanfu Paste 2026: China's Dog-Day Herbal Patch for Asthma and Allergic Rhinitis — Final Round Bookings Open",
       "description": "Sanfu paste (三伏贴), the dog-day TCM patch for asthma and allergic rhinitis, returns for 2026 with final-round bookings open before Aug 15. Evidence, hospitals, and costs for international patients.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

@@ -7,9 +7,8 @@ subtitle: "A faulty heart valve is not one decision but three, taken in sequence
 date: 2026-09-23
 updated: 2026-09-23
 sources:
-  - "NCCN and ACC/AHA valvular heart disease management framework (repair-first, heart-team assessment)"
-  - "China Hospitals Guide condition directory and hospital records (conditions/heart-valve-disease)"
-  - "China Hospitals Guide published cost ranges (heart valve replacement reference range)"
+  - "American College of Cardiology / American Heart Association — [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://pubmed.ncbi.nlm.nih.gov/33332150/)"
+  - "China Hospitals Guide — [Heart Valve Disease: hospitals and cost ranges](https://chinahospitalsguide.com/conditions/heart-valve-disease/)"
 schema: |
   [
     {
@@ -18,7 +17,7 @@ schema: |
       "headline": "Heart Valve Disease Treatment in China 2026: Repair, Replacement or TAVR — How the Choice Is Made, and What It Costs",
       "description": "Heart valve disease in China: repair vs replacement, mechanical vs biological valves, and open surgery vs TAVR. Costs, hospitals, and how the choice is made.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

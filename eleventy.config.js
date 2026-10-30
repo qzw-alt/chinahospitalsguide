@@ -1,4 +1,18 @@
 module.exports = function(eleventyConfig) {
+  // Sources are plain strings in front matter. A few carry a markdown link
+  // ("WHO — [report](https://...)"); render those as anchors so a reader can
+  // actually check the citation instead of being told to trust a title.
+  eleventyConfig.addFilter('linkifySources', function(s) {
+    const escaped = String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+    return escaped.replace(
+      /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+      '<a href="$2" rel="noopener noreferrer">$1</a>'
+    );
+  });
+
   // Format YAML dates (parsed as Date objects) as YYYY-MM-DD
   eleventyConfig.addFilter('dateDisplay', function(d) {
     if (!d) return '';

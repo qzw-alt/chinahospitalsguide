@@ -7,8 +7,8 @@ subtitle: "Total knee replacement in China costs $8,000-$12,000 — 70% below US
 date: 2026-08-14
 updated: 2026-08-14
 sources:
-  - "Beijing Jishuitan Hospital (北京积水潭医院) — official website"
-  - "Published 2026 cost comparisons for total knee replacement in China vs US/UK/Singapore"
+  - "Beijing Jishuitan Hospital — [official English site](https://www.jst-hosp.com.cn/Html/News/Main/324.html)"
+  - "China Hospitals Guide — [procedure cost comparison](https://chinahospitalsguide.com/blog/cost-comparison-procedures)"
 
 schema: |
   [
@@ -18,7 +18,7 @@ schema: |
       "headline": "Knee Replacement in China 2026: $8K-$12K, Top Hospitals & How to Get Surgery",
       "description": "Knee replacement in China costs $8,000-$12,000 vs $35,000-$50,000 in the US. Top 4 hospitals, 1-2 week wait, and the full patient journey. 2026 guide.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

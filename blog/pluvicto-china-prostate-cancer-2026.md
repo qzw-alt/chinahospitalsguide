@@ -7,9 +7,9 @@ subtitle: "China licensed Pluvicto in November 2025 and widened its use to earli
 date: 2026-09-26
 updated: 2026-09-26
 sources:
-  - "City News Service (Shanghai) — 'Pudong Hospital Conducts City's First New Therapy for Advanced Metastatic Prostate Cancer': https://www.citynewsservice.cn/articles/cns/health-wellness/general/pudong-hospital-conducts-citys-first-new-therapy-for-advanced-metastatic-prostate-cancer-xm5g34rk"
-  - "Optimal Dose — 'Novartis' Pluvicto receives approval in China for a new indication' (26 Aug 2026), citing the phase 3 PSMAddition trial: https://optimaldose.ciscientists.com/novartis-pluvicto-receives-approval-in-china-for-a-new-indication/"
-  - "Tencent News (腾讯新闻) — treatment-cost breakdown for lutetium-177 vipivotide tetraxetan in China, 10 Sep 2026: https://news.qq.com/rain/a/20260910A0AZ3600"
+  - "City News Service (Shanghai) — ['Pudong Hospital Conducts City's First New Therapy for Advanced Metastatic Prostate Cancer'](https://www.citynewsservice.cn/articles/cns/health-wellness/general/pudong-hospital-conducts-citys-first-new-therapy-for-advanced-metastatic-prostate-cancer-xm5g34rk)"
+  - "Optimal Dose — ['Novartis' Pluvicto receives approval in China for a new indication' (26 Aug 2026)](https://optimaldose.ciscientists.com/novartis-pluvicto-receives-approval-in-china-for-a-new-indication/), citing the phase 3 PSMAddition trial"
+  - "Tencent News — [treatment-cost breakdown for lutetium-177 vipivotide tetraxetan in China, 10 Sep 2026](https://news.qq.com/rain/a/20260910A0AZ3600)"
   - "Novartis / PSMAfore and PSMAddition phase 3 trial publications"
 
 schema: |
@@ -20,7 +20,7 @@ schema: |
       "headline": "Pluvicto in China 2026: Cost, Eligibility & Access for International Patients",
       "description": "Pluvicto (lutetium-177 PSMA therapy) is licensed in China. Cost, the 6-dose schedule, who qualifies, and how a foreign patient gets from PSMA PET scan to first infusion.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

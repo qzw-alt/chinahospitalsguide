@@ -7,7 +7,7 @@ subtitle: "A Caijing magazine investigation puts hard numbers behind a trend thi
 date: 2026-09-03
 updated: 2026-09-03
 sources:
-  - "Caijing magazine / Caijing.com.cn — '¥990,000 a shot: foreigners come to China for cancer treatment' (September 2, 2026)"
+  - "Caijing — [一针99万元，外国人来中国抗癌](http://yuanchuang.caijing.com.cn/2026/0902/5181412.shtml) (September 2, 2026)"
   - "National Health Commission (NHC) 2025 cross-border medical services report (as cited by Caijing)"
   - "Jiahui International Cancer Center and Peking University International Hospital interviews (as cited by Caijing)"
 
@@ -19,7 +19,7 @@ schema: |
       "headline": "Foreigners Are Coming to China for Cancer Treatment: Inside the ¥990,000 CAR-T Shot and a Booming Market",
       "description": "128 million international patients, ¥80B cross-border revenue, CAR-T at a third of US prices. Why foreigners fly to China for cancer care in 2026 — data, real cases, costs.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

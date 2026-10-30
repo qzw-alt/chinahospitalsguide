@@ -18,7 +18,7 @@ schema: |
       "headline": "Mid-Air TCM Rescue on a Paris–Beijing Flight: What Neiguan (PC6) Acupressure Evidence Says and How to Access It in China",
       "description": "TCM professors treated a child's mid-air chest pain on a Paris–Beijing flight. The Neiguan (PC6) acupressure evidence, Chinese hospital access, and costs for international patients.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

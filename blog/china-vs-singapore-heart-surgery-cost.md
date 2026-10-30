@@ -7,7 +7,7 @@ subtitle: "For heart bypass, valve replacement, or TAVR, China costs roughly 50%
 date: 2026-08-15
 updated: 2026-08-15
 sources:
-  - "Hospital official websites"
+  - "Hospital official websites — [Fuwai Hospital](https://www.fuwaihospital.org/), [Beijing Anzhen Hospital](https://www.anzhen.org/), [Zhongshan Hospital, Fudan University](https://www.zs-hospital.sh.cn/)"
   - "Published 2026 heart surgery cost comparisons (China vs Singapore)"
 
 schema: |
@@ -18,7 +18,7 @@ schema: |
       "headline": "China vs Singapore Heart Surgery Cost 2026: $15K-$30K vs $30K-$60K, Quality & Wait Comparison",
       "description": "Heart surgery in China costs about 50% less than Singapore with comparable quality: CABG $15K-$30K vs $30K-$60K. Dimension-by-dimension comparison of cost, wait time, quality, language, visa, and travel.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

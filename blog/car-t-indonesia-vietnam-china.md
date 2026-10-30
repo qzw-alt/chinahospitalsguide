@@ -7,8 +7,8 @@ subtitle: "Step-by-step 2026 guide for Indonesian and Vietnamese patients: visa,
 date: 2026-07-10
 updated: 2026-07-10
 sources:
-  - "NMPA — approved CAR-T products"
-  - "Hospital official websites with international departments"
+  - "NMPA — approved CAR-T products — [Xinhua: domestic CD19 CAR-T approval (2025-07-31)](http://www.news.cn/health/20250731/187283bee73a46b0b08f9faae84b1574/c.html)"
+  - "Hospital official websites with international departments — [Ruijin Hospital](https://www.ruijin.com/), [Renji Hospital](https://www.renji.com/)"
   - "Regulatory approvals in Indonesia and Vietnam"
 
 schema: |
@@ -19,7 +19,7 @@ schema: |
       "headline": "CAR-T for Indonesian & Vietnamese Patients in China 2026: $30K-$151K, Visa & Hospital Guide",
       "description": "CAR-T from Indonesia & Vietnam to China: visa rules, top hospitals, $30K-$151K cost, full trip budget. 2026 patient path.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

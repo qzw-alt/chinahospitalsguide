@@ -18,7 +18,7 @@ schema: |
       "headline": "Boao Lecheng Passes 600 First-in-China Therapies: Korean Aesthetic Hospital + TCM Wellness Now Open to International Patients",
       "description": "Hainan's Boao Lecheng pilot zone now offers 600+ drugs, devices and therapies approved for the first time in China, added a Korean aesthetic hospital, and runs TCM wellness programs. Here is what international patients can access.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

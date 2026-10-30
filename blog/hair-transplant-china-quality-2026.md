@@ -7,9 +7,9 @@ subtitle: "Two clinics can quote the same price per graft, use the same techniqu
 date: 2026-10-26
 updated: 2026-10-26
 sources:
-  - "Bernstein Medical — published normal scalp density range (follicular units and hairs per cm²)"
-  - "Journal of Cosmetic Dermatology — graft discard rates, ARTAS robotic FUE versus manual FUE"
-  - "ISHRS (International Society of Hair Restoration Surgery) — practice census and surgical standards"
+  - "Bernstein Medical — published normal scalp density range and graft transection research — [Robotic FUE transection rate vs manual FUE](https://www.bernsteinmedical.com/research/robotic-fue-transection-rate-compares-favorably-with-manual-fue/)"
+  - "Journal of Cosmetic Dermatology — graft discard rates, ARTAS robotic FUE versus manual FUE — [PubMed 39297414](https://pubmed.ncbi.nlm.nih.gov/39297414/)"
+  - "ISHRS (International Society of Hair Restoration Surgery) — practice census and surgical standards — [ISHRS 2025 Practice Census](https://ishrs.org/2025-practice-census/)"
 schema: |
   [
     {
@@ -18,7 +18,7 @@ schema: |
       "headline": "Hair Transplant in China 2026: What Decides Whether the Result Looks Natural",
       "description": "Graft survival, donor planning, hairline design and who does the work decide a hair transplant result — not the technique's brand name. A quality-first guide for China.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

@@ -18,7 +18,7 @@ schema: |
       "headline": "China's 2026-30 TCM Five-Year Plan: What 1.82B Annual Visits Mean for International Patients",
       "description": "China's State Council approved 2026-30 TCM plan targets full-population TCM coverage by 2030, with 1.82B visits in 2025 and 96.26% of hospitals now offering TCM.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

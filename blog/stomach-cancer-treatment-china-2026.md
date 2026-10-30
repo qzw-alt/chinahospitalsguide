@@ -7,9 +7,8 @@ subtitle: "Stomach cancer is one of the few cancers where the operation itself h
 date: 2026-09-23
 updated: 2026-09-23
 sources:
-  - "NCCN Clinical Practice Guidelines in Oncology — Gastric Cancer (AJCC 8th edition staging)"
-  - "China Hospitals Guide condition directory and hospital records (conditions/stomach-cancer)"
-  - "China Hospitals Guide published cost ranges (stomach cancer treatment reference range)"
+  - "NCCN — [Clinical Practice Guidelines in Oncology: Gastric Cancer](https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1459) (AJCC 8th edition staging)"
+  - "China Hospitals Guide — [Stomach Cancer: hospitals and cost ranges](https://chinahospitalsguide.com/conditions/stomach-cancer/)"
 schema: |
   [
     {
@@ -18,7 +17,7 @@ schema: |
       "headline": "Stomach Cancer Treatment in China 2026: Surgery, Perioperative Chemotherapy or Systemic Therapy — How Stage Decides",
       "description": "Stomach cancer treatment in China: partial or total gastrectomy, perioperative chemotherapy, and systemic therapy by stage. Costs, hospitals, and how the plan is set.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

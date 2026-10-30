@@ -14,7 +14,7 @@ schema: |
       "headline": "China Hospeq 2026 Medical Device Expo: 40,000㎡, 500+ Exhibitors and What It Means for International Patients",
       "description": "China Hospeq 2026 (Aug 14-16, Beijing): 40,000 sqm, 500+ medical device exhibitors, 50,000+ visitors. Robotics, AI diagnostics, imaging. Why this matters for patients treated in China.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

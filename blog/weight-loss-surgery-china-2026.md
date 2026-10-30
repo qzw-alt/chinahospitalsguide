@@ -7,9 +7,9 @@ subtitle: "Bariatric surgery is not one operation. It is four, and they are not 
 date: 2026-09-29
 updated: 2026-09-29
 sources:
-  - "IFSO and ASMBS guidance on metabolic and bariatric surgery indications and procedure selection"
-  - "China Hospitals Guide published cost ranges (bariatric surgery reference range)"
-  - "China Hospitals Guide hospital directory records"
+  - "IFSO — [International Federation for the Surgery of Obesity and Metabolic Disorders](https://www.ifso.com/)"
+  - "ASMBS — [Clinical practice guidelines for bariatric procedures](https://asmbs.org/clinical-practice-guidelines)"
+  - "China Hospitals Guide — [bariatric surgery cost ranges](https://chinahospitalsguide.com/pricing)"
 schema: |
   [
     {
@@ -18,7 +18,7 @@ schema: |
       "headline": "Weight-Loss Surgery in China 2026: Sleeve, Bypass or Mini-Bypass — How the Choice Is Actually Made",
       "description": "Weight-loss surgery in China: how surgeons choose between sleeve gastrectomy, gastric bypass and mini-bypass, what each costs, and what happens after.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

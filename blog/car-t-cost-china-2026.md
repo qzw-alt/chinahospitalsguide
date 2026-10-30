@@ -8,8 +8,8 @@ date: 2026-07-10
 updated: 2026-08-15
 sources:
   - "National Medical Products Administration (NMPA) — approved CAR-T product database"
-  - "U.S. FDA — approved CAR-T product labeling"
-  - "Published 2026 CAR-T pricing reports in China"
+  - "U.S. FDA — [Approved Cellular and Gene Therapy Products](https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products)"
+  - "财联社 — [99万元的全球首款实体瘤CAR-T疗法 仍陷天价可及性困局](https://www.cls.cn/detail/2408628)"
 
 schema: |
   [
@@ -19,7 +19,7 @@ schema: |
       "headline": "CAR-T Therapy Cost in China 2026: $30K-$151K vs $300K-$500K US",
       "description": "CAR-T in China: $30K-$151K vs $300K-$500K US. 7 approved products, top hospitals, commercial & clinical pricing.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

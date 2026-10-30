@@ -25,7 +25,7 @@ schema: |
       "headline": "China Approves Iza-bren for ESCC: $3K-$8K Chemo Benchmark, ADC Price Pending",
       "description": "China approves iza-bren for advanced esophageal cancer. Phase 3 survival endpoints, access route, hospitals, and $3K-$8K chemo cost benchmark.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

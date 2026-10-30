@@ -19,7 +19,7 @@ schema: |
       "headline": "China Approves the World's First Drug for FGFR2-Resistant Bile Duct Cancer: 28% Response Rate, 8.5-Month Duration",
       "description": "NMPA cleared TransThera's tinengotinib (Yochanra) for bile duct cancer that stopped responding to FGFR inhibitors — a world first, with 28% ORR and an 8.5-month median duration of response from the FIRST-08 trial.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

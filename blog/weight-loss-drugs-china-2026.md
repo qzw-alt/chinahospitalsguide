@@ -7,9 +7,9 @@ subtitle: "China's own obesity drugs have reached the point where the interestin
 date: 2026-10-04
 updated: 2026-10-04
 sources:
-  - "EASD 2026 (62nd Annual Meeting, Milan) — late-breaking abstract, BGM0504 Phase III (n=652); Hansoh olatorepatid Phase III"
-  - "SURMOUNT-1: tirzepatide Phase III, 72 weeks, n=2,539 (published trial data, Lilly HCP materials)"
-  - "National Medical Products Administration (NMPA) — mazdutide injection approval, 27 June 2025"
+  - "BrightGene — [BGM0504 Phase III weight-loss results presented at EASD 2026 (62nd Annual Meeting, Milan)](https://www.bright-gene.com/page276?article_id=225)"
+  - "SURMOUNT-1, NEJM 2022 — [Tirzepatide Once Weekly for the Treatment of Obesity (72 weeks, n=2,539)](https://pubmed.ncbi.nlm.nih.gov/35658024/)"
+  - "Innovent — [mazdutide approval announcement](https://en.innoventbio.com/InvestorsAndMedia/PressReleaseDetail?key=546); [Mazdutide: First Approval (Drugs, 2025)](https://pubmed.ncbi.nlm.nih.gov/41028652/)"
   - "China national medical insurance price adjustment effective 1 January 2026; provincial platform updates, December 2025"
 schema: |
   [
@@ -19,7 +19,7 @@ schema: |
       "headline": "Weight-Loss Drugs in China 2026: What the Phase III Data Show, the China-First Drug, and What They Cost",
       "description": "China's obesity drug candidates now report around 19% weight loss in Phase III. The 2026 data, tolerability, the China-first mazdutide, and what treatment costs.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

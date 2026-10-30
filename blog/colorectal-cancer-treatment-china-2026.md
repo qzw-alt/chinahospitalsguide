@@ -7,9 +7,9 @@ subtitle: "Colorectal cancer is not one disease, and the single most useful ques
 date: 2026-09-24
 updated: 2026-09-24
 sources:
-  - "NCCN Clinical Practice Guidelines in Oncology — Colon Cancer and Rectal Cancer (AJCC 8th edition staging)"
-  - "China Hospitals Guide condition directory and hospital records (conditions/colorectal-cancer)"
-  - "China Hospitals Guide published cost ranges (cancer treatment cost guide)"
+  - "NCCN Clinical Practice Guidelines in Oncology — Colon Cancer and Rectal Cancer (AJCC 8th edition staging) — [NCCN Guidelines index](https://www.nccn.org/guidelines/category_1)"
+  - "China Hospitals Guide condition directory and hospital records — [conditions/colorectal-cancer](https://chinahospitalsguide.com/conditions/colorectal-cancer/)"
+  - "China Hospitals Guide published cost ranges — [Cancer treatment in China](https://chinahospitalsguide.com/cancer)"
 schema: |
   [
     {
@@ -18,7 +18,7 @@ schema: |
       "headline": "Colorectal Cancer Treatment in China 2026: Surgery, Chemoradiation or a Stoma — How the Tumour's Address Decides",
       "description": "Colorectal cancer treatment in China: colectomy for colon cancer, chemoradiation before surgery for rectal cancer, and when a permanent stoma is unavoidable. Costs, hospitals, and what the tests decide.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

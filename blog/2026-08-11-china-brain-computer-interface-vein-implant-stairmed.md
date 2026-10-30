@@ -19,7 +19,7 @@ schema: |
       "headline": "China's 10-Minute Brain Implant: Vein-Based BCI Without Skull Surgery, and the World's First Approved Device Is Already Here",
       "description": "Shanghai startup StairMed unveiled a vein-based brain implant that could be placed in 10 minutes, while China already holds the world's first approved invasive BCI. What international patients should know.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

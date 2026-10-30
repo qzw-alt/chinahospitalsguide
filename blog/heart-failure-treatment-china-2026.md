@@ -8,9 +8,9 @@ date: 2026-09-14
 updated: 2026-09-29
 sources:
   - "Fosun Health / Foshan Fosun Chancheng Hospital — advanced heart failure clinical pathway (decision tree)"
-  - "Fu Wai Hospital, Anzhen Hospital, Zhongshan Hospital (Shanghai), Xijing Hospital — official cardiac program profiles"
+  - "Fu Wai Hospital, Anzhen Hospital, Zhongshan Hospital (Shanghai), Xijing Hospital — official cardiac program profiles — [Fuwai](https://www.fuwaihospital.org/), [Anzhen](https://www.anzhen.org/), [Zhongshan](https://www.zs-hospital.sh.cn/), [Xijing](https://www.fmmu.edu.cn/)"
   - "Device and procedure reference prices provided via hospital inquiry, converted at ≈7.2 CNY per USD"
-  - "China Heart Failure Diagnosis and Treatment Guideline 2024 — class-of-recommendation and indication thresholds for CRT, ICD, TEER, TAVR, ultrafiltration and sleep-disordered breathing"
+  - "China Heart Failure Diagnosis and Treatment Guideline 2024 — class-of-recommendation and indication thresholds for CRT, ICD, TEER, TAVR, ultrafiltration and sleep-disordered breathing — [Chinese Society of Cardiology, full text (part 1)](https://csc.cma.org.cn/art/2024/4/18/art_619_56220.html)"
   - "2026 ESC heart failure management framework, as presented in a Foshan Fosun Chancheng Hospital clinician briefing (2026-09-29)"
 schema: |
   [
@@ -20,7 +20,7 @@ schema: |
       "headline": "Advanced Heart Failure Treatment in China 2026: CRT, ICD, LVAD or Transplant — How to Know Which One You Need",
       "description": "Low EF (≤35%) and refractory heart failure: how doctors choose between CRT, ICD, CCM, CABG, valve repair, LVAD and transplant. Costs, top hospitals, and the decision path.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

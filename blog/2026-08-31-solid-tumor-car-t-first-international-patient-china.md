@@ -7,10 +7,10 @@ subtitle: "In August 2026, a 59-year-old New Zealand man became the first intern
 date: 2026-08-31
 updated: 2026-08-31
 sources:
-  - "Jiahui International Cancer Center — official announcement, July 7 2026"
-  - "Guangming Online / Consumer Daily — discharge report, August 19 2026"
-  - "NMPA approval announcement for satri-cel (satricabtagene autoleucel), June 2026"
-  - "Qi et al., The Lancet — CT041-ST-01 phase II trial data"
+  - "Jiahui International Cancer Center — [World's First International Patient Starts Newly Approved Solid Tumor CAR-T](https://jicc.jiahui.com/en_US/news/217)"
+  - "Jiahui International Cancer Center — [World's First International Solid Tumor CAR-T Patient Completes Treatment](https://jicc.jiahui.com/en_US/news/222)"
+  - "NMPA approval of satri-cel, June 2026 — [A Historic Milestone in Oncology: World's First Solid Tumor CAR-T Therapy Approved in China](https://jicc.jiahui.com/en_US/news/214)"
+  - "Qi et al., The Lancet — [CT041-ST-01 phase II trial](https://pubmed.ncbi.nlm.nih.gov/40460847/)"
 
 schema: |
   [
@@ -20,7 +20,7 @@ schema: |
       "headline": "World's First International Patient Treated with Solid-Tumor CAR-T in China: The Satri-cel (CLDN18.2) Case",
       "description": "A New Zealand patient became the first international case treated with satri-cel, China's newly approved solid-tumor CAR-T for CLDN18.2 gastric cancer. Real case, timeline, how to apply.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

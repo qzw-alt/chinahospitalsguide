@@ -32,6 +32,28 @@ function buildGitDates() {
   return map;
 }
 
+// Cloudflare Pages builds from a checkout without usable git history, so the
+// git path above fails there and every URL would get the build date. Fall back to
+// a map committed to the repo, refreshed whenever a build runs with git available.
+const DATE_CACHE = path.join(__dirname, '.lastmod-cache.json');
+
+function readDateCache() {
+  try {
+    const raw = JSON.parse(fs.readFileSync(DATE_CACHE, 'utf8'));
+    return new Map(Object.entries(raw));
+  } catch {
+    return null;
+  }
+}
+
+function writeDateCache(map) {
+  try {
+    fs.writeFileSync(DATE_CACHE, JSON.stringify(Object.fromEntries(map), null, 0));
+  } catch {
+    // A read-only checkout is fine — the cache is an optimisation, not a dependency.
+  }
+}
+
 // Pages produced by a paginated template have no source file of their own.
 // Date them off the template plus the data that feeds it.
 const FAMILY_SOURCES = [
@@ -58,7 +80,12 @@ function sourceCandidates(sitePath) {
   return out;
 }
 
-const gitDates = buildGitDates();
+const gitDatesFromGit = buildGitDates();
+if (gitDatesFromGit) writeDateCache(gitDatesFromGit);
+const gitDates = gitDatesFromGit || readDateCache();
+if (!gitDatesFromGit && gitDates) {
+  console.log(`sitemap: using committed date map (${gitDates.size} source files)`);
+}
 
 function lastmodFor(sitePath, fallback) {
   if (gitDates) {

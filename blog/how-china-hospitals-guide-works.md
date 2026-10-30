@@ -8,8 +8,8 @@ date: 2026-09-10
 updated: 2026-09-10
 sources:
   - "National Health Commission (NHC) 2025 cross-border medical services report"
-  - "China Hospitals Guide pricing and methodology pages (pricing.html, how-we-choose-hospitals.html, calculator.html)"
-  - "Joint Commission International (JCI) hospital accreditation program"
+  - "China Hospitals Guide — [Pricing](https://chinahospitalsguide.com/pricing), [How we choose hospitals](https://chinahospitalsguide.com/how-we-choose-hospitals), [Cost calculator](https://chinahospitalsguide.com/calculator)"
+  - "Joint Commission International — [Accreditation and certification](https://www.jointcommissioninternational.org/)"
 schema: |
   [
     {
@@ -18,7 +18,7 @@ schema: |
       "headline": "Choosing a Hospital in China You Can't Visit: How China Hospitals Guide Works (and What's New in 2026)",
       "description": "Independent matching, a free cost calculator, 52 verified hospital pages, and three service tiers — how we help you choose a hospital in China.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",

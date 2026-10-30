@@ -7,9 +7,9 @@ subtitle: "Many solid tumors are 'cold' — few immune cells inside, so checkpoi
 date: 2026-08-17
 updated: 2026-08-17
 sources:
-  - "NMPA — oncolytic virus approval"
+  - "NMPA approval of Oncorine (H101), 2005 — [Shanghai Sunway's viral cancer therapy approved in China](https://pharmaceutical-business-review.com/news/7448eshanghai_sunways_viral_cancer_therapy_approved_in_)"
   - "AnkeBio (安科瑞) — company announcement"
-  - "Published clinical data on H101"
+  - "[Oncorine, the World First Oncolytic Virus Medicine and its Update in China](https://pubmed.ncbi.nlm.nih.gov/29189159/)"
 
 schema: |
   [
@@ -19,7 +19,7 @@ schema: |
       "headline": "Oncolytic Virus Therapy in China: H101 (Ankerui) Turns 'Cold' Tumors Hot — Evidence, Safety & Access",
       "description": "China's only NMPA-approved oncolytic virus, H101 (Ankerui), fights cold tumors: how the engineered adenovirus works, ASCO 2024 evidence, Chinese guideline support, safety, and access.",
       "image": "https://chinahospitalsguide.com/og-image.webp",
-      "author": { "@type": "Organization", "name": "China Hospitals Guide" },
+      "author": { "@type": "Organization", "name": "China Hospitals Guide Editorial Team", "parentOrganization": { "@type": "Organization", "name": "Oriental Voyage Gateway Limited", "identifier": "81378050" }, "url": "https://chinahospitalsguide.com/about" },
       "publisher": {
         "@type": "Organization",
         "name": "China Hospitals Guide",
