@@ -315,6 +315,7 @@ const urls = candidates.filter(c => {
 
 let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
 xml += `<!-- lastmod sources: declared=${lastmodSource.declared} git=${lastmodSource.git} cluster=${lastmodSource.cluster} default=${lastmodSource.default} -->\n`;
+xml += `<!-- diag mapSize=${gitDates ? gitDates.size : 'null'} hospital.njk=${gitDates ? gitDates.get('hospital.njk') : '-'} hospitals.json=${gitDates ? gitDates.get('api/v1/hospitals.json') : '-'} condition.njk=${gitDates ? gitDates.get('condition.njk') : '-'} -->\n`;
 xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
 
 for (const { url, lastmod } of urls) {
