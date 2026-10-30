@@ -35,7 +35,7 @@ function buildGitDates() {
 // Cloudflare Pages builds from a checkout without usable git history, so the
 // git path above fails there and every URL would get the build date. Fall back to
 // a map committed to the repo, refreshed whenever a build runs with git available.
-const DATE_CACHE = path.join(__dirname, '.lastmod-cache.json');
+const DATE_CACHE = path.join(__dirname, 'lastmod-dates.json');
 
 function readDateCache() {
   try {
@@ -80,11 +80,29 @@ function sourceCandidates(sitePath) {
   return out;
 }
 
-const gitDatesFromGit = buildGitDates();
-if (gitDatesFromGit) writeDateCache(gitDatesFromGit);
-const gitDates = gitDatesFromGit || readDateCache();
-if (!gitDatesFromGit && gitDates) {
-  console.log(`sitemap: using committed date map (${gitDates.size} source files)`);
+// Cloudflare clones shallow, so `git log` succeeds there but returns a single
+// commit — every file it does not know about would fall back to the build date,
+// which is exactly the problem this cache exists to avoid. Merge instead of
+// choosing: the committed map carries real history, and any newer date git can
+// see wins.
+const cachedDates = readDateCache();
+const freshDates = buildGitDates();
+let gitDates = cachedDates;
+
+if (freshDates) {
+  if (!gitDates) gitDates = new Map();
+  for (const [file, date] of freshDates) {
+    const prev = gitDates.get(file);
+    if (!prev || date > prev) gitDates.set(file, date);
+  }
+  writeDateCache(gitDates);
+}
+
+if (gitDates) {
+  console.log(
+    `sitemap: ${gitDates.size} source dates ` +
+    `(${cachedDates ? 'committed map' : 'git only'}${freshDates ? ' + git' : ''})`
+  );
 }
 
 function lastmodFor(sitePath, fallback) {
