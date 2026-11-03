@@ -3074,6 +3074,27 @@ ins.adsbygoogle {
     box-shadow: var(--shadow);
     padding: 48px 56px;
 }
+/* Cover card runs edge to edge inside .article-card, so the first thing a
+   reader sees is the article's own artwork rather than 56px of white. */
+.article-cover {
+    margin: -48px -56px 34px;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    overflow: hidden;
+    line-height: 0;
+    background: var(--primary);
+}
+.article-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 460;
+    object-fit: cover;
+}
+/* Legacy posts that are not wrapped in a padded card. */
+.article-cover--flush {
+    margin: 0 0 30px;
+    border-radius: var(--radius);
+}
 .article-hero {
     margin-bottom: 32px;
     padding-bottom: 24px;
@@ -3206,6 +3227,14 @@ ins.adsbygoogle {
     }
     .article-card {
         padding: 28px 20px;
+    }
+    .article-cover {
+        margin: -28px -20px 24px;
+        border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    }
+    .article-cover--flush {
+        margin: 0 0 24px;
+        border-radius: var(--radius);
     }
     .article-hero h1 {
         font-size: 1.65rem;
