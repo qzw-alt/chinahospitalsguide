@@ -144,6 +144,20 @@ const blogToTreatments = {
   '2026-08-17-gastric-cancer-car-t-satri-cel-china': 'car-t-therapy.html',
   '2026-08-31-solid-tumor-car-t-first-international-patient-china': 'car-t-therapy.html',
   'car-t-indonesia-vietnam-china': 'car-t-therapy.html',
+  // News posts: traffic arrives, reads, leaves. Each one gets the treatment
+  // page a reader would actually need next, where a real match exists.
+  '2026-07-18-iza-bren-esophageal-cancer-china': 'cancer.html',
+  '2026-07-30-china-biotech-merck-76-innovative-drugs-record-pipeline-2026': 'cancer.html',
+  '2026-08-05-senaparib-ovarian-cancer-pharmanovia-license-china': 'cancer.html',
+  '2026-08-06-ivonescimab-egfr-lung-cancer-fda-decision-november-2026': 'cancer.html',
+  '2026-08-09-leads-biolabs-opamtistomig-mss-crc-ind-china': 'cancer.html',
+  '2026-08-10-tinengotinib-bile-duct-cancer-fgfr2-resistance-china': 'cancer.html',
+  '2026-08-17-oncolytic-virus-h101-ankerui-china': 'cancer.html',
+  '2026-09-03-foreigners-china-cancer-treatment-medical-tourism': 'cancer.html',
+  '2026-08-12-indonesia-bpom-nmpa-regulatory-cooperation-cart-tcm': 'car-t-therapy.html',
+  '2026-08-13-chinese-3d-printed-pelvic-implant-lahore-pakistan': 'orthopedics.html',
+  '2026-10-17-child-45-gram-artificial-heart-485-days-china': 'treatments/heart-failure-devices/',
+  '2026-08-08-boao-lecheng-600-first-in-china-therapies-tcm-wellness': 'hainan-boao-lecheng',
 };
 
 const treatmentToBlogs = {
@@ -160,6 +174,8 @@ const treatmentNames = {
   'ivf.html': 'IVF & Fertility in China',
   'heart-failure.html': 'Advanced Heart Failure Treatment in China',
   'car-t-therapy.html': 'CAR-T Cell Therapy in China',
+  'treatments/heart-failure-devices/': 'Advanced Heart Failure Devices in China',
+  'hainan-boao-lecheng': 'Hainan Boao Lecheng: Special Access to New Drugs',
 };
 
 // ── Condition pages (/conditions/<slug>/) ──
@@ -348,12 +364,15 @@ function makeRelatedLinkHTML(slug, blogDir) {
   return `\n<li><a href="${href}">${getTitle(fp)}</a></li>`;
 }
 
+// Taglines describe capability, not savings — the price-led framing was
+// rejected as the site's editorial direction.
 const treatmentTaglines = {
-  'cancer.html': 'save 70-85% compared to Western prices',
-  'orthopedics.html': 'save 70-85% compared to Western prices',
-  'ivf.html': 'save 70-85% compared to Western prices',
+  'cancer.html': 'multidisciplinary oncology centres and tumour-board review',
+  'orthopedics.html': 'joint, spine and sports surgery at tertiary hospitals',
+  'ivf.html': 'licensed fertility centres and laboratory capability',
   'heart-failure.html': "CRT, ICD, LVAD & transplant at China's top cardiac centers",
   'car-t-therapy.html': 'approved CAR-T, satri-cel & trial access',
+  'treatments/heart-failure-devices/': 'LVAD, CRT and transplant assessment for advanced heart failure',
 };
 
 function makeTreatmentLinkHTML(treatmentFile) {
