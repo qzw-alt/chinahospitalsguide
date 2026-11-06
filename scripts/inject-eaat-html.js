@@ -20,8 +20,13 @@ files.forEach(function(f) {
   const lu = html.match(/Last updated:\s*([A-Za-z]+(?:\s+\d{1,2},?)?\s+\d{4})/);
   if (lu) date = lu[1];
   else {
+    // Prefer the last edit over the original publication date: the footer reads
+    // "Last verified", so a page revised this month should not claim the date it
+    // first went up.
+    const dm = html.match(/"dateModified"\s*:\s*"([^"]{4,})"/);
     const dp = html.match(/"datePublished"\s*:\s*"([^"]{4,})"/);
-    if (dp) date = dp[1];
+    if (dm) date = dm[1];
+    else if (dp) date = dp[1];
   }
   if (!date) { date = '2026'; noDate++; }
 
