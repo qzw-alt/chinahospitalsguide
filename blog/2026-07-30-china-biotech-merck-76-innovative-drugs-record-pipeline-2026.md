@@ -1,5 +1,6 @@
 ---
 layout: blog-post.njk
+robotsMeta: "noindex, follow"
 title: "China's Biotech Boom Hits a New Milestone: 76 Innovative Drugs in 2025, 30% of Global Pipeline"
 description: "NMPA approved 76 innovative drugs in 2025 (up from 48 in 2024), and Chinese biopharma now accounts for 30% of the global pipeline — up from 2% a decade ago. What this means for international cancer patients and clinical-trial access."
 kicker: "China Biopharma & Drug Access"

@@ -1,5 +1,6 @@
 ---
 layout: blog-post.njk
+robotsMeta: "noindex, follow"
 title: "Choosing a Hospital in China You Can't Visit: How China Hospitals Guide Works (and What's New in 2026)"
 description: "Independent matching, a free cost calculator, 52 verified hospital pages, and three service tiers — how we help you choose a hospital in China."
 kicker: "How We Work"

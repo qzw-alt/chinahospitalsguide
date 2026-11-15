@@ -1,5 +1,6 @@
 ---
 layout: blog-post.njk
+robotsMeta: "noindex, follow"
 title: "China Hospeq 2026 Medical Device Expo: 40,000㎡, 500+ Exhibitors and What It Means for International Patients"
 description: "China Hospeq 2026 (Aug 14-16, Beijing): 40,000 sqm, 500+ medical device exhibitors, 50,000+ visitors. Robotics, AI diagnostics, imaging. Why this matters for patients treated in China."
 kicker: "China Medical Technology"
