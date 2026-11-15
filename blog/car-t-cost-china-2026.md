@@ -1,7 +1,7 @@
 ---
 layout: blog-post.njk
-title: "CAR-T Therapy Cost in China 2026: $30K-$151K vs $300K-$500K US (Full Price Guide)"
-description: "CAR-T in China: $30K-$151K vs $300K-$500K US. 7 approved products, top hospitals, commercial & clinical pricing. 2026 estimates."
+title: "CAR-T Therapy Cost in China 2026: $30K-$151K"
+description: "Approved CAR-T products in China cost $30,000-$151,000 against $300,000-$500,000 in the US. What is included and when a trial is cheaper."
 kicker: "CAR-T Cell Therapy Guide"
 subtitle: "Complete 2026 cost guide: commercial vs clinical pricing, top hospitals, full travel budget, and how international patients arrange CAR-T in China."
 date: 2026-07-10

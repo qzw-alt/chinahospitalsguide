@@ -1,7 +1,7 @@
 ---
 layout: blog-post.njk
-title: "Heart Valve Disease Treatment in China 2026: Repair, Replacement or TAVR — How the Choice Is Made, and What It Costs"
-description: "Heart valve disease in China: repair vs replacement, mechanical vs biological valves, and open surgery vs TAVR. Costs, hospitals, and how the choice is made."
+title: "Heart Valve Surgery in China 2026: Repair, TAVR or Replace"
+description: "Repair or replacement, mechanical or biological, open surgery or TAVR - how Chinese heart centres choose, and what each option costs in 2026."
 kicker: "Heart Valve Treatment in China"
 subtitle: "A faulty heart valve is not one decision but three, taken in sequence. Can the valve be repaired rather than replaced? If it must be replaced, which kind of valve will you live with? And can the operation be done through the chest, or through a catheter? Each answer narrows the next. This is how Chinese cardiac centres work through them, and what each path costs."
 date: 2026-09-23

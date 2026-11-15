@@ -1,7 +1,7 @@
 ---
 layout: blog-post.njk
-title: "China Clears a New Immunotherapy for 'Cold' Colorectal Cancer: PD-L1 × 4-1BB Bispecific Gets IND for MSS/pMMR mCRC"
-description: "China approved Leads Biolabs' Opamtistomig (LBL-024) PD-L1 × 4-1BB bispecific for combination trials in MSS/pMMR metastatic colorectal cancer — the 95% of CRC patients who do not respond to standard checkpoint inhibitors."
+title: "MSS Colorectal Cancer: A New Bispecific Enters Trials in China"
+description: "China cleared Opamtistomig (LBL-024), a PD-L1 x 4-1BB bispecific, for trials in MSS/pMMR colorectal cancer. What it targets and who may qualify."
 kicker: "China Immuno-Oncology & Clinical Trials"
 subtitle: "In early August 2026, China-based Leads Biolabs received NMPA clearance to study its PD-L1 × 4-1BB bispecific antibody Opamtistomig (LBL-024) in combination regimens for metastatic colorectal cancer — a move aimed at the roughly 95% of mCRC patients whose tumors are microsatellite stable and largely invisible to today's checkpoint inhibitors."
 date: 2026-08-09

@@ -1,7 +1,7 @@
 ---
 layout: blog-post.njk
-title: "World's First International Patient Treated with Solid-Tumor CAR-T in China: The Satri-cel (CLDN18.2) Case"
-description: "A New Zealand patient became the first international case treated with satri-cel, China's newly approved solid-tumor CAR-T for CLDN18.2 gastric cancer. Real case, timeline, how to apply."
+title: "Solid-Tumor CAR-T in China: The First International Patient"
+description: "A New Zealand patient was the first from abroad treated with satri-cel, China's CLDN18.2 CAR-T for gastric and pancreatic cancer. How access works."
 kicker: "Solid Tumor CAR-T"
 subtitle: "In August 2026, a 59-year-old New Zealand man became the first international patient to complete satri-cel — China's newly approved, world-first solid-tumor CAR-T — at Jiahui International Cancer Center in Shanghai. Here is the case, the timeline, and what it means for other patients with CLDN18.2-positive gastric cancer."
 date: 2026-08-31

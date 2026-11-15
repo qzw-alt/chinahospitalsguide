@@ -1,7 +1,7 @@
 ---
 layout: blog-post.njk
-title: "Oncolytic Virus Therapy in China: H101 (Ankerui) Turns 'Cold' Tumors Hot — Evidence, Safety & Access"
-description: "China's only NMPA-approved oncolytic virus, H101 (Ankerui), fights cold tumors: how the engineered adenovirus works, ASCO 2024 evidence, Chinese guideline support, safety, and access."
+title: "H101 Oncolytic Virus in China: Evidence, Cost and Access"
+description: "H101 (Ankerui) is China's only approved oncolytic virus. How it is used against cold tumours, what the trial evidence shows, and what access costs."
 kicker: "Oncolytic Virus Therapy in China"
 subtitle: "Many solid tumors are 'cold' — few immune cells inside, so checkpoint inhibitors underperform. H101 (Ankerui), China's only NMPA-approved oncolytic virus, is engineered to break that stalemate. Here is how it works, what the 2024 ASCO and Chinese guideline evidence says, and how international patients can access it."
 date: 2026-08-17

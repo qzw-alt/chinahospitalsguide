@@ -1,7 +1,7 @@
 ---
 layout: blog-post.njk
-title: "Stomach Cancer Treatment in China 2026: Surgery, Perioperative Chemotherapy or Systemic Therapy — How Stage Decides"
-description: "Stomach cancer treatment in China: partial or total gastrectomy, perioperative chemotherapy, and systemic therapy by stage. Costs, hospitals, and how the plan is set."
+title: "Stomach Cancer Surgery in China 2026: Cost by Stage"
+description: "Gastrectomy costs in China, when chemotherapy comes before surgery, and how stage changes the plan - 2026 price ranges and Grade 3A hospitals."
 kicker: "Stomach Cancer Treatment in China"
 subtitle: "Stomach cancer is one of the few cancers where the operation itself has been refined by sheer case volume. East Asia sees far more of it than the rest of the world, and that has pushed surgical technique forward, particularly the laparoscopic and robot-assisted approaches that decide how quickly you recover. This is how the treatment path runs, from early disease to advanced, with the costs and the centres."
 date: 2026-09-23
