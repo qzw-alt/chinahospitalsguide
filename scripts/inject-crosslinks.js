@@ -17,6 +17,7 @@ const blogGroups = {
     '2026-08-10-tinengotinib-bile-duct-cancer-fgfr2-resistance-china',
     '2026-08-17-oncolytic-virus-h101-ankerui-china',
     '2026-09-03-foreigners-china-cancer-treatment-medical-tourism',
+    'tangdu-procedure-spleen-preserving-pancreatectomy-2026',
   ],
   'car-t': [
     'car-t-therapy-china-2026', 'car-t-therapy-hospitals-china-2026', 'car-t-clinical-trials-china-2026',
@@ -42,7 +43,7 @@ const blogGroups = {
     '2026-08-11-china-brain-computer-interface-vein-implant-stairmed',
   ],
   cosmetic: [
-    'plastic-surgery-china-guide-2026', 'hair-transplant-china-2026', 'breast-augmentation-china-2026',
+    'plastic-surgery-china-guide-2026', 'hair-transplant-china-2026', 'hair-transplant-china-quality-2026', 'breast-augmentation-china-2026',
     'beijing-liposuction-hospitals-2026', 'microsurgery-replantation-china',
   ],
   dental: [
@@ -96,7 +97,7 @@ const blogGroups = {
     'china-hospital-rankings-2026', 'medical-device-certification-singapore-vs-china-2026',
   ],
   transplant: [
-    'organ-transplant-china-cost-access', 'kidney-dialysis-china',
+    'organ-transplant-china-cost-access', 'kidney-dialysis-china', 'co2-angiography-china-kidney-patients',
   ],
   surgery: [
     'autonomous-robotic-surgery-china', 'hernia-surgery-china-2026', 'china-unique-medical-procedures-guide',
