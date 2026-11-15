@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.5",
     "generated": "2026-04-06",
-    "updated": "2026-10-13",
+    "updated": "2026-11-15",
     "note": "Expanded from 53 to 56 hospitals — added three Boao Lecheng pilot-zone hospitals in Hainan: Ruijin Hospital Hainan (海南博鳌研究型医院), West China Lecheng Hospital (华西乐城医院) and Boao Super Hospital (博鳌超级医院) | 2026-08-18: added grade_3a (network standard per site published criteria), english_level + estimated_wait_weeks (derived from international_dept where present). | 2026-10-13: added Hebei Rehabilitation Hospital (秦皇岛北戴河) - the directory's first non-surgical specialty entry. It is Grade 2A and carries a 'category: rehabilitation' flag so the hospitals page can list it in a separate rehabilitation block instead of the 57 Grade 3A surgical hospitals.",
     "description": "China Hospitals Guide - Hospital Directory API",
     "contact": "https://chinahospitalsguide.com/contact"
@@ -198,7 +198,7 @@
       ],
       "rank": "#2 Orthopedics",
       "phone": "021-64369181",
-      "website": "http://www.6thhospitalsh.com",
+      "website": "https://www.6thhosp.com",
       "international": true,
       "jci": false,
       "trust": {
@@ -1047,7 +1047,7 @@
       ],
       "rank": "Top Respiratory Medicine",
       "phone": "020-83062114",
-      "website": "http://www.fahyy.com",
+      "website": "https://www.gyfyy.com",
       "international": true,
       "jci": false,
       "trust": {
@@ -1252,7 +1252,7 @@
       ],
       "rank": "Top General Hospital",
       "phone": "0755-83923333",
-      "website": "http://www.pkuszh.com",
+      "website": "https://www.pkuszh.com.cn",
       "international": true,
       "jci": false,
       "trust": {
@@ -1294,7 +1294,7 @@
       ],
       "rank": "Top Orthopedics Shenzhen",
       "phone": "0755-83366388",
-      "website": "http://www.szey.com",
+      "website": "https://www.szrch.com.cn",
       "international": true,
       "jci": false,
       "trust": {
@@ -1491,7 +1491,7 @@
       ],
       "rank": "Top 3 Cancer Hospital in China",
       "phone": "020-87343088",
-      "website": "http://www.sysucc.com.cn",
+      "website": "https://www.sysucc.org.cn",
       "international": true,
       "jci": false,
       "trust": {
@@ -1533,7 +1533,7 @@
       ],
       "rank": "#2 Ophthalmology in China (Fudan ranking)",
       "phone": "010-58266699",
-      "website": "http://www.trhosp.com.cn",
+      "website": "https://www.trhos.com",
       "international": true,
       "jci": false,
       "trust": {
@@ -1811,7 +1811,7 @@
       ],
       "rank": "Top Ophthalmology Hospital in North China",
       "phone": "022-27313334",
-      "website": "http://www.ooth.com.cn",
+      "website": "https://eye-tj.com",
       "international": true,
       "jci": false,
       "trust": {
@@ -1961,7 +1961,7 @@
       ],
       "rank": "Top TCM Hospital in Shanghai",
       "phone": "021-53821650",
-      "website": "http://www.sdjyy.com",
+      "website": "https://www.sgyy.cn",
       "international": true,
       "jci": false,
       "trust": {
@@ -1998,7 +1998,7 @@
       ],
       "rank": "Top TCM Hospital in China",
       "phone": "021-64385700",
-      "website": "http://www.longhua-hospital.com",
+      "website": "https://www.longhua.net",
       "international": true,
       "jci": true,
       "trust": {
@@ -2141,7 +2141,7 @@
       ],
       "rank": "Top Dental Hospital in South China",
       "phone": "020-81299942",
-      "website": "http://www.gyqty.com",
+      "website": "https://gykqyy.com",
       "international": true,
       "jci": false,
       "trust": {
