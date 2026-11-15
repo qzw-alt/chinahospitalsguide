@@ -1,0 +1,14 @@
+<section class="verify-strip" aria-label="How this directory is verified" style="max-width:1080px;margin:48px auto;padding:0 20px;">
+    <div style="border:1px solid #e2e6ec;border-left:4px solid #1e3c72;border-radius:12px;padding:22px 24px;background:#fafbfc;">
+        <h2 style="font-size:1.05rem;margin:0 0 10px;color:#1e3c72;">How this directory is checked</h2>
+        <p style="margin:0 0 8px;color:#3a4658;line-height:1.65;">
+            {{ verifyStats.grade3a }} Grade 3A hospitals across {{ verifyStats.cities }} cities.
+            {{ verifyStats.highConfidence }} score 0.9 or above on our verification scale, and
+            {{ verifyStats.crossChecked }} were cross-checked against three or more independent sources.
+            {% if verifyStats.firstVerified %}Every listing was last verified between {{ verifyStats.firstVerified }} and {{ verifyStats.lastVerified }}.{% endif %}
+        </p>
+        <p style="margin:0;font-size:.9rem;">
+            <a href="/how-we-choose-hospitals" style="color:#1e3c72;">What we check, and what we refuse to claim →</a>
+        </p>
+    </div>
+</section>

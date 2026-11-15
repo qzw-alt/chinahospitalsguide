@@ -662,6 +662,8 @@ schema: |
         </div>
     </section>
 
+    {% include "verify-block.njk" %}
+
     <main class="hospitals-section">
         <div class="hospital-grid" id="hospitalGrid">
             {%- for h in hospitals %}{% if h.category != 'rehabilitation' %}

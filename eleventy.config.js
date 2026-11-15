@@ -67,6 +67,9 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("og-image.jpg");
   eleventyConfig.addPassthroughCopy("robots.txt");
   eleventyConfig.addPassthroughCopy("_redirects");
+  // IndexNow ownership file — Bing/Yandex fetch https://<host>/<key>.txt to verify
+  // the submitter controls the host. Must be served verbatim from the site root.
+  eleventyConfig.addPassthroughCopy("e388e11c4583bd4f567a6505860eeb3e.txt");
   // Cloudflare Pages reads _headers from the output root to attach response headers.
   // Without this passthrough the file never reaches _site and every header in it is
   // silently ignored — the exact failure mode that left the site without HSTS.
