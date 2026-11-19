@@ -146,6 +146,11 @@ p {
             margin-left: 10px;
         }
         .lang-flag {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 24px;
+            min-height: 24px;
             color: rgba(255,255,255,0.65);
             text-decoration: none;
             font-size: 0.66rem;

@@ -11,7 +11,13 @@
 <body>
 {% include "nav.njk" %}
 
+{% if "<main" in content %}
 {{ content | safe }}
+{% else %}
+<main>
+{{ content | safe }}
+</main>
+{% endif %}
 
 {% include "footer.njk" %}
 {% include "scripts.njk" %}
