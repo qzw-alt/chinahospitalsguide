@@ -126,19 +126,15 @@ CLDN18.2 is a protein that is abnormally highly expressed on the surface of some
 <svg viewBox="0 0 800 280" role="img" aria-label="Diagram: how CLDN18.2 CAR-T targets gastric cancer cells" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:760px;display:block;margin:24px auto;">
 <title>How CLDN18.2 CAR-T targets gastric cancer cells</title>
 <desc>Left: the patient's T cells are collected. Middle: the T cells are engineered with a CLDN18.2 CAR receptor. Right: the CAR-T cells bind to the CLDN18.2 protein on gastric cancer cells and destroy them.</desc>
-
 <text x="400" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3c72">How CLDN18.2 CAR-T targets gastric cancer cells</text>
-
 <!-- Panel 1: T cell collection -->
 <text x="120" y="60" text-anchor="middle" font-size="13" font-weight="bold" fill="#546e7a">1. COLLECT</text>
 <circle cx="120" cy="150" r="34" fill="#e8eaf6" stroke="#5c6bc0" stroke-width="2"/>
 <path d="M 108 145 a 8 8 0 0 1 16 0 l -2 8 h -12 z" fill="#5c6bc0"/>
 <text x="120" y="130" text-anchor="middle" font-size="10" fill="#546e7a">T cell</text>
 <text x="120" y="210" text-anchor="middle" font-size="11" fill="#90a4ae">from the patient's blood</text>
-
 <!-- Arrow 1 -->
 <path d="M 165 150 h 60" stroke="#7b2cbf" stroke-width="3" marker-end="url(#a1)"/>
-
 <!-- Panel 2: engineering -->
 <text x="275" y="60" text-anchor="middle" font-size="13" font-weight="bold" fill="#7b2cbf">2. ENGINEER</text>
 <circle cx="275" cy="150" r="34" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
@@ -146,10 +142,8 @@ CLDN18.2 is a protein that is abnormally highly expressed on the surface of some
 <path d="M 275 128 l 14 6 -3 10 -14 -4 z" fill="#ff8f00"/>
 <text x="275" y="196" text-anchor="middle" font-size="10" fill="#7b2cbf">CLDN18.2 CAR</text>
 <text x="275" y="210" text-anchor="middle" font-size="11" fill="#90a4ae">navigation receptor added</text>
-
 <!-- Arrow 2 -->
 <path d="M 320 150 h 60" stroke="#2e7d32" stroke-width="3" marker-end="url(#a2)"/>
-
 <!-- Panel 3: killing -->
 <text x="520" y="60" text-anchor="middle" font-size="13" font-weight="bold" fill="#2e7d32">3. KILL</text>
 <circle cx="430" cy="150" r="30" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
@@ -165,7 +159,6 @@ CLDN18.2 is a protein that is abnormally highly expressed on the surface of some
 <text x="500" y="130" text-anchor="middle" font-size="10" fill="#d32f2f">bind</text>
 <path d="M 460 158 c 30 30 60 -20 90 4" stroke="#d32f2f" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
 <text x="510" y="196" text-anchor="middle" font-size="10" fill="#2e7d32">destroyed</text>
-
 <defs>
 <marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#7b2cbf"/></marker>
 <marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2e7d32"/></marker>

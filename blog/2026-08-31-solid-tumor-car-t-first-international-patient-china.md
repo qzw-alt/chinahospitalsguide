@@ -106,42 +106,34 @@ Josh's case is useful because it shows the entire international treatment path, 
 <svg viewBox="0 0 800 240" role="img" aria-label="Timeline of Josh's solid-tumor CAR-T treatment in China" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:760px;display:block;margin:24px auto;">
 <title>Timeline: Josh's satri-cel treatment journey</title>
 <desc>A five-step timeline from diagnosis in New Zealand through discharge in Shanghai.</desc>
-
 <text x="400" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3c72">Josh's journey: from New Zealand to Shanghai and home</text>
-
 <!-- horizontal line -->
 <line x1="50" y1="120" x2="750" y2="120" stroke="#cbd5e0" stroke-width="3"/>
-
 <!-- Step 1 -->
 <circle cx="110" cy="120" r="10" fill="#1a3a6b"/>
 <text x="110" y="66" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a3a6b">Late 2025</text>
 <text x="110" y="84" text-anchor="middle" font-size="11" fill="#4a5568">Diagnosed with advanced</text>
 <text x="110" y="100" text-anchor="middle" font-size="11" fill="#4a5568">gastroduodenal cancer</text>
-
 <!-- Step 2 -->
 <circle cx="270" cy="120" r="10" fill="#c53030"/>
 <text x="270" y="66" text-anchor="middle" font-size="12" font-weight="bold" fill="#c53030">2026</text>
 <text x="270" y="84" text-anchor="middle" font-size="11" fill="#4a5568">Chemo + immunotherapy</text>
 <text x="270" y="100" text-anchor="middle" font-size="11" fill="#4a5568">in NZ — disease progressed</text>
-
 <!-- Step 3 -->
 <circle cx="430" cy="120" r="10" fill="#2b6cb0"/>
 <text x="430" y="66" text-anchor="middle" font-size="12" font-weight="bold" fill="#2b6cb0">Late June 2026</text>
 <text x="430" y="84" text-anchor="middle" font-size="11" fill="#4a5568">CLDN18.2+ / HER2− test;</text>
 <text x="430" y="100" text-anchor="middle" font-size="11" fill="#4a5568">travelled to Shanghai</text>
-
 <!-- Step 4 -->
 <circle cx="590" cy="120" r="10" fill="#276749"/>
 <text x="590" y="66" text-anchor="middle" font-size="12" font-weight="bold" fill="#276749">Jul 6 – Aug 16</text>
 <text x="590" y="84" text-anchor="middle" font-size="11" fill="#4a5568">T-cell collection, manufacturing,</text>
 <text x="590" y="100" text-anchor="middle" font-size="11" fill="#4a5568">infusion, monitoring, discharge</text>
-
 <!-- Step 5 -->
 <circle cx="750" cy="120" r="10" fill="#2c5282"/>
 <text x="750" y="66" text-anchor="middle" font-size="12" font-weight="bold" fill="#2c5282">After Aug 16</text>
 <text x="750" y="84" text-anchor="middle" font-size="11" fill="#4a5568">Returned to NZ with</text>
 <text x="750" y="100" text-anchor="middle" font-size="11" fill="#4a5568">handover to his NZ doctor</text>
-
 <text x="400" y="216" text-anchor="middle" font-size="11" fill="#718096">Source: Jiahui International Cancer Center and Guangming Online reports, 2026.</text>
 </svg>
 <figcaption style="text-align:center;color:#6b7280;font-size:0.85em;margin-top:8px;">The complete path from diagnosis in New Zealand to discharge in Shanghai — about two months from first contact to going home.</figcaption>

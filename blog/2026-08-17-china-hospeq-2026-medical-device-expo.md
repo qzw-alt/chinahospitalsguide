@@ -102,33 +102,27 @@ The 2026 edition set new records:
 <svg viewBox="0 0 800 220" role="img" aria-label="China Hospeq 2026 at a glance" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:760px;display:block;margin:24px auto;">
 <title>China Hospeq 2026 at a glance</title>
 <desc>Four key figures: 40,000 square meters of exhibition space, 500+ exhibiting companies, 50,000+ professional visitors, and 26 provincial health commissions involved.</desc>
-
 <text x="400" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3c72">China Hospeq 2026 at a glance</text>
-
 <rect x="40" y="48" width="165" height="120" rx="12" fill="#eef4fb" stroke="#1a3a6b" stroke-width="2"/>
 <text x="122" y="92" text-anchor="middle" font-size="26" font-weight="bold" fill="#1a3a6b">40,000</text>
 <text x="122" y="116" text-anchor="middle" font-size="13" fill="#2d3748">m² exhibition space</text>
 <text x="122" y="140" text-anchor="middle" font-size="11" fill="#718096">at Beijing's National</text>
 <text x="122" y="156" text-anchor="middle" font-size="11" fill="#718096">Convention Center</text>
-
 <rect x="238" y="48" width="165" height="120" rx="12" fill="#eef4fb" stroke="#1a3a6b" stroke-width="2"/>
 <text x="320" y="92" text-anchor="middle" font-size="26" font-weight="bold" fill="#1a3a6b">500+</text>
 <text x="320" y="116" text-anchor="middle" font-size="13" fill="#2d3748">exhibiting companies</text>
 <text x="320" y="140" text-anchor="middle" font-size="11" fill="#718096">imaging, robotics, AI,</text>
 <text x="320" y="156" text-anchor="middle" font-size="11" fill="#718096">IVD, rehab, software</text>
-
 <rect x="436" y="48" width="165" height="120" rx="12" fill="#eef4fb" stroke="#1a3a6b" stroke-width="2"/>
 <text x="518" y="92" text-anchor="middle" font-size="26" font-weight="bold" fill="#1a3a6b">50,000+</text>
 <text x="518" y="116" text-anchor="middle" font-size="13" fill="#2d3748">professional visitors</text>
 <text x="518" y="140" text-anchor="middle" font-size="11" fill="#718096">domestic and international</text>
 <text x="518" y="156" text-anchor="middle" font-size="11" fill="#718096">buyers and clinicians</text>
-
 <rect x="634" y="48" width="140" height="120" rx="12" fill="#eef4fb" stroke="#1a3a6b" stroke-width="2"/>
 <text x="704" y="92" text-anchor="middle" font-size="26" font-weight="bold" fill="#1a3a6b">26</text>
 <text x="704" y="116" text-anchor="middle" font-size="13" fill="#2d3748">provincial health</text>
 <text x="704" y="140" text-anchor="middle" font-size="11" fill="#718096">commissions</text>
 <text x="704" y="156" text-anchor="middle" font-size="11" fill="#718096">participating</text>
-
 <text x="400" y="196" text-anchor="middle" font-size="12" fill="#718096">China Hospeq 2026: August 14-16, Beijing — the 32nd edition</text>
 </svg>
 <figcaption style="text-align:center;color:#6b7280;font-size:0.85em;margin-top:8px;">China Hospeq 2026 by the numbers, from the expo's official post-event summary.</figcaption>

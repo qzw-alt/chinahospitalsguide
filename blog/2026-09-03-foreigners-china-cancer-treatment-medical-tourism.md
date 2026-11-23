@@ -104,33 +104,27 @@ The clearest signal that "medical tourism to China" has moved from niche to main
 <svg viewBox="0 0 800 260" role="img" aria-label="China's growing international medical market in numbers" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:760px;display:block;margin:24px auto;">
 <title>China's international medical market in numbers</title>
 <desc>Four figures: 1.28 million international patient visits, 73.6% three-year growth, over 80 billion yuan in cross-border revenue, and blood-cancer CAR-T at about one-third of US price.</desc>
-
 <text x="400" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3c72">China's international medical market in numbers (2025)</text>
-
 <rect x="40" y="48" width="165" height="120" rx="12" fill="#eef4fb" stroke="#1a3a6b" stroke-width="2"/>
 <text x="122" y="90" text-anchor="middle" font-size="24" font-weight="bold" fill="#1a3a6b">1.28M</text>
 <text x="122" y="116" text-anchor="middle" font-size="13" fill="#2d3748">international patient</text>
 <text x="122" y="134" text-anchor="middle" font-size="13" fill="#2d3748">visits in 2025</text>
 <text x="122" y="154" text-anchor="middle" font-size="11" fill="#718096">up 73.6% in 3 years</text>
-
 <rect x="238" y="48" width="165" height="120" rx="12" fill="#eef4fb" stroke="#1a3a6b" stroke-width="2"/>
 <text x="320" y="90" text-anchor="middle" font-size="24" font-weight="bold" fill="#1a3a6b">¥80B+</text>
 <text x="320" y="116" text-anchor="middle" font-size="13" fill="#2d3748">cross-border revenue</text>
 <text x="320" y="134" text-anchor="middle" font-size="13" fill="#2d3748">first three quarters</text>
 <text x="320" y="154" text-anchor="middle" font-size="11" fill="#718096">growing 30%+ a year</text>
-
 <rect x="436" y="48" width="165" height="120" rx="12" fill="#eef4fb" stroke="#1a3a6b" stroke-width="2"/>
 <text x="518" y="90" text-anchor="middle" font-size="24" font-weight="bold" fill="#1a3a6b">×2</text>
 <text x="518" y="116" text-anchor="middle" font-size="13" fill="#2d3748">patients from</text>
 <text x="518" y="134" text-anchor="middle" font-size="13" fill="#2d3748">the US &amp; Europe</text>
 <text x="518" y="154" text-anchor="middle" font-size="11" fill="#718096">vs three years ago</text>
-
 <rect x="634" y="48" width="140" height="120" rx="12" fill="#eef4fb" stroke="#1a3a6b" stroke-width="2"/>
 <text x="704" y="90" text-anchor="middle" font-size="24" font-weight="bold" fill="#1a3a6b">⅓</text>
 <text x="704" y="116" text-anchor="middle" font-size="13" fill="#2d3748">blood-cancer CAR-T</text>
 <text x="704" y="134" text-anchor="middle" font-size="13" fill="#2d3748">price vs the US</text>
 <text x="704" y="154" text-anchor="middle" font-size="11" fill="#718096">Jiahui estimate</text>
-
 <text x="400" y="232" text-anchor="middle" font-size="11" fill="#718096">Sources: NHC 2025 cross-border medical services report and Jiahui International Hospital, as cited by Caijing.</text>
 </svg>
 <figcaption style="text-align:center;color:#6b7280;font-size:0.85em;margin-top:8px;">The headline figures behind China's boom in international medical care, from the NHC 2025 report and hospital data cited by Caijing magazine.</figcaption>

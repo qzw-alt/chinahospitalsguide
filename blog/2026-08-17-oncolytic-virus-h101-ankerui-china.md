@@ -120,9 +120,7 @@ The net effect is to shift an immunologically silent "cold" tumor toward a "hot,
 <svg viewBox="0 0 800 300" role="img" aria-label="Diagram: how the oncolytic virus H101 converts a cold tumor into a hot tumor" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:760px;display:block;margin:24px auto;">
 <title>How H101 converts a cold tumor into a hot tumor</title>
 <desc>Left: a cold tumor with few immune cells. Middle: H101 virus injection. Right: a hot tumor with recruited CD8+ T cells, NK cells, and PD-L1 upregulation.</desc>
-
 <text x="400" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3c72">How H101 converts a cold tumor into a hot one</text>
-
 <!-- Panel 1: cold tumor -->
 <text x="130" y="62" text-anchor="middle" font-size="13" font-weight="bold" fill="#546e7a">COLD TUMOR</text>
 <circle cx="130" cy="160" r="56" fill="#eceff1" stroke="#b0bec5" stroke-width="2"/>
@@ -133,11 +131,9 @@ The net effect is to shift an immunologically silent "cold" tumor toward a "hot,
 <path d="M 90 196 l -14 14 M 76 196 l 14 14" stroke="#ef9a9a" stroke-width="3" stroke-linecap="round"/>
 <text x="130" y="240" text-anchor="middle" font-size="11" fill="#90a4ae">few immune cells inside</text>
 <text x="130" y="256" text-anchor="middle" font-size="11" fill="#90a4ae">immune-suppressive environment</text>
-
 <!-- Arrow into tumor -->
 <path d="M 190 160 h 70" stroke="#7b2cbf" stroke-width="3" marker-end="url(#arrow)"/>
 <text x="225" y="146" text-anchor="middle" font-size="10" fill="#7b2cbf">H101</text>
-
 <!-- Panel 2: H101 virus -->
 <text x="355" y="62" text-anchor="middle" font-size="13" font-weight="bold" fill="#7b2cbf">ENGINEERED VIRUS</text>
 <g>
@@ -153,11 +149,9 @@ The net effect is to shift an immunologically silent "cold" tumor toward a "hot,
 <text x="355" y="196" text-anchor="middle" font-size="11" fill="#7b2cbf">replicates only inside</text>
 <text x="355" y="212" text-anchor="middle" font-size="11" fill="#7b2cbf">tumor cells, lysing them</text>
 <text x="355" y="228" text-anchor="middle" font-size="11" fill="#7b2cbf">antigens released</text>
-
 <!-- Arrow into hot tumor -->
 <path d="M 500 160 h 84" stroke="#3f51b5" stroke-width="3" marker-end="url(#arrow2)"/>
 <text x="542" y="146" text-anchor="middle" font-size="10" fill="#3f51b5">immune cells</text>
-
 <!-- Panel 3: hot tumor -->
 <text x="670" y="62" text-anchor="middle" font-size="13" font-weight="bold" fill="#3f51b5">HOT TUMOR</text>
 <circle cx="670" cy="160" r="56" fill="#e8f0fe" stroke="#3f51b5" stroke-width="2"/>
@@ -173,7 +167,6 @@ The net effect is to shift an immunologically silent "cold" tumor toward a "hot,
 <text x="712" y="170" font-size="10" fill="#1e3c72">CD8+ T cells</text>
 <text x="640" y="230" font-size="10" fill="#2e7d32">NK cells recruited</text>
 <text x="670" y="248" text-anchor="middle" font-size="11" fill="#90a4ae">tumor now responds to immunotherapy</text>
-
 <defs>
 <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#7b2cbf"/></marker>
 <marker id="arrow2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3f51b5"/></marker>
