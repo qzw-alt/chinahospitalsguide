@@ -47,7 +47,7 @@ const blogGroups = {
     'beijing-liposuction-hospitals-2026', 'microsurgery-replantation-china',
   ],
   dental: [
-    'dental-implants-china', 'dental-tourism-china-2026', 'all-on-four-dental-implants-china', 'dental-tourism-china-guide',
+    'dental-implants-china', 'all-on-four-dental-implants-china', 'dental-tourism-china-guide',
   ],
   eye: [
     'cataract-surgery-china', 'lasik-eye-surgery-china-2026', 'lasik-smile-surgery-china', 'ophthalmology-china-volume-expertise',
@@ -261,7 +261,6 @@ const blogToConditions = {
   'endometriosis-surgery-china-2026': 'ivf',
   // Dental
   'dental-implants-china': 'dental-implants',
-  'dental-tourism-china-2026': 'dental-implants',
   'dental-tourism-china-guide': 'dental-implants',
   'all-on-four-dental-implants-china': 'dental-implants',
 };

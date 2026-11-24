@@ -130,9 +130,8 @@ const SKIP_FILES_EXACT = new Set([
   'course.html',           // deleted from source; stale HTML only
   // 已 301 的旧版页面（90 天零曝光）。列在 sitemap 里等于自相矛盾：
   // sitemap 说"来收录我"，_redirects 说"跳走"。
-  // ivf-fertility-treatment-china.html 已改为删源方式处理（门禁改由 hasNoindex 兜底），
-  // 条目移除；dental-tourism-china-guide.html 源文件仍在，必须保留这条。
-  'dental-tourism-china-guide.html',
+  // 2026-11-24：两个牙科旅游页合并后，guide 成为保留页并重新进入 sitemap，
+  // 这里不再排除它。
 ]);
 
 // Files to skip by name substring (customer reports with variable suffixes)

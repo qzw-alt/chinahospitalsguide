@@ -20,7 +20,10 @@
 /blog/patient-story-margaret-cataract.html /conditions/cataract/ 301
 /blog/patient-story-david-lung-cancer.html /conditions/lung-cancer/ 301
 /blog/patient-story-ahmed-liver-transplant.html /conditions/liver-cancer/ 301
-/blog/dental-tourism-china-guide.html /blog/dental-tourism-china-2026.html 301
+# 2026-11-24: 两个牙科旅游页合并 —— 保留 guide（标题规范、有真实会话），
+# 退役 dental-tourism-china-2026（价格包与站内口径冲突）。反向规则一并倒过来。
+/blog/dental-tourism-china-2026.html /blog/dental-tourism-china-guide.html 301
+/blog/dental-tourism-china-2026 /blog/dental-tourism-china-guide 301
 /blog/plastic-surgery-china.html /blog/plastic-surgery-china-guide-2026.html 301
 # LASIK page is the primary page for general LASIK queries (22K+ impressions).
 # lasik-smile-surgery-china.html is for SMILE-specific queries.
@@ -54,7 +57,7 @@
 # Additional trailing-slash redirects for all blog posts
 /blog/china-vs-usa-medical-costs-2026/ /blog/china-vs-usa-medical-costs-2026.html 301
 /blog/ivf-cost-china-2026/ /blog/ivf-cost-china-2026.html 301
-/blog/dental-tourism-china-2026/ /blog/dental-tourism-china-2026.html 301
+/blog/dental-tourism-china-2026/ /blog/dental-tourism-china-guide 301
 /blog/stem-cell-therapy-china-2026/ /blog/stem-cell-therapy-china-2026.html 301
 /blog/car-t-therapy-china-2026/ /blog/car-t-therapy-china-2026.html 301
 /blog/best-cancer-hospitals-china-2026/ /blog/best-cancer-hospitals-china-2026.html 301
@@ -150,7 +153,7 @@
 /blog-articles/china-medical-visa-guide-2026.html /blog/china-medical-visa-guide-2026.html 301
 /blog-articles/china-vs-usa-medical-costs-2026.html /blog/china-vs-usa-medical-costs-2026.html 301
 /blog-articles/dental-implants-china.html /blog/dental-implants-china.html 301
-/blog-articles/dental-tourism-china-2026.html /blog/dental-tourism-china-2026.html 301
+/blog-articles/dental-tourism-china-2026.html /blog/dental-tourism-china-guide.html 301
 /blog-articles/dental-tourism-china-guide.html /blog/dental-tourism-china-guide.html 301
 /blog-articles/epilepsy-treatment-china.html /blog/epilepsy-treatment-china.html 301
 /blog-articles/giving-birth-china-american-parents.html /blog/giving-birth-china-american-parents.html 301
