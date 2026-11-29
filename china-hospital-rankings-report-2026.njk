@@ -1,0 +1,157 @@
+---
+layout: base.njk
+permalink: "china-hospital-rankings-report-2026.html"
+title: "China's Top 20 Hospitals 2026: Which Ones Treat International Patients"
+description: "We matched the Fudan 2026 top 20 against our verified directory of 58 Grade 3A hospitals: 15 are listed, all 15 run an international department, and none holds JCI accreditation. Full table and method."
+canonical: "https://chinahospitalsguide.com/china-hospital-rankings-report-2026.html"
+ogTitle: "China's Top 20 Hospitals 2026 — and Which Treat International Patients"
+ogDescription: "Fudan 2026 top 20 cross-referenced against 58 verified Grade 3A hospitals: 15 listed, 15 with international departments, 0 with JCI. Data, method and citation."
+pageStyle: |
+  body { background: #f8f9fa; color: #243044; }
+  .rp-hero { padding: 150px 20px 60px; background: linear-gradient(135deg, #12263f 0%, #1e3c72 45%, #2a5298 100%); color: #fff; text-align: center; }
+  .rp-hero .rp-kicker { display: inline-block; margin-bottom: 18px; padding: 7px 15px; border-radius: 999px; border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.08); font-size: .76rem; text-transform: uppercase; letter-spacing: .1em; }
+  .rp-hero h1 { color: #fff; font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.18; max-width: 900px; margin: 0 auto 16px; }
+  .rp-hero p { color: rgba(255,255,255,.88); max-width: 760px; margin: 0 auto 18px; font-size: 1.02rem; line-height: 1.7; }
+  .rp-meta { color: rgba(255,255,255,.62); font-size: .84rem; }
+  .rp-shell { max-width: 1000px; margin: 0 auto; padding: 44px 20px 70px; }
+  .rp-sec { background: #fff; border-radius: 16px; padding: 30px 32px; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin-bottom: 22px; }
+  .rp-sec h2 { color: #1e3c72; font-size: 1.3rem; margin: 0 0 14px; }
+  .rp-sec h3 { color: #1e3c72; font-size: 1rem; margin: 22px 0 8px; }
+  .rp-sec p { color: #4a5568; line-height: 1.8; font-size: .98rem; margin: 0 0 12px; }
+  .rp-sec p:last-child { margin-bottom: 0; }
+  .rp-sec ul { margin: 0 0 12px; padding-left: 20px; }
+  .rp-sec li { color: #4a5568; line-height: 1.75; font-size: .97rem; margin-bottom: 7px; }
+  .rp-findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+  .rp-find { background: linear-gradient(135deg, #eef4fb 0%, #e6eefb 100%); border-left: 4px solid #2a5298; border-radius: 12px; padding: 18px 20px; }
+  .rp-find .num { display: block; color: #1e3c72; font-size: 1.9rem; font-weight: 800; line-height: 1.1; }
+  .rp-find .lbl { display: block; color: #4a5568; font-size: .88rem; line-height: 1.55; margin-top: 6px; }
+  .rp-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.rp-table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 680px; }
+  table.rp-table th { text-align: left; color: #1e3c72; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; padding: 10px 10px; border-bottom: 2px solid #dbe4f0; white-space: nowrap; }
+  table.rp-table td { padding: 11px 10px; border-bottom: 1px solid #edf1f7; color: #4a5568; vertical-align: top; }
+  table.rp-table tbody tr:last-child td { border-bottom: 0; }
+  table.rp-table .rk { color: #8893a0; font-weight: 700; width: 34px; }
+  table.rp-table .hn { color: #1e3c72; font-weight: 600; }
+  table.rp-table .hz { display: block; color: #9aa5b1; font-size: .8rem; font-weight: 400; margin-top: 2px; }
+  table.rp-table .yes { color: #2e7d32; font-weight: 700; }
+  table.rp-table .no { color: #b0b8c4; }
+  .rp-note { font-size: .82rem; color: #8893a0; line-height: 1.65; margin-top: 14px; }
+  .rp-cite { background: #f4f7fb; border: 1px dashed #c8d5e8; border-radius: 10px; padding: 16px 18px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .85rem; color: #34495e; line-height: 1.7; word-break: break-word; }
+  .rp-cta { background: linear-gradient(135deg, #18345f 0%, #2a5298 100%); color: #fff; border-radius: 20px; padding: 40px 30px; text-align: center; margin-top: 30px; }
+  .rp-cta h2 { color: #fff; margin: 0 0 12px; }
+  .rp-cta p { color: rgba(255,255,255,.88); max-width: 620px; margin: 0 auto 22px; }
+  .rp-cta a { display: inline-block; background: #ff6b6b; color: #fff; padding: 14px 30px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+  @media (max-width: 700px) { .rp-sec { padding: 24px 20px; } .rp-hero { padding: 128px 20px 46px; } }
+---
+
+{% set report = rankingsReport %}
+{% set s = report.stats %}
+
+<header class="rp-hero">
+    <span class="rp-kicker">Data report · 2026</span>
+    <h1>China's top 20 hospitals — and which of them treat international patients</h1>
+    <p>We matched the Fudan Institute's 2026 ranking against our own directory of verified hospitals to answer one question the ranking itself does not: how many of these hospitals actually accept patients from abroad.</p>
+    <div class="rp-meta">China Hospitals Guide · Published 2026 · All figures derived from the sources below</div>
+</header>
+
+<main class="rp-shell">
+
+    <section class="rp-sec">
+        <h2>Key findings</h2>
+        <div class="rp-findings">
+            <div class="rp-find"><span class="num">{{ s.inDirectory }}/{{ s.ranked }}</span><span class="lbl">of the ranked hospitals are in our verified directory</span></div>
+            <div class="rp-find"><span class="num">{{ s.withInternational }}</span><span class="lbl">of those {{ s.inDirectory }} run an international department</span></div>
+            <div class="rp-find"><span class="num">{{ s.withJci }}</span><span class="lbl">of those {{ s.inDirectory }} hold JCI accreditation</span></div>
+            <div class="rp-find"><span class="num">{{ s.directoryJci }}</span><span class="lbl">JCI-accredited hospitals in our directory, all outside the top 20</span></div>
+        </div>
+        <h3>What the numbers say</h3>
+        <ul>
+            <li>Every hospital in the published top 20 is a Grade 3A (三甲) institution — the highest tier in China's three-tier hospital classification.</li>
+            <li>{{ s.topCity.count }} of the {{ s.ranked }} are in {{ s.topCity.city }}. The rest are spread across {{ report.cities.length - 1 }} other cities, one hospital each.</li>
+            <li>The {{ s.inDirectory }} hospitals we list and rank are exactly the ones that publish an international department. The ranking alone does not tell you this — a top-ranked hospital without one is much harder to enter as a foreign patient.</li>
+            <li>Accreditation and ranking do not overlap here: the {{ s.directoryJci }} JCI-accredited hospitals in our directory ({% for h in report.jciOutsideTop20 %}{{ h.name }}{% if not loop.last %}, {% endif %}{% endfor %}) sit outside the top 20 entirely.</li>
+            <li>{{ report.missing.length }} of the {{ s.ranked }} ranked hospitals are not in our directory. We list by international access and verified contact details, not by rank, so a high placing does not by itself qualify a hospital.</li>
+        </ul>
+    </section>
+
+    <section class="rp-sec">
+        <h2>The 2026 top 20, cross-referenced</h2>
+        <div class="rp-table-wrap">
+            <table class="rp-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Hospital</th>
+                        <th>City</th>
+                        <th>In our directory</th>
+                        <th>International dept</th>
+                        <th>JCI</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in report.rows %}
+                    <tr>
+                        <td class="rk">{{ r.rank }}</td>
+                        <td><span class="hn">{% if r.id %}<a href="/hospitals/{{ r.id }}/" style="color:inherit;text-decoration:none;">{{ r.nameEn }}</a>{% else %}{{ r.nameEn }}{% endif %}</span><span class="hz">{{ r.nameZh }} · {{ r.specialty }}</span></td>
+                        <td>{{ r.city }}</td>
+                        <td>{% if r.inDirectory %}<span class="yes">Yes</span>{% else %}<span class="no">—</span>{% endif %}</td>
+                        <td>{% if r.inDirectory %}{% if r.international %}<span class="yes">Yes</span>{% else %}<span class="no">No</span>{% endif %}{% else %}<span class="no">—</span>{% endif %}</td>
+                        <td>{% if r.inDirectory %}{% if r.jci %}<span class="yes">Yes</span>{% else %}<span class="no">No</span>{% endif %}{% else %}<span class="no">—</span>{% endif %}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <p class="rp-note">Rank order and specialty notes are reproduced from the Fudan Institute's 2026 ranking. Directory status, international department and JCI columns are from our own hospital records and were last verified when each hospital page was published. "—" means the hospital is not in our directory, so we make no claim either way.</p>
+    </section>
+
+    <section class="rp-sec">
+        <h2>Method</h2>
+        <p><strong>Ranking source.</strong> The {{ report.source.title }} ({{ report.source.edition }}) is published by the {{ report.source.publisher }}, annually since {{ report.source.firstPublished }}, and draws on a survey of {{ report.source.reviewers }}. We reproduce the overall top 20 as published and do not re-rank, adjust or reinterpret the order.</p>
+        <p><strong>Directory source.</strong> Our directory holds {{ s.directorySize }} hospitals in China, of which {{ s.directoryInternational }} list an international department. Each entry was checked for name (English and Chinese), city and district, address, telephone number, and whether the hospital operates an international department. Accreditation is recorded only where the hospital's own materials state it.</p>
+        <p><strong>Matching.</strong> Each of the 20 ranked hospitals was matched to our directory by its official Chinese name. A hospital is marked "In our directory" only when the Chinese name matches exactly; {{ s.ranked - s.inDirectory }} did not match and are shown as not listed.</p>
+        <p><strong>What we do not claim.</strong> We are not the authors of the ranking, we do not assert that a ranked hospital is the best choice for any particular condition, and a missing directory entry does not mean a hospital does not treat international patients — only that we have not verified and published an entry for it.</p>
+    </section>
+
+    <section class="rp-sec">
+        <h2>What this report does not measure</h2>
+        <ul>
+            <li><strong>Clinical outcomes for your condition.</strong> An overall rank is an aggregate across specialties. For a specific diagnosis, the specialty ranking matters more than the overall position.</li>
+            <li><strong>International patient experience.</strong> The Fudan survey asks Chinese specialists, not foreign patients. Waiting times, English-language capacity, visa paperwork support and payment handling are not part of the ranking and are exactly what we record separately.</li>
+            <li><strong>Cost.</strong> Ranked hospitals are not systematically more expensive or cheaper. Prices depend on the procedure, the department and whether you enter as a self-pay international patient.</li>
+            <li><strong>Accreditation quality.</strong> We report whether JCI accreditation is held, not whether it predicts a better outcome. The two columns simply do not overlap in our data, which is worth knowing before you use either as a shortcut.</li>
+        </ul>
+    </section>
+
+    <section class="rp-sec">
+        <h2>How to cite this report</h2>
+        <p>You may cite the analysis below. Please cite the ranking itself to the Fudan Institute and this cross-reference to us.</p>
+        <div class="rp-cite">China Hospitals Guide. (2026). <em>China's top 20 hospitals — and which of them treat international patients</em>. https://chinahospitalsguide.com/china-hospital-rankings-report-2026</div>
+        <p class="rp-note">Basis: {{ report.source.title }}, {{ report.source.edition }}, {{ report.source.publisher }}; cross-referenced against the China Hospitals Guide directory of {{ s.directorySize }} hospitals ({{ s.directoryInternational }} with an international department).</p>
+    </section>
+
+    <div class="rp-cta">
+        <h2>Treating a specific condition?</h2>
+        <p>Send us the diagnosis and the scans. We will tell you which of these hospitals actually handle that condition in an international department, and what the next practical step is — free, no commitment.</p>
+        <a href="/contact.html?source=rankings-report-2026">Start Free Case Review →</a>
+    </div>
+
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ "China's Top 20 Hospitals 2026: Which Ones Treat International Patients" | dump | safe }},
+  "description": {{ "The Fudan Institute's 2026 top 20 cross-referenced against a directory of 58 verified Grade 3A hospitals." | dump | safe }},
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
+  "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/china-hospital-rankings-report-2026" },
+  "about": { "@type": "MedicalOrganization", "name": "Hospitals in China" },
+  "citation": {{ ("Institute of Hospital Management, Fudan University — " + report.source.title + " " + report.source.edition) | dump | safe }}
+}
+</script>
