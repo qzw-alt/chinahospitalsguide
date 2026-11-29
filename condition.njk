@@ -69,6 +69,17 @@ pageStyle: |
       .cd-hp th { font-size: .72rem; }
   }
   @media (max-width: 700px) { .cd-cand { grid-template-columns: 1fr; } }
+  .cd-guides { background: #fff; border-radius: 16px; padding: 30px 32px; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin-top: 48px; }
+  .cd-guides h2 { color: #1e3c72; font-size: 1.35rem; margin: 0 0 8px; }
+  .cd-guides-intro { color: #4a5568; font-size: .95rem; line-height: 1.7; margin: 0 0 24px; }
+  .cd-guide-group + .cd-guide-group { margin-top: 24px; }
+  .cd-guide-group h3 { color: #2a5298; font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; margin: 0 0 10px; }
+  .cd-guide-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px 22px; }
+  .cd-guide-list li { border-left: 3px solid #dbe4f0; padding: 2px 0 2px 14px; }
+  .cd-guide-list a { color: #1e3c72; font-weight: 600; font-size: .96rem; text-decoration: none; }
+  .cd-guide-list a:hover { color: #2a5298; text-decoration: underline; }
+  .cd-guide-desc { display: block; color: #8893a0; font-size: .86rem; line-height: 1.6; margin-top: 3px; }
+  @media (max-width: 700px) { .cd-guide-list { grid-template-columns: 1fr; } .cd-guides { padding: 24px 20px; } }
   .sp-faq { max-width: 860px; margin: 0 auto; }
   .sp-faq-item { background: #fff; border-radius: 16px; padding: 24px 26px; border: 1px solid rgba(30,60,114,.08); box-shadow: 0 8px 20px rgba(15,23,42,.05); margin-bottom: 16px; }
   .sp-faq-item h3 { color: #1e3c72; font-size: 1.05rem; margin-bottom: 10px; }
@@ -264,6 +275,24 @@ pageStyle: |
         </div>
         {% endfor %}
     </div>
+    {% endif %}
+
+    {% if conditionGuides[condition.slug] %}
+    {% set guides = conditionGuides[condition.slug] %}
+    <section class="cd-guides">
+        <h2>{{ guides.title }}</h2>
+        <p class="cd-guides-intro">{{ guides.intro }}</p>
+        {% for g in guides.groups %}
+        <div class="cd-guide-group">
+            <h3>{{ g.name }}</h3>
+            <ul class="cd-guide-list">
+                {% for item in g.items %}
+                <li><a href="{{ item.href }}">{{ item.label }}</a><span class="cd-guide-desc">{{ item.blurb }}</span></li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endfor %}
+    </section>
     {% endif %}
 
     {% if condition.faq.length %}
