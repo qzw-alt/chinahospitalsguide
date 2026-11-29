@@ -51,6 +51,8 @@ module.exports = () => ({
     withJci: inDirectory.filter((r) => r.jci).length,
     topCity: cityList[0],
     directorySize: directory.length,
+    directory3a: directory.filter((h) => h.grade_3a).length,
+    directoryOther: directory.length - directory.filter((h) => h.grade_3a).length,
     directoryInternational: directory.filter((h) => h.international).length,
     directoryJci: jciHospitals.length,
     jciOutsideCount: jciHospitals.filter((h) => !jciInTop20.some((r) => r.id === h.id)).length,

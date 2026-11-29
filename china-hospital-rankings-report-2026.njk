@@ -2,10 +2,10 @@
 layout: base.njk
 permalink: "china-hospital-rankings-report-2026.html"
 title: "China's Top 20 Hospitals 2026: Which Ones Treat International Patients"
-description: "We matched the Fudan 2026 top 20 against our verified directory of 58 Grade 3A hospitals: 15 are listed, all 15 run an international department, and none holds JCI accreditation. Full table and method."
+description: "We matched the Fudan 2026 top 20 against our directory of 57 Grade 3A hospitals with international departments: 15 are listed, all 15 run one, and none holds JCI accreditation. Full table and method."
 canonical: "https://chinahospitalsguide.com/china-hospital-rankings-report-2026.html"
 ogTitle: "China's Top 20 Hospitals 2026 — and Which Treat International Patients"
-ogDescription: "Fudan 2026 top 20 cross-referenced against 58 verified Grade 3A hospitals: 15 listed, 15 with international departments, 0 with JCI. Data, method and citation."
+ogDescription: "Fudan 2026 top 20 cross-referenced against 57 Grade 3A hospitals with international departments: 15 listed, 15 with an international department, 0 with JCI. Data, method and citation."
 pageStyle: |
   body { background: #f8f9fa; color: #243044; }
   .rp-hero { padding: 150px 20px 60px; background: linear-gradient(135deg, #12263f 0%, #1e3c72 45%, #2a5298 100%); color: #fff; text-align: center; }
@@ -108,7 +108,7 @@ pageStyle: |
     <section class="rp-sec">
         <h2>Method</h2>
         <p><strong>Ranking source.</strong> The {{ report.source.title }} ({{ report.source.edition }}) is published by the {{ report.source.publisher }}, annually since {{ report.source.firstPublished }}, and draws on a survey of {{ report.source.reviewers }}. We reproduce the overall top 20 as published and do not re-rank, adjust or reinterpret the order.</p>
-        <p><strong>Directory source.</strong> Our directory holds {{ s.directorySize }} hospitals in China, of which {{ s.directoryInternational }} list an international department. Each entry was checked for name (English and Chinese), city and district, address, telephone number, and whether the hospital operates an international department. Accreditation is recorded only where the hospital's own materials state it.</p>
+        <p><strong>Directory source.</strong> Our directory holds {{ s.directory3a }} Grade 3A hospitals with international departments, plus {{ s.directoryOther }} provincial rehabilitation centre ({{ s.directorySize }} entries in total). Each entry was checked for name (English and Chinese), city and district, address, telephone number, and whether the hospital operates an international department. Accreditation is recorded only where the hospital's own materials state it.</p>
         <p><strong>Matching.</strong> Each of the 20 ranked hospitals was matched to our directory by its official Chinese name. A hospital is marked "In our directory" only when the Chinese name matches exactly; {{ s.ranked - s.inDirectory }} did not match and are shown as not listed.</p>
         <p><strong>What we do not claim.</strong> We are not the authors of the ranking, we do not assert that a ranked hospital is the best choice for any particular condition, and a missing directory entry does not mean a hospital does not treat international patients — only that we have not verified and published an entry for it.</p>
     </section>
@@ -127,7 +127,7 @@ pageStyle: |
         <h2>How to cite this report</h2>
         <p>You may cite the analysis below. Please cite the ranking itself to the Fudan Institute and this cross-reference to us.</p>
         <div class="rp-cite">China Hospitals Guide. (2026). <em>China's top 20 hospitals — and which of them treat international patients</em>. https://chinahospitalsguide.com/china-hospital-rankings-report-2026</div>
-        <p class="rp-note">Basis: {{ report.source.title }}, {{ report.source.edition }}, {{ report.source.publisher }}; cross-referenced against the China Hospitals Guide directory of {{ s.directorySize }} hospitals ({{ s.directoryInternational }} with an international department).</p>
+        <p class="rp-note">Basis: {{ report.source.title }}, {{ report.source.edition }}, {{ report.source.publisher }}; cross-referenced against the China Hospitals Guide directory of {{ s.directory3a }} Grade 3A hospitals with international departments ({{ s.directorySize }} entries including one rehabilitation centre).</p>
     </section>
 
     <div class="rp-cta">
@@ -143,7 +143,7 @@ pageStyle: |
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": {{ "China's Top 20 Hospitals 2026: Which Ones Treat International Patients" | dump | safe }},
-  "description": {{ "The Fudan Institute's 2026 top 20 cross-referenced against a directory of 58 verified Grade 3A hospitals." | dump | safe }},
+  "description": {{ "The Fudan Institute's 2026 top 20 cross-referenced against a directory of 57 Grade 3A hospitals with international departments." | dump | safe }},
   "datePublished": "2026-11-29",
   "dateModified": "2026-11-29",
   "inLanguage": "en",
