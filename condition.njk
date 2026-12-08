@@ -309,7 +309,12 @@ pageStyle: |
     <div class="sp-cta">
         <h2>Considering treatment for {{ condition.name }}?</h2>
         <p>Tell us your diagnosis, scans and timing. We'll match you with the right Grade 3A hospital, compare likely costs, and outline the next practical step — free, no commitment.</p>
+        {% if condition.slug == 'dental-implants' %}
+        <p style="margin-top:14px;">If you want the hospitals' own written plans and itemised quotes, the <strong>Dental Hospital Acceptance Check</strong> is <strong>$199</strong>: we put your case to two dental hospitals in Guangzhou and Shanghai and bring back both answers in English. Appointment, visa letter and airport pickup are part of Full Journey Management ($649).</p>
+        <a href="/contact.html?source=dental&package=acceptance">Start a dental case review — $199 →</a>
+        {% else %}
         <a href="/contact.html?source=condition-{{ condition.slug }}">Start Free Case Review →</a>
+        {% endif %}
     </div>
 
     <div class="sp-all">

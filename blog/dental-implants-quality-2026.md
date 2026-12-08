@@ -223,10 +223,12 @@ Our published ranges are about $620 to $1,000 for a Korean-brand implant such as
 
 Send us the CBCT or panoramic X-ray, the written dental history, a list of missing teeth, and the quote you have been given. We will tell you which questions that quote should answer, what a complete itemised estimate looks like, and which of the dental centres in our directory we would consider for your case. **No obligation, 100% confidential, we reply within 24 hours.**
 
+If you want the hospitals' own written plans and itemised quotes, our **Dental Hospital Acceptance Check** is **$199**: we put your case to two dental hospitals in Guangzhou and Shanghai and bring back both answers in English. Appointment, visa letter and airport pickup are part of Full Journey Management ($649). [Start a dental case review →](/contact.html?source=dental)
+
 - 📧 Email: contact@chinahospitalsguide.com
 - 💬 WhatsApp: +86 157 6310 7083
 - 📨 Telegram: @chinahospitalguide
-- 🌐 [Start Free Case Review](/contact-new?source=dental-implants)
+- 🌐 [Start a dental case review](/contact.html?source=dental)
 
 ---
 
