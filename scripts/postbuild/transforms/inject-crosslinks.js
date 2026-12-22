@@ -1,7 +1,3 @@
-// Inject cross-content links between blog articles (topic interlinking) + treatments
-// Run during build (on _site/). Every blog article gets 2-3 related-article links so
-// no page is an orphan (fixes weak internal linking → low crawl frequency).
-const fs = require('fs');
 const path = require('path');
 
 // ── Topic groups (slug → group). Same-group articles interlink. ──
@@ -145,8 +141,6 @@ const blogToTreatments = {
   '2026-08-17-gastric-cancer-car-t-satri-cel-china': 'car-t-therapy.html',
   '2026-08-31-solid-tumor-car-t-first-international-patient-china': 'car-t-therapy.html',
   'car-t-indonesia-vietnam-china': 'car-t-therapy.html',
-  // News posts: traffic arrives, reads, leaves. Each one gets the treatment
-  // page a reader would actually need next, where a real match exists.
   '2026-07-18-iza-bren-esophageal-cancer-china': 'cancer.html',
   '2026-07-30-china-biotech-merck-76-innovative-drugs-record-pipeline-2026': 'cancer.html',
   '2026-08-05-senaparib-ovarian-cancer-pharmanovia-license-china': 'cancer.html',
@@ -180,12 +174,7 @@ const treatmentNames = {
 };
 
 // ── Condition pages (/conditions/<slug>/) ──
-// These are the conversion-optimized money pages (price ranges, hospital lists,
-// FAQ, "Start Free Case Review" CTA). They currently form a closed cluster: their
-// only inbound links come from each other and the /conditions/ hub, which is why
-// Google gives them almost no visibility. Ranking blog articles get weight — this
-// routes it into the money pages.
-const conditionsData = require('../_data/conditions.js');
+const conditionsData = require('../../../_data/conditions.js');
 const conditionInfo = {};
 for (const c of conditionsData) {
   conditionInfo[c.slug] = {
@@ -194,25 +183,23 @@ for (const c of conditionsData) {
   };
 }
 
-const { blogToConditions } = require('./condition-blog-map');
-const conditionGuides = require('../_data/conditionGuides.js')();
+const { blogToConditions } = require('../../condition-blog-map');
+const conditionGuides = require('../../../_data/conditionGuides.js')();
 
-function makeConditionLinkHTML(slug) {
+function makeConditionLinkHTML(site, slug) {
   const info = conditionInfo[slug];
   if (!info) return '';
-  if (!fs.existsSync(path.join('_site', 'conditions', slug, 'index.html'))) return '';
+  if (!site.exists(`conditions/${slug}/index.html`)) return '';
   const price = info.price ? ` — ${info.price}` : '';
   return `\n<li><a href="/conditions/${slug}/">🩺 ${info.name} in China${price}</a></li>`;
 }
 
-// Invert the map so each condition page links back to the articles about it.
 const conditionToBlogs = {};
 for (const [blog, cond] of Object.entries(blogToConditions)) {
   (conditionToBlogs[cond] = conditionToBlogs[cond] || []).push(blog);
 }
 
 // ── Pillar page: every article links up to the "start here" guide ──
-// Anchor text is rotated by slug so ~100 inbound links don't all match verbatim.
 const PILLAR_HREF = '/medical-tourism-guide.html';
 const PILLAR_ANCHORS = [
   'Start Here: The Complete Guide to Medical Tourism in China (2026)',
@@ -229,9 +216,6 @@ function pillarLinkHTML(slug) {
 }
 
 // ── Deep visa guide: every article, treatment and condition page links to it ──
-// That cluster ("china medical visa", Bangladesh-dominant) has real search demand
-// and the site had zero visibility in it. Anchors rotate by slug so ~250 inbound
-// links don't all match verbatim.
 const VISA_SLUG = 'china-medical-visa-guide-2026';
 const VISA_HREF = `/blog/${VISA_SLUG}.html`;
 const VISA_ANCHORS = [
@@ -248,10 +232,9 @@ function visaLinkHTML(slug) {
   return `\n<li><a href="${VISA_HREF}">🛂 ${anchor}</a></li>`;
 }
 
-// Don't add a second link where the page already links to the guide in its body.
-function hasVisaLink(filePath) {
+function hasVisaLink(site, rel) {
   try {
-    return fs.readFileSync(filePath, 'utf8').includes(VISA_SLUG);
+    return site.read(rel).includes(VISA_SLUG);
   } catch {
     return false;
   }
@@ -259,45 +242,41 @@ function hasVisaLink(filePath) {
 
 // ── Helpers ──
 
-function getTitle(filePath) {
+function getTitle(site, rel) {
   try {
-    const html = fs.readFileSync(filePath, 'utf8');
+    const html = site.read(rel);
     const m = html.match(/<title>([^<]+)<\/title>/);
-    return m ? m[1].replace(/\s*\|\s*China Hospitals Guide\s*$/i, '').trim() : path.basename(filePath, '.html').replace(/-/g, ' ');
+    return m ? m[1].replace(/\s*\|\s*China Hospitals Guide\s*$/i, '').trim() : path.posix.basename(rel, '.html').replace(/-/g, ' ');
   } catch {
-    return path.basename(filePath, '.html').replace(/-/g, ' ');
+    return path.posix.basename(rel, '.html').replace(/-/g, ' ');
   }
 }
 
-function isRedirectFile(fp) {
+function isRedirectFile(site, rel) {
   try {
-    const html = fs.readFileSync(fp, 'utf8');
+    const html = site.read(rel);
     return /location\.replace\(|http-equiv=["']?refresh/i.test(html);
   } catch {
     return false;
   }
 }
 
-function resolveBlogHref(slug, blogDir) {
-  // Prefer the real article version (skip meta-refresh redirect files)
-  const dirIdx = path.join(blogDir, slug, 'index.html');
-  if (fs.existsSync(dirIdx) && !isRedirectFile(dirIdx)) return `/blog/${slug}/`;
-  const htmlFile = path.join(blogDir, slug + '.html');
-  if (fs.existsSync(htmlFile) && !isRedirectFile(htmlFile)) return `/blog/${slug}.html`;
-  // Fallback: only redirect files (or none) exist — prefer pretty URL
-  if (fs.existsSync(dirIdx)) return `/blog/${slug}/`;
-  if (fs.existsSync(htmlFile)) return `/blog/${slug}.html`;
+function resolveBlogHref(site, slug) {
+  const dirIdx = `blog/${slug}/index.html`;
+  if (site.exists(dirIdx) && !isRedirectFile(site, dirIdx)) return `/blog/${slug}/`;
+  const htmlFile = `blog/${slug}.html`;
+  if (site.exists(htmlFile) && !isRedirectFile(site, htmlFile)) return `/blog/${slug}.html`;
+  if (site.exists(dirIdx)) return `/blog/${slug}/`;
+  if (site.exists(htmlFile)) return `/blog/${slug}.html`;
   return `/blog/${slug}.html`;
 }
 
-function makeRelatedLinkHTML(slug, blogDir) {
-  const href = resolveBlogHref(slug, blogDir);
-  const fp = href.endsWith('/') ? path.join(blogDir, slug, 'index.html') : path.join(blogDir, slug + '.html');
-  return `\n<li><a href="${href}">${getTitle(fp)}</a></li>`;
+function makeRelatedLinkHTML(site, slug) {
+  const href = resolveBlogHref(site, slug);
+  const fp = href.endsWith('/') ? `blog/${slug}/index.html` : `blog/${slug}.html`;
+  return `\n<li><a href="${href}">${getTitle(site, fp)}</a></li>`;
 }
 
-// Taglines describe capability, not savings — the price-led framing was
-// rejected as the site's editorial direction.
 const treatmentTaglines = {
   'cancer.html': 'multidisciplinary oncology centres and tumour-board review',
   'orthopedics.html': 'joint, spine and sports surgery at tertiary hospitals',
@@ -313,7 +292,6 @@ function makeTreatmentLinkHTML(treatmentFile) {
   return `\n<li><a href="/${treatmentFile}">🎯 ${name}</a>${tagline ? ' — ' + tagline : ''}</li>`;
 }
 
-// Pick 3 related articles (next 2 + previous 1, wrapped) so links distribute evenly
 function getRelatedBlogs(slug, group) {
   const files = blogGroups[group].slice().sort();
   const idx = files.indexOf(slug);
@@ -331,21 +309,19 @@ function getRelatedBlogs(slug, group) {
 
 // ── Injection ──
 
-function injectRelatedBlock(filePath, itemsHTML) {
-  let html = fs.readFileSync(filePath, 'utf8');
-  if (html.includes('data-crosslinks')) return false; // already injected
+function injectRelatedBlock(site, rel, itemsHTML) {
+  let html = site.read(rel);
+  if (html.includes('data-crosslinks')) return false;
 
   const block = `\n<section class="related-blog-articles" data-crosslinks="related" style="max-width:1180px;margin:24px auto 40px;padding:20px 30px;background:#f0f7ff;border-radius:12px;border-left:4px solid #2a5298;"><h3 style="color:#1e3c72;margin:0 0 12px;">📚 Related Articles</h3><ul style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px;">${itemsHTML}\n</ul></section>`;
 
-  // Prefer existing "Related Articles" list → append into it
   const relatedList = /(<h[23][^>]*>📚?\s*Related Articles<\/h[23]>\s*<ul[^>]*>)/;
   if (relatedList.test(html)) {
     html = html.replace(relatedList, (m) => m + itemsHTML);
-    fs.writeFileSync(filePath, html);
+    site.write(rel, html);
     return true;
   }
 
-  // Fallback anchors, most robust first
   if (html.includes('</article>')) {
     html = html.replace('</article>', block + '\n</article>');
   } else if (html.includes('<footer')) {
@@ -355,89 +331,88 @@ function injectRelatedBlock(filePath, itemsHTML) {
   } else {
     return false;
   }
-  fs.writeFileSync(filePath, html);
+  site.write(rel, html);
   return true;
 }
 
 // ── Process ──
 
-const blogDir = path.join('_site', 'blog');
-
-function collectBlogSlugs() {
+function collectBlogSlugs(site) {
   const slugs = [];
-  if (!fs.existsSync(blogDir)) return slugs;
-  for (const e of fs.readdirSync(blogDir, { withFileTypes: true })) {
-    if (e.isFile() && e.name.endsWith('.html') && e.name !== 'index.html') {
-      const fp = path.join(blogDir, e.name);
-      if (!isRedirectFile(fp)) slugs.push(e.name.replace(/\.html$/, ''));
-    } else if (e.isDirectory()) {
-      // pretty-URL articles (blog/slug/index.html)
-      const idx = path.join(blogDir, e.name, 'index.html');
-      if (fs.existsSync(idx) && !isRedirectFile(idx)) slugs.push(e.name);
+  const dirNames = new Set();
+  for (const rel of site.listFiles()) {
+    if (!rel.startsWith('blog/')) continue;
+    const rest = rel.slice('blog/'.length);
+    const segs = rest.split('/');
+    if (segs.length === 1) {
+      if (segs[0].endsWith('.html') && segs[0] !== 'index.html') {
+        const fp = `blog/${segs[0]}`;
+        if (!isRedirectFile(site, fp)) slugs.push(segs[0].replace(/\.html$/, ''));
+      }
+    } else {
+      dirNames.add(segs[0]);
     }
+  }
+  for (const name of dirNames) {
+    const idx = `blog/${name}/index.html`;
+    if (site.exists(idx) && !isRedirectFile(site, idx)) slugs.push(name);
   }
   return slugs;
 }
 
-function processBlog(slug) {
-  const href = resolveBlogHref(slug, blogDir);
-  const fp = href.endsWith('/') ? path.join(blogDir, slug, 'index.html') : path.join(blogDir, slug + '.html');
-  if (!fs.existsSync(fp)) return;
+function processBlog(site, slug) {
+  const href = resolveBlogHref(site, slug);
+  const fp = href.endsWith('/') ? `blog/${slug}/index.html` : `blog/${slug}.html`;
+  if (!site.exists(fp)) return;
 
   const items = [pillarLinkHTML(slug)];
   const group = blogToGroup[slug];
   if (group) {
     for (const r of getRelatedBlogs(slug, group)) {
-      items.push(makeRelatedLinkHTML(r, blogDir));
+      items.push(makeRelatedLinkHTML(site, r));
     }
   }
   const treat = blogToTreatments[slug];
   if (treat) items.push(makeTreatmentLinkHTML(treat));
   const cond = blogToConditions[slug];
   if (cond) {
-    const link = makeConditionLinkHTML(cond);
+    const link = makeConditionLinkHTML(site, cond);
     if (link) items.push(link);
   }
-  if (!hasVisaLink(fp)) items.push(visaLinkHTML(slug));
+  if (!hasVisaLink(site, fp)) items.push(visaLinkHTML(slug));
 
-  const ok = injectRelatedBlock(fp, items.join(''));
-  if (ok) console.log(`Crosslinks: /blog/${slug} → ${items.length} related links`);
+  injectRelatedBlock(site, fp, items.join(''));
 }
 
-function processTreatment(name) {
-  const fp = path.join('_site', name);
-  if (!fs.existsSync(fp)) return;
+function processTreatment(site, name) {
+  const fp = name;
+  if (!site.exists(fp)) return;
   const blogs = treatmentToBlogs[name];
-  const visa = hasVisaLink(fp) ? '' : visaLinkHTML(name);
+  const visa = hasVisaLink(site, fp) ? '' : visaLinkHTML(name);
   if ((!blogs || !blogs.length) && !visa) return;
-  const items = pillarLinkHTML(name) + (blogs || []).map((b) => makeRelatedLinkHTML(b, blogDir)).join('') + visa;
-  const ok = injectRelatedBlock(fp, items);
-  if (ok) console.log(`Crosslinks: /${name} → ${(blogs || []).length} related links`);
+  const items = pillarLinkHTML(name) + (blogs || []).map((b) => makeRelatedLinkHTML(site, b)).join('') + visa;
+  injectRelatedBlock(site, fp, items);
 }
 
-function processCondition(slug) {
-  // A curated cluster is rendered by the template with its own full list;
-  // injecting the generic block too would duplicate those links.
+function processCondition(site, slug) {
   if (conditionGuides[slug]) return;
-  const fp = path.join('_site', 'conditions', slug, 'index.html');
-  if (!fs.existsSync(fp)) return;
+  const fp = `conditions/${slug}/index.html`;
+  if (!site.exists(fp)) return;
   const blogs = conditionToBlogs[slug];
-  const visa = hasVisaLink(fp) ? '' : visaLinkHTML(slug);
+  const visa = hasVisaLink(site, fp) ? '' : visaLinkHTML(slug);
   if ((!blogs || !blogs.length) && !visa) return;
-  const items = pillarLinkHTML(slug) + (blogs || []).slice(0, 6).map((b) => makeRelatedLinkHTML(b, blogDir)).join('') + visa;
-  const ok = injectRelatedBlock(fp, items);
-  if (ok) console.log(`Crosslinks: /conditions/${slug}/ → ${Math.min((blogs || []).length, 6)} related links`);
+  const items = pillarLinkHTML(slug) + (blogs || []).slice(0, 6).map((b) => makeRelatedLinkHTML(site, b)).join('') + visa;
+  injectRelatedBlock(site, fp, items);
 }
 
-// ── Entry point ──
+module.exports = {
+  name: 'inject-crosslinks',
+  kind: 'site',
 
-if (!fs.existsSync('_site')) {
-  console.log('No _site/ — run after eleventy build.');
-  process.exit(0);
-}
-
-for (const slug of new Set(collectBlogSlugs())) processBlog(slug);
-for (const name of Object.keys(treatmentToBlogs)) processTreatment(name);
-for (const slug of Object.keys(conditionToBlogs)) processCondition(slug);
-
-console.log('Cross-link injection done.');
+  run(ctx) {
+    const site = ctx.site;
+    for (const slug of new Set(collectBlogSlugs(site))) processBlog(site, slug);
+    for (const name of Object.keys(treatmentToBlogs)) processTreatment(site, name);
+    for (const slug of Object.keys(conditionToBlogs)) processCondition(site, slug);
+  },
+};

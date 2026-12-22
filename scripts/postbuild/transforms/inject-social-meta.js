@@ -1,19 +1,7 @@
-// Post-build: complete og:/twitter: meta on hand-written HTML pages.
-//
-// Pages rendered through _includes/head.njk already carry the full set. The gaps
-// are the passthrough HTML files (blog/*.html, stories/, zh/, repo root) which
-// never pass through a layout, so whatever og tags they were authored with is all
-// they ever get — and several have none at all.
-//
-// Only missing tags are added; anything the page already declares is left alone.
-// Redirect shells are skipped, and so is /api/ (disallowed in robots.txt).
-const fs = require('fs');
-const path = require('path');
-
 const SITE = 'https://chinahospitalsguide.com';
 const DEFAULT_IMAGE = SITE + '/og-image.webp';
 
-const attr = s => String(s).replace(/"/g, '&quot;');
+const attr = (s) => String(s).replace(/"/g, '&quot;');
 const prop = (p, c) => `    <meta property="${p}" content="${attr(c)}">`;
 const named = (n, c) => `    <meta name="${n}" content="${attr(c)}">`;
 
@@ -23,26 +11,20 @@ const extract = (html, re) => {
 };
 const has = (html, re) => re.test(html);
 
-function processDir(dir) {
-  let touched = 0;
-  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-    const full = path.join(dir, e.name);
-    if (e.isDirectory()) {
-      if (!e.name.startsWith('_') && !e.name.startsWith('.')) touched += processDir(full);
-      continue;
-    }
-    if (!e.name.endsWith('.html')) continue;
+module.exports = {
+  name: 'inject-social-meta',
+  kind: 'file',
 
-    let html = fs.readFileSync(full, 'utf8');
-    if (html.includes('http-equiv="refresh"')) continue;      // redirect shell
-    if (!html.includes('</head>')) continue;
-    if (path.relative('_site', full).split(path.sep)[0] === 'api') continue;
+  apply(html, ctx) {
+    if (html.includes('http-equiv="refresh"')) return null;
+    if (!html.includes('</head>')) return null;
+    const rel = ctx.relPath;
+    if (rel.split('/')[0] === 'api') return null;
 
     const title = extract(html, /<title[^>]*>([\s\S]*?)<\/title>/i);
     const desc = extract(html, /<meta[^>]+name=["']description["'][^>]+content=["']([^"']*)["']/i);
     const canonical = extract(html, /<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']*)["']/i);
 
-    const rel = path.relative('_site', full).replace(/\\/g, '/');
     const url = canonical || SITE + '/' + rel.replace(/(^|\/)index\.html$/, '$1');
 
     const add = [];
@@ -57,11 +39,7 @@ function processDir(dir) {
     if (desc && !has(html, /<meta[^>]+name=["']twitter:description["']/i)) add.push(named('twitter:description', desc));
     if (!has(html, /<meta[^>]+name=["']twitter:image["']/i)) add.push(named('twitter:image', DEFAULT_IMAGE));
 
-    if (!add.length) continue;
-    fs.writeFileSync(full, html.replace('</head>', add.join('\n') + '\n</head>'));
-    touched++;
-  }
-  return touched;
-}
-
-console.log(`Social meta injection done: ${processDir('_site')} page(s) completed.`);
+    if (!add.length) return null;
+    return html.replace('</head>', add.join('\n') + '\n</head>');
+  },
+};
