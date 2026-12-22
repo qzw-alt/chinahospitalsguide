@@ -125,6 +125,8 @@ reports/
 patients/
 clients/
 drafts/
+# Local issue tracker (mattpocock/skills local-markdown tracker)
+.scratch/
 
 # Internal ops — pricing strategy, keyword DB, outreach templates, tool state
 planning/

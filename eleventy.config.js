@@ -124,6 +124,9 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.ignores.add("patients/");
   eleventyConfig.ignores.add("drafts/");
 
+  // Local issue tracker markdown (mattpocock/skills) — never site content.
+  eleventyConfig.ignores.add(".scratch/");
+
   // HTML files without frontmatter are auto-passthrough-copied (not skipped)
   // 2026-07-26: news/ and treatments/ deleted (CTR destruction, duplicate content).
   // stories/ and zh/ remain as directory passthrough.
