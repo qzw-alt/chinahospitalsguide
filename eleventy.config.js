@@ -81,9 +81,6 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("favicon.svg");
   eleventyConfig.addPassthroughCopy("favicon-32.png");
   eleventyConfig.addPassthroughCopy("apple-touch-icon.png");
-  eleventyConfig.addPassthroughCopy("sitemap.xml");
-  eleventyConfig.addPassthroughCopy("llms.txt");
-  eleventyConfig.addPassthroughCopy("llms-full.txt");
   eleventyConfig.addPassthroughCopy("api/");
   eleventyConfig.addPassthroughCopy("downloads/");
 

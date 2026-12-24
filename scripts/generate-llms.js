@@ -152,12 +152,12 @@ ${statsLines}
 ${stats.gaps.map((g) => `- **${g.label}.** ${g.detail}`).join('\n')}
 `;
 
-// Root copies are the source of truth; _site copies are what ships. Same pattern as
-// scripts/generate-sitemap.js, and the same reason it writes both.
-const write = (name, body) => {
-  fs.writeFileSync(name, body);
-  if (fs.existsSync('_site')) fs.writeFileSync(path.join('_site', name), body);
-};
+// The build writes only the site output; it never modifies the source tree.
+if (!fs.existsSync('_site')) {
+  console.error('generate-llms: _site not found — run eleventy first');
+  process.exit(1);
+}
+const write = (name, body) => fs.writeFileSync(path.join('_site', name), body);
 write('llms.txt', txt);
 write('llms-full.txt', full);
 

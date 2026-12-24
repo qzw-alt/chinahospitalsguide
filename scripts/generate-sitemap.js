@@ -221,7 +221,7 @@ for (const { url, lastmod } of urls) {
 
 xml += '</urlset>\n';
 
-fs.writeFileSync('sitemap.xml', xml);
+// Only the site output is written; the build never modifies the source tree.
 fs.writeFileSync('_site/sitemap.xml', xml);
 
 console.log(`Generated sitemap.xml with ${urls.length} URLs (${candidates.length} before dedupe)`);

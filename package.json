@@ -7,6 +7,7 @@
     "build": "node scripts/clean.js && npm run optimize-images && eleventy && node scripts/generate-sitemap.js && node scripts/generate-llms.js && node scripts/generate-hospital-csv.js && node scripts/generate-statistics-csv.js && node scripts/postbuild/index.js && node scripts/audit-links.js",
     "test": "node --test \"scripts/postbuild/test/*.test.js\" \"scripts/test/*.test.js\"",
     "audit:links": "node scripts/audit-links.js",
+    "check:clean": "node scripts/check-clean.js",
     "indexnow": "node --use-env-proxy scripts/indexnow.mjs",
     "serve": "eleventy --serve --watch",
     "debug": "DEBUG=* eleventy"
