@@ -60,19 +60,19 @@ pageStyle: |
     {
       "@type": "MedicalWebPage",
       "name": {{ (guide.name + " 2026") | dump | safe }},
-      "url": {{ ("https://chinahospitalsguide.com/cost-guides/" + guide.slug + "/") | dump | safe }},
+      "url": {{ (site.url + "/cost-guides/" + guide.slug + "/") | dump | safe }},
       "headline": {{ (guide.name + " 2026 | Public vs Coordinated Price") | dump | safe }},
       "description": {{ guide.intro | dump | safe }},
-      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ ("https://chinahospitalsguide.com/cost-guides/" + guide.slug + "/") | dump | safe }} }
+      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "{{ site.url }}" },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ (site.url + "/cost-guides/" + guide.slug + "/") | dump | safe }} }
     },
     {
       "@type": "Article",
       "headline": {{ (guide.name + " 2026: Public Hospital Fee vs Coordinated vs Western Price") | dump | safe }},
       "description": {{ guide.intro | dump | safe }},
       "author": { "@type": "Organization", "name": "China Hospitals Guide" },
-      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" } },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ ("https://chinahospitalsguide.com/cost-guides/" + guide.slug + "/") | dump | safe }} }
+      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "logo": { "@type": "ImageObject", "url": "{{ site.url }}/og-image.webp" } },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ (site.url + "/cost-guides/" + guide.slug + "/") | dump | safe }} }
     },
     {
       "@type": "FAQPage",

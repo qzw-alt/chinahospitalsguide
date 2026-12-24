@@ -104,14 +104,14 @@ pageStyle: |
     {
       "@type": "MedicalWebPage",
       "name": {{ (condition.name + " Treatment in China") | dump | safe }},
-      "url": {{ ("https://chinahospitalsguide.com/conditions/" + condition.slug + "/") | dump | safe }},
+      "url": {{ (site.url + "/conditions/" + condition.slug + "/") | dump | safe }},
       "headline": {{ (condition.name + " Treatment in China 2026") | dump | safe }},
       "description": {{ condition.overview | dump | safe }},
       {%- if condition.quickAnswer %}
       "abstract": {{ condition.quickAnswer | dump | safe }},
       {%- endif %}
-      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ ("https://chinahospitalsguide.com/conditions/" + condition.slug + "/") | dump | safe }} },
+      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "{{ site.url }}" },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ (site.url + "/conditions/" + condition.slug + "/") | dump | safe }} },
       "about": { "@type": "MedicalCondition", "name": {{ condition.name | dump | safe }} }
     },
     {
@@ -141,7 +141,7 @@ pageStyle: |
           "medicalSpecialty": {{ (h.tags or []) | dump | safe }},
           "address": { "@type": "PostalAddress", "streetAddress": {{ (h.address or '') | dump | safe }}, "addressLocality": {{ h.city | dump | safe }}, "addressCountry": "CN" },
           "telephone": {{ (h.phone | intlPhone) | dump | safe }},
-          "url": {{ ("https://chinahospitalsguide.com/hospitals/" + h.id + "/") | dump | safe }},
+          "url": {{ (site.url + "/hospitals/" + h.id + "/") | dump | safe }},
           "position": {{ loop.index }}
         }{%- if not loop.last %},{% endif %}
         {%- endfor %}

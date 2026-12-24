@@ -1,18 +1,5 @@
 const path = require('path');
-
-const BASE = 'https://chinahospitalsguide.com';
-
-const COMPANY = {
-  legalName: 'Oriental Voyage Gateway Limited',
-  identifier: { "@type": "PropertyValue", name: "Hong Kong Company Number", value: "81378050" },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Room A5, 7/F, Astoria Building, No.34 Ashley Road",
-    addressLocality: "Tsim Sha Tsui",
-    addressRegion: "Hong Kong",
-    addressCountry: "HK"
-  }
-};
+const { url: BASE, company: COMPANY, phone, email } = require('../../site-facts');
 
 function medicalBusinessSchema() {
   return {
@@ -24,8 +11,8 @@ function medicalBusinessSchema() {
     "logo": `${BASE}/og-image.webp`,
     "image": `${BASE}/og-image.webp`,
     "description": "Independent coordination for international patients seeking hospital treatment in China. Hospital shortlisting, cost comparison, and pre-travel planning.",
-    "telephone": "+86-157-6310-7083",
-    "email": "contact@chinahospitalsguide.com",
+    "telephone": phone,
+    "email": email,
     "areaServed": {
       "@type": "Country",
       "name": "China"

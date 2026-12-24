@@ -174,7 +174,7 @@ pageStyle: |
   "@type": "Hospital",
   "name": "{{ hospital.name | e }}",
   {% if hospital.name_zh %}"alternateName": "{{ hospital.name_zh | e }}",{% endif %}
-  "url": "https://chinahospitalsguide.com/hospitals/{{ hospital.id }}/",
+  "url": "{{ site.url }}/hospitals/{{ hospital.id }}/",
   {% if hospital.address %}"address": { "@type": "PostalAddress", "streetAddress": "{{ hospital.address | e }}", "addressLocality": "{{ hospital.city | e }}", "addressCountry": "CN" },{% endif %}
   {% if hospital.phone %}"telephone": "{{ hospital.phone | e }}",{% endif %}
   "medicalSpecialty": {{ hospital.tags | dump | safe }}
@@ -187,7 +187,7 @@ pageStyle: |
   "name": "{% if hospital.international_dept and hospital.international_dept.name %}{{ hospital.international_dept.name | e }}{% else %}{{ hospital.name | e }} International Department{% endif %}",
   "medicalSpecialty": {{ hospital.tags | dump | safe }},
   {% if hospital.international_phone %}"telephone": "{{ hospital.international_phone | e }}",{% elif hospital.phone %}"telephone": "{{ hospital.phone | e }}",{% endif %}
-  "url": "https://chinahospitalsguide.com/hospitals/{{ hospital.id }}/"
+  "url": "{{ site.url }}/hospitals/{{ hospital.id }}/"
 }
 </script>
 <script type="application/ld+json">
@@ -195,9 +195,9 @@ pageStyle: |
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
   "name": "{{ hospital.name | e }} — {{ hospital.city | e }}, China",
-  "url": "https://chinahospitalsguide.com/hospitals/{{ hospital.id }}/",
-  "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/hospitals/{{ hospital.id }}/" }
+  "url": "{{ site.url }}/hospitals/{{ hospital.id }}/",
+  "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "{{ site.url }}" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ site.url }}/hospitals/{{ hospital.id }}/" }
 }
 </script>
 <script type="application/ld+json">
@@ -205,9 +205,9 @@ pageStyle: |
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Hospitals", "item": "https://chinahospitalsguide.com/hospitals.html" },
-    { "@type": "ListItem", "position": 3, "name": "{{ hospital.name | e }}", "item": "https://chinahospitalsguide.com/hospitals/{{ hospital.id }}/" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+    { "@type": "ListItem", "position": 2, "name": "Hospitals", "item": "{{ site.url }}/hospitals.html" },
+    { "@type": "ListItem", "position": 3, "name": "{{ hospital.name | e }}", "item": "{{ site.url }}/hospitals/{{ hospital.id }}/" }
   ]
 }
 </script>

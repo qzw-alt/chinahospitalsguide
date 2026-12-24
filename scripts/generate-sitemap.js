@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const BASE = 'https://chinahospitalsguide.com';
+const { url: BASE, publishedSurface } = require('./site-facts');
 
 
 // Pages produced by a paginated template have no source file of their own.
@@ -108,36 +108,11 @@ function lastmodFor(sitePath, fallback) {
   return DEFAULT_PAGE_DATE;
 }
 
-// Top-level directories that are internal, dead, or otherwise non-indexable.
-// Nothing under these belongs in the public sitemap. Checked at every level.
-const SKIP_DIRS = new Set([
-  // build artifacts / duplicate-content sources / assets
-  'blog-articles', 'blog-export', 'docs', '06-Local-Ops',
-  'references', 'course', '_', 'assets', 'reports', 'data',
-  'images', 'scripts',
-  // internal & planning docs that must never be indexed
-  'planning', 'internal-research-notes', 'BLOG-PUBLISHING-SOP', 'templates', 'api',
-  // dead/legacy: deleted from source (CTR cleanup); only stale HTML remains
-  'news',
-]);
-
-// Files to skip by exact name (404, noindex/utility pages)
-const SKIP_FILES_EXACT = new Set([
-  '404.html',
-  'panel.html',            // internal ops panel (robots noindex)
-  'stories.html',          // meta-refresh redirect to /stories/
-  'template-news-article.html',
-  'course.html',           // deleted from source; stale HTML only
-  // 已 301 的旧版页面（90 天零曝光）。列在 sitemap 里等于自相矛盾：
-  // sitemap 说"来收录我"，_redirects 说"跳走"。
-  // 2026-11-24：两个牙科旅游页合并后，guide 成为保留页并重新进入 sitemap，
-  // 这里不再排除它。
-]);
-
-// Files to skip by name substring (customer reports with variable suffixes)
-const SKIP_FILES_PATTERN = [
-  'report-carlos-mendoza',
-];
+// Top-level directories and files that are internal, dead, or otherwise
+// non-indexable — sourced from the shared published surface.
+const SKIP_DIRS = new Set(publishedSurface.sitemapSkipDirs);
+const SKIP_FILES_EXACT = new Set(publishedSurface.sitemapSkipFilesExact);
+const SKIP_FILES_PATTERN = publishedSurface.sitemapSkipFilesPattern;
 
 function walk(dir, base = '') {
   const results = [];

@@ -6,8 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
 
+const { email } = require('../site-facts');
 const PROXY = 'http://127.0.0.1:7897';
-const UA = 'CHG-ImageLookup/1.0 (contact@chinahospitalsguide.com)';
+const UA = `CHG-ImageLookup/1.0 (${email})`;
 const CARD_W = 1600;
 const CARD_H = 1067; // 3:2, matches the existing city images
 const OUT_DIR = path.join(__dirname, '..', '..', 'images', 'hospitals');

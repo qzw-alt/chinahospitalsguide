@@ -272,7 +272,7 @@ schema: |
                         <p style="margin:0 0 8px;font-weight:700;">Something went wrong submitting your case.</p>
                         <p style="margin:0;">Please try again, or contact us directly so we don't miss your case:</p>
                         <p style="margin:10px 0 0;">
-                            <a href="mailto:contact@chinahospitalsguide.com" style="color:#0088cc;font-weight:600;">Email</a>
+                            <a href="mailto:{{ site.email }}" style="color:#0088cc;font-weight:600;">Email</a>
                             &nbsp;·&nbsp; <a href="https://wa.me/{{ site.whatsapp }}" style="color:#25D366;font-weight:600;" target="_blank" rel="noopener">WhatsApp</a>
                             &nbsp;·&nbsp; <a href="https://t.me/chinahospitalguide" style="color:#0088cc;font-weight:600;" target="_blank" rel="noopener">Telegram @chinahospitalguide</a>
                             &nbsp;·&nbsp; WeChat: <strong>chinahospitalguide</strong>
@@ -293,7 +293,7 @@ schema: |
                         <p style="font-weight:700;color:#1e3c72;margin:0 0 8px;">💬 Want a faster response?</p>
                         <p style="font-size:0.9rem;color:#4b5565;margin:0 0 16px;">Message us directly — we typically reply within minutes during business hours.</p>
                         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-                            <a href="mailto:contact@chinahospitalsguide.com" class="cta-button" style="background:linear-gradient(135deg,#1e3c72 0%,#2a4f8f 100%);font-size:0.9rem;padding:12px 20px;" target="_blank" rel="noopener">📧 Email</a>
+                            <a href="mailto:{{ site.email }}" class="cta-button" style="background:linear-gradient(135deg,#1e3c72 0%,#2a4f8f 100%);font-size:0.9rem;padding:12px 20px;" target="_blank" rel="noopener">📧 Email</a>
                             <a href="https://wa.me/{{ site.whatsapp }}" class="cta-button" style="background:linear-gradient(135deg,#25D366 0%,#1DA851 100%);font-size:0.9rem;padding:12px 20px;" target="_blank" rel="noopener">💬 WhatsApp</a>
                             <a href="https://t.me/chinahospitalguide" class="cta-button" style="background:linear-gradient(135deg,#0088cc 0%,#006699 100%);font-size:0.9rem;padding:12px 20px;" target="_blank" rel="noopener">📨 Telegram</a>
                             <span class="cta-button" style="background:linear-gradient(135deg,#07C160 0%,#06AD56 100%);font-size:0.9rem;padding:12px 20px;cursor:default;">💬 WeChat: chinahospitalguide</span>
@@ -394,7 +394,7 @@ schema: |
                 if (typeof gtag === 'function') {
                     gtag('event', 'generate_lead', { page_location: location.pathname });
                     gtag('event', 'conversion', {
-                        send_to: 'G-RVYZENK472',
+                        send_to: '{{ site.gaId }}',
                         event_category: 'form',
                         event_label: 'case_review_submitted',
                         page_location: location.pathname

@@ -348,21 +348,21 @@ schema: |
                 "position": 1,
                 "name": "Submit Your Case (Free)",
                 "text": "Tell us about your medical condition, preferred city (Beijing/Shanghai/Guangzhou), and timeline. We review your case and recommend whether a hospital shortlist, cost guidance, or full coordination is the right next step. No commitment required.",
-                "url": "https://chinahospitalsguide.com/contact.html"
+                "url": "{{ site.url }}/contact.html"
             },
             {
                 "@type": "HowToStep",
                 "position": 2,
                 "name": "Choose Your Support Level",
                 "text": "The case review is free. If you want a real answer from hospitals, the Hospital Acceptance Check ($199) contacts two Chinese hospitals with your case and delivers both written answers in English. Full Journey Management ($649) adds case file preparation, visa invitation letter, appointment booking, airport pickup, and coordination through treatment and discharge. An independent MDT Review ($499) is also available when you need a multidisciplinary opinion on what the right treatment is.",
-                "url": "https://chinahospitalsguide.com/pricing.html"
+                "url": "{{ site.url }}/pricing.html"
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Records, Appointments & Hospital Arrival",
                 "text": "Hospital Acceptance Check clients receive both hospitals' written answers in English and a direct contact in the international department. Full Journey Management clients receive full coordination: case file prepared to hospital format, appointments booked, visa invitation letter, airport pickup arranged, and support through treatment and discharge. Hospital treatment costs are paid directly to the hospital — we take no commissions.",
-                "url": "https://chinahospitalsguide.com/how-it-works.html"
+                "url": "{{ site.url }}/how-it-works.html"
             }
         ],
         "totalTime": "P3D",
@@ -388,8 +388,8 @@ schema: |
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/"},
-            {"@type": "ListItem", "position": 2, "name": "Process", "item": "https://chinahospitalsguide.com/how-it-works.html"}
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/"},
+            {"@type": "ListItem", "position": 2, "name": "Process", "item": "{{ site.url }}/how-it-works.html"}
         ]
     }
     </script>
@@ -400,8 +400,8 @@ schema: |
         "@type": "Organization",
         "name": "China Hospitals Guide",
         "alternateName": "Medical Travel Coordination China",
-        "url": "https://chinahospitalsguide.com",
-        "logo": "https://chinahospitalsguide.com/og-image.webp",
+        "url": "{{ site.url }}",
+        "logo": "{{ site.url }}/og-image.webp",
         "description": "Independent medical travel coordinator helping international patients prepare for treatment in China",
         "foundingDate": "2026",
         "areaServed": {

@@ -1,11 +1,14 @@
+const { publishedSurface } = require('../../site-facts');
+
+const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const SKIP_PATH = new RegExp('^(' + publishedSurface.navSkipPaths.map(escapeRegExp).join('|') + ')');
+
 function loadNavPayload(site) {
   const html = site.read('index.html');
   const m = html.match(/<div class="nav-overlay"[\s\S]*?<\/nav>/);
   if (!m) throw new Error('inject-nav: could not find navbar in _site/index.html');
   return m[0];
 }
-
-const SKIP_PATH = /^(404\.html|panel\.html|api\/|reports\/|figma-friends-circle\/|BLOG-PUBLISHING-SOP\/|blog-articles\/|news\/|treatments\/|services\/)/;
 
 function hasOwnNavOffset(html) {
   for (const block of html.match(/<style[^>]*>([\s\S]*?)<\/style>/gi) || []) {

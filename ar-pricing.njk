@@ -20,7 +20,7 @@ extraHead: |
 schema: |
   [{"@context":"https://schema.org","@type":"MedicalBusiness","name":"China Hospitals Guide","url":"https://chinahospitalsguide.com","logo":"https://chinahospitalsguide.com/og-image.webp","image":"https://chinahospitalsguide.com/og-image.webp","description":"Independent coordination for international patients seeking hospital treatment in China.","telephone":"+86-157-6310-7083","email":"contact@chinahospitalsguide.com","areaServed":{"@type":"Country","name":"China"}},{"@context":"https://schema.org","@type":"WebSite","name":"China Hospitals Guide","url":"https://chinahospitalsguide.com"}]
 ---
-{% from "pay-button.njk" import payButton %}
+{% from "pay-button.njk" import payButton with context %}
 <html lang="{{ lang }}" dir="{{ dir }}">
 <head>
 {% include "head.njk" %}
@@ -100,7 +100,7 @@ schema: |
 </div>
 </div>
 
-<div style="background:#fff;border-radius:16px;padding:28px;text-align:center;margin-top:20px;"><h3 style="color:#1e3c72;margin-bottom:12px;">هل أنت مستعد؟</h3><p style="margin-bottom:16px;">استشارة مجانية. الرد خلال 4 ساعات.</p><a href="/ar-contact.html" class="btn-red">استشارة مجانية →</a><p style="margin-top:12px;font-size:.88rem;color:#888;">Email: contact@chinahospitalsguide.com | WhatsApp: +86 157 6310 7083 | Telegram: @chinahospitalguide | WeChat: chinahospitalguide</p></div>
+<div style="background:#fff;border-radius:16px;padding:28px;text-align:center;margin-top:20px;"><h3 style="color:#1e3c72;margin-bottom:12px;">هل أنت مستعد؟</h3><p style="margin-bottom:16px;">استشارة مجانية. الرد خلال 4 ساعات.</p><a href="/ar-contact.html" class="btn-red">استشارة مجانية →</a><p style="margin-top:12px;font-size:.88rem;color:#888;">Email: {{ site.email }} | WhatsApp: +86 157 6310 7083 | Telegram: @chinahospitalguide | WeChat: chinahospitalguide</p></div>
 <div class="lang-bar"><a href="/pricing.html">English</a> | <a href="/ru-pricing.html">Русский</a> | <strong>العربية</strong> | <a href="/id-pricing.html">Bahasa Indonesia</a></div>
 </main>
 {% include "footer.njk" %}

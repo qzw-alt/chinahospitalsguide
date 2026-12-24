@@ -1,4 +1,5 @@
 const path = require('path');
+const { gaId, clarityId } = require('../../site-facts');
 
 const claritySnippet = `<script type="text/javascript">
     window.chgLoadClarity = function() {
@@ -7,7 +8,7 @@ const claritySnippet = `<script type="text/javascript">
             c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-        })(window, document, "clarity", "script", "xg5cmwdl4y");
+        })(window, document, "clarity", "script", "${clarityId}");
     };
     // Clarity 录制会话、写 _clck/_clsk，与 GA4 同属需事先同意的分析类工具，
     // 所以走同一套同意标记 chg_cookie_consent。未同意不加载，
@@ -88,12 +89,12 @@ module.exports = {
 
     if (!out.includes('googletagmanager.com/gtag') && out.includes('</head>')) {
       const gaSnippet = `
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVYZENK472"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=${gaId}"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-        gtag('config', 'G-RVYZENK472');
+        gtag('config', '${gaId}');
     </script>`;
       out = out.replace('</head>', gaSnippet + '\n</head>');
     }

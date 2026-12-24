@@ -64,8 +64,8 @@ schema: |
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chinahospitalsguide.com/"},
-            {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://chinahospitalsguide.com/about.html"}
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/"},
+            {"@type": "ListItem", "position": 2, "name": "About Us", "item": "{{ site.url }}/about.html"}
         ]
     }
     </script>    
@@ -75,20 +75,20 @@ schema: |
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "China Hospitals Guide",
-        "legalName": "Oriental Voyage Gateway Limited",
-        "url": "https://chinahospitalsguide.com",
-        "logo": "https://chinahospitalsguide.com/og-image.webp",
+        "legalName": "{{ site.legalName }}",
+        "url": "{{ site.url }}",
+        "logo": "{{ site.url }}/og-image.webp",
         "identifier": {
             "@type": "PropertyValue",
             "name": "Hong Kong Company Number",
-            "value": "81378050"
+            "value": "{{ site.companyNumber }}"
         },
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Room A5, 7/F, Astoria Building, No.34 Ashley Road",
-            "addressLocality": "Tsim Sha Tsui",
-            "addressRegion": "Hong Kong",
-            "addressCountry": "HK"
+            "streetAddress": "{{ site.registeredAddressParts.streetAddress }}",
+            "addressLocality": "{{ site.registeredAddressParts.addressLocality }}",
+            "addressRegion": "{{ site.registeredAddressParts.addressRegion }}",
+            "addressCountry": "{{ site.registeredAddressParts.addressCountry }}"
         },
         "description": "Independent coordination helping international patients access hospital treatment in China",
         "foundingDate": "2026",
@@ -101,7 +101,7 @@ schema: |
             "contactType": "Customer Service",
             "availableLanguage": ["English", "Chinese"],
             "contactOption": ["Email", "WhatsApp", "Telegram", "WeChat"],
-            "telephone": "+86-157-6310-7083"
+            "telephone": "{{ site.phone }}"
         },
         "sameAs": [
             "https://t.me/chinahospitalguide"
@@ -332,11 +332,11 @@ schema: |
         <div class="section">
             <h2>Contact Us Today</h2>
             <p>Ready to explore your medical options in China? We're here to answer your questions with a free, no-obligation first review.</p>
-            <p><strong>Email:</strong> contact@chinahospitalsguide.com</p>
+            <p><strong>Email:</strong> {{ site.email }}</p>
             <p><strong>WhatsApp:</strong> +86 157 6310 7083</p>
             <p><strong>Telegram:</strong> @chinahospitalguide</p>
             <p><strong>WeChat:</strong> chinahospitalguide</p>
-            <p><strong>Website:</strong> https://chinahospitalsguide.com</p>
+            <p><strong>Website:</strong> {{ site.url }}</p>
             <p style="margin-top: 20px;">Fill out our <a href="contact.html" style="color: #2a5298; font-weight: 600;">case intake form</a> and we'll come back within 24-48 hours with the hospitals that fit your situation.</p>
         </div>
 
@@ -408,7 +408,7 @@ schema: |
 
         <div class="section">
             <h2>Editorial Standards and Medical Disclaimer</h2>
-            <p>China Hospitals Guide is written and maintained by our editorial team and operated by Oriental Voyage Gateway Limited (Hong Kong company no. 81378050). Hospital and treatment information is compiled from public hospital materials, official health resources such as NMPA and WHO publications, peer-reviewed literature, and coordinator experience, then checked for accuracy and clarity before publication.</p>
+            <p>China Hospitals Guide is written and maintained by our editorial team and operated by {{ site.legalName }} (Hong Kong company no. {{ site.companyNumber }}). Hospital and treatment information is compiled from public hospital materials, official health resources such as NMPA and WHO publications, peer-reviewed literature, and coordinator experience, then checked for accuracy and clarity before publication.</p>
             <p>We are not a hospital, clinic or licensed medical provider. Our articles are not reviewed by a clinician before publication, and they do not replace advice from a doctor who has examined you.</p>
             <p>We aim to keep practical pages current and update high-traffic guides when hospital policies, visa rules, insurance practices, or patient workflows change. Still, healthcare details can change quickly, so patients should confirm appointment rules, fees, insurance acceptance, and clinical suitability directly with the hospital or a licensed clinician before making decisions.</p>
             <p>Our content does not provide diagnosis, medical advice, treatment recommendations, or emergency instructions for a specific individual. If you have urgent symptoms or a serious medical concern, seek care from a licensed medical professional immediately.</p>

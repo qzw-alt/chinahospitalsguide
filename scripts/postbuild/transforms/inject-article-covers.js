@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const SITE = 'https://chinahospitalsguide.com';
+const { url: SITE } = require('../../site-facts');
 const heroSets = new Map();
 
 function availableHeroes(repoRoot) {

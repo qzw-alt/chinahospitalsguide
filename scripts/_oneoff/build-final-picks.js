@@ -6,8 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
 
+const { email } = require('../site-facts');
 const PROXY = 'http://127.0.0.1:7897';
-const UA = 'CHG-ImageLookup/1.0 (contact@chinahospitalsguide.com)';
+const UA = `CHG-ImageLookup/1.0 (${email})`;
 const TILE_W = 400;
 const TILE_H = 267;
 

@@ -16,6 +16,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const { url, host, email } = require("./site-facts");
 
 // ========== DATA ==========
 const KEYWORD_TAG_MAP = {
@@ -166,7 +167,7 @@ function generateTextReport(results, keywords, city, budget) {
     out+="   Address: "+h.Address+"\n";
   });
   out+="\n"+"=".repeat(60)+"\n";
-  out+="  chinahospitalsguide.com | Prices are estimates\n";
+  out+="  "+host+" | Prices are estimates\n";
   out+="=".repeat(60)+"\n";
   return out;
 }
@@ -677,8 +678,8 @@ function generateHtmlReport(results, keywords, city, budget, opts) {
     </div>
   </div>
   <div class="footer">
-    <p>由 <a href="https://chinahospitalsguide.com">ChinaHospitalsGuide.com</a> 生成 — 为中国医疗旅游提供一站式支持</p>
-    <p style="margin-top:4px;">📧 contact@chinahospitalsguide.com | 数据覆盖：51家医院 · 10个城市</p>
+    <p>由 <a href="${url}">${host}</a> 生成 — 为中国医疗旅游提供一站式支持</p>
+    <p style="margin-top:4px;">📧 ${email} | 数据覆盖：51家医院 · 10个城市</p>
   </div>
 </div>
 <script>

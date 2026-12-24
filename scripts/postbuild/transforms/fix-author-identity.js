@@ -1,10 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const OPERATOR = 'Oriental Voyage Gateway Limited';
-const COMPANY_NO = '81378050';
-const EDITORIAL = 'China Hospitals Guide Editorial Team';
-const ABOUT = 'https://chinahospitalsguide.com/about';
+const { legalName: OPERATOR, companyNumber: COMPANY_NO, editorialTeam: EDITORIAL, url } = require('../../site-facts');
+const ABOUT = `${url}/about`;
 
 const REPLACEMENT =
   `"author": { "@type": "Organization", "name": "${EDITORIAL}", ` +

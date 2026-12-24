@@ -126,7 +126,7 @@ pageStyle: |
     <section class="rp-sec">
         <h2>How to cite this report</h2>
         <p>You may cite the analysis below. Please cite the ranking itself to the Fudan Institute and this cross-reference to us.</p>
-        <div class="rp-cite">China Hospitals Guide. (2026). <em>China's top 20 hospitals — and which of them treat international patients</em>. https://chinahospitalsguide.com/china-hospital-rankings-report-2026</div>
+        <div class="rp-cite">China Hospitals Guide. (2026). <em>China's top 20 hospitals — and which of them treat international patients</em>. {{ site.url }}/china-hospital-rankings-report-2026</div>
         <p class="rp-note">Basis: {{ report.source.title }}, {{ report.source.edition }}, {{ report.source.publisher }}; cross-referenced against the China Hospitals Guide directory of {{ s.directory3a }} Grade 3A hospitals with international departments ({{ s.directorySize }} entries including one rehabilitation centre).</p>
     </section>
 
@@ -148,9 +148,9 @@ pageStyle: |
   "dateModified": "2026-11-29",
   "inLanguage": "en",
   "isAccessibleForFree": true,
-  "author": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
-  "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://chinahospitalsguide.com/china-hospital-rankings-report-2026" },
+  "author": { "@type": "Organization", "name": "China Hospitals Guide", "url": "{{ site.url }}" },
+  "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "{{ site.url }}" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ site.url }}/china-hospital-rankings-report-2026" },
   "about": { "@type": "MedicalOrganization", "name": "Hospitals in China" },
   "citation": {{ ("Institute of Hospital Management, Fudan University — " + report.source.title + " " + report.source.edition) | dump | safe }}
 }

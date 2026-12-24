@@ -55,11 +55,11 @@ pageStyle: |
     {
       "@type": "MedicalWebPage",
       "name": {{ ("Best " + specialty.name + " Hospitals in China") | dump | safe }},
-      "url": {{ ("https://chinahospitalsguide.com/specialties/" + specialty.slug + "/") | dump | safe }},
+      "url": {{ (site.url + "/specialties/" + specialty.slug + "/") | dump | safe }},
       "headline": {{ ("Best " + specialty.name + " Hospitals in China 2026") | dump | safe }},
       "description": {{ (specialty.intro + ' ' + specialty.priceNote) | dump | safe }},
-      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
-      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ ("https://chinahospitalsguide.com/specialties/" + specialty.slug + "/") | dump | safe }} }
+      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "{{ site.url }}" },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ (site.url + "/specialties/" + specialty.slug + "/") | dump | safe }} }
     },
     {
       "@type": "ItemList",
@@ -74,7 +74,7 @@ pageStyle: |
           "medicalSpecialty": {{ (h.tags or []) | dump | safe }},
           "address": { "@type": "PostalAddress", "streetAddress": {{ (h.address or '') | dump | safe }}, "addressLocality": {{ h.city | dump | safe }}, "addressCountry": "CN" },
           "telephone": {{ (h.phone | intlPhone) | dump | safe }},
-          "url": {{ ("https://chinahospitalsguide.com/hospitals/" + h.id + "/") | dump | safe }},
+          "url": {{ (site.url + "/hospitals/" + h.id + "/") | dump | safe }},
           "position": {{ loop.index }}
         }{%- if not loop.last %},{% endif %}
         {%- endfor %}

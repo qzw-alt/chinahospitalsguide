@@ -14,7 +14,7 @@
     reserveText button label used in fallback mode
 
   Usage:
-    {% from "pay-button.njk" import payButton %}
+    {% from "pay-button.njk" import payButton with context %}
     {{ payButton(site.paypalButtons.mdtReview, 499, "mdt-review", "MDT Review", "Reserve at $499 &#8594;") }}
 #}
 {% macro payButton(buttonId, amount, itemId, itemName, reserveText) %}
@@ -45,7 +45,7 @@
                     // which is why no embedded-button payment had ever been recorded
                     // (2026-09-26). transport_type beacon covers the same risk on unload;
                     // the timeout is a floor so a gtag failure can't strand the buyer here.
-                    gtag('event', 'purchase', { send_to: 'G-RVYZENK472', currency: 'USD', value: {{ amount }}, transaction_id: data.orderID, transport_type: 'beacon', event_callback: go, items: [{ item_id: '{{ itemId }}', item_name: '{{ itemName }}', quantity: 1, price: {{ amount }}, currency: 'USD' }] });
+                    gtag('event', 'purchase', { send_to: '{{ site.gaId }}', currency: 'USD', value: {{ amount }}, transaction_id: data.orderID, transport_type: 'beacon', event_callback: go, items: [{ item_id: '{{ itemId }}', item_name: '{{ itemName }}', quantity: 1, price: {{ amount }}, currency: 'USD' }] });
                     setTimeout(go, 1500);
                 } else {
                     go();
@@ -54,7 +54,7 @@
         } else if (window._ppFailed) {
             el.innerHTML = '<a href="https://www.paypal.com/ncp/payment/{{ buttonId }}" target="_blank" rel="noopener" style="display:inline-block;background:#0070ba;color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:700;font-size:0.95em;">Pay ${{ amount }} with PayPal &#8594;</a>';
             el.querySelector('a').addEventListener('click', function () {
-                if (typeof gtag === 'function') { gtag('event', 'payment_fallback_click', { send_to: 'G-RVYZENK472', currency: 'USD', value: {{ amount }}, item_id: '{{ itemId }}', item_name: '{{ itemName }}' }); }
+                if (typeof gtag === 'function') { gtag('event', 'payment_fallback_click', { send_to: '{{ site.gaId }}', currency: 'USD', value: {{ amount }}, item_id: '{{ itemId }}', item_name: '{{ itemName }}' }); }
             });
         } else {
             document.addEventListener('pp:loaded', render, {once:true});
@@ -73,7 +73,7 @@
     var el = document.getElementById('reserve-{{ itemId }}');
     if (el) {
         el.addEventListener('click', function () {
-            if (typeof gtag === 'function') { gtag('event', 'payment_fallback_click', { send_to: 'G-RVYZENK472', currency: 'USD', value: {{ amount }}, item_id: '{{ itemId }}', item_name: '{{ itemName }}' }); }
+            if (typeof gtag === 'function') { gtag('event', 'payment_fallback_click', { send_to: '{{ site.gaId }}', currency: 'USD', value: {{ amount }}, item_id: '{{ itemId }}', item_name: '{{ itemName }}' }); }
         });
     }
 })();

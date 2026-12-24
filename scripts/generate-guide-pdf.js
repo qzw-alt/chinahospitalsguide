@@ -9,6 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
+const { host } = require('./site-facts');
 
 const SRC = path.resolve('_site/medical-tourism-guide.html');
 const OUT_DIR = path.resolve('downloads');
@@ -61,7 +62,7 @@ const PRINT_CSS = `
     headerTemplate: '<div></div>',
     footerTemplate:
       '<div style="width:100%;font-size:8pt;color:#94a3b8;padding:0 14mm;font-family:Helvetica,Arial,sans-serif;">' +
-      'chinahospitalsguide.com &nbsp;·&nbsp; Medical Tourism in China: The Complete 2026 Guide' +
+      host + ' &nbsp;·&nbsp; Medical Tourism in China: The Complete 2026 Guide' +
       '<span style="float:right">Page <span class="pageNumber"></span> / <span class="totalPages"></span></span></div>',
     margin: { top: '15mm', bottom: '18mm', left: '14mm', right: '14mm' },
   });

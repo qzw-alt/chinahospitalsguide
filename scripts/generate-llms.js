@@ -21,7 +21,7 @@ const procedures = require('../_data/procedures.js');
 const costGuides = require('../_data/costGuides.js');
 const accessReport = require('../_data/accessReport.js');
 
-const SITE = 'https://chinahospitalsguide.com';
+const { url: SITE, host } = require('./site-facts');
 
 // A condition's headline figure is the first cost entry that carries a number.
 // Entries like "case-specific" are skipped rather than rendered as a price.
@@ -72,7 +72,7 @@ const txt = `# China Hospitals Guide
 
 > An independent medical tourism resource helping international patients find appropriate hospitals in China — surgery costs, hospital rankings, and a free case review followed by fixed-price coordination and specialist-review services.
 
-China Hospitals Guide (chinahospitalsguide.com) publishes research-based guides on medical treatment costs, hospital rankings, and practical advice for international patients seeking healthcare in China. All content is written and updated by the founder, a medical tourism consultant. We are not affiliated with any hospital and take no hospital commission — recommendations are based on medical need, not referral fees. Figures are refreshed as new hospital rankings and pricing data are released.
+China Hospitals Guide (${host}) publishes research-based guides on medical treatment costs, hospital rankings, and practical advice for international patients seeking healthcare in China. All content is written and updated by the founder, a medical tourism consultant. We are not affiliated with any hospital and take no hospital commission — recommendations are based on medical need, not referral fees. Figures are refreshed as new hospital rankings and pricing data are released.
 
 > **Disclaimer:** China Hospitals Guide is an independent coordination service — not a hospital or medical provider. We do not give medical advice or guarantee treatment outcomes. Prices, wait times, and visa rules change; confirm with the hospital and the relevant authorities before acting.
 

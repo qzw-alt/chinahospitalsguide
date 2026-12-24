@@ -1,5 +1,6 @@
+const { url: BASE } = require('../../site-facts');
+
 const ARTICLES_PER_PAGE = 30;
-const BASE = 'https://chinahospitalsguide.com';
 
 module.exports = {
   name: 'paginate-blog',

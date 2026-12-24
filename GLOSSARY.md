@@ -24,6 +24,14 @@ _Avoid_: black box, wrapper
 The single seam through which a **Post-build transform** lists, reads, and writes files in the **Site output**.
 _Avoid_: site handle, context object
 
+**Site facts**:
+The facts about the site that every page and every build step must agree on: its name and URL, legal operator, company number, contact channels, and analytics identifiers.
+_Avoid_: config, settings, constants
+
+**Published surface**:
+The set of paths that belong to the published site — and the set the build steps skip (internal docs, drafts, duplicate content).
+_Avoid_: whitelist, ignore list, exclude rules
+
 **Marker**:
 An attribute or comment left in a page that tells a **Post-build transform** its content has already been inserted.
 _Avoid_: tag, signature

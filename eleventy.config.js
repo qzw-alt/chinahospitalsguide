@@ -1,3 +1,5 @@
+const { publishedSurface } = require("./scripts/site-facts.js");
+
 module.exports = function(eleventyConfig) {
   // Sources are plain strings in front matter. A few carry a markdown link
   // ("WHO — [report](https://...)"); render those as anchors so a reader can
@@ -89,43 +91,12 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addWatchTarget("styles.css");
   eleventyConfig.addWatchTarget("images/");
 
-  // Ignore markdown source files that conflict with existing HTML
-  // (e.g., blog/*.md when blog/*.html already exists)
-  // 2026-07-10: REMOVED blog/*.md ignore — new articles are .md with frontmatter.
-  // Old .html files in blog/ are still passthrough-copied (below).
-  // .md files render via blog-post.njk layout and output as .html.
-  eleventyConfig.ignores.add("news/*.md");
-  eleventyConfig.ignores.add(".agents/");
-
-  // Ignore duplicate content directories (canonical versions are in /blog/)
-  eleventyConfig.ignores.add("blog-articles/");
-  eleventyConfig.ignores.add("blog-export/");
-  eleventyConfig.ignores.add("docs/");
-
-  // Ignore non-website files that could be deployed as passthrough copies
-  eleventyConfig.ignores.add("report-carlos-mendoza-*.html");
-  eleventyConfig.ignores.add("references/");
-
-  // 2026-09-15: internal working folders were shipping to the live site with their full
-  // content and no noindex — build scripts, pricing strategy docs, patient outreach
-  // scripts, and research notes. Keep them out of the output entirely.
-  eleventyConfig.ignores.add("planning/");
-  eleventyConfig.ignores.add("templates/");
-  eleventyConfig.ignores.add("internal-research-notes/");
-  eleventyConfig.ignores.add("scripts/");
-  // Cloudflare Pages Functions sit at the repo root and are deployed by Pages itself,
-  // never built into _site — keep Eleventy from scanning or copying them.
-  eleventyConfig.ignores.add("functions/");
-
-  // Patient records and drafts are never site content. Eleventy's default
-  // useGitIgnore already excludes gitignored directories, but that is the only
-  // thing between a patients/ tree and the live site — pin it here too so
-  // dropping the .gitignore entry can't silently publish PHI.
-  eleventyConfig.ignores.add("patients/");
-  eleventyConfig.ignores.add("drafts/");
-
-  // Local issue tracker markdown (mattpocock/skills) — never site content.
-  eleventyConfig.ignores.add(".scratch/");
+  // Internal, duplicate, draft, and tooling paths Eleventy must never publish
+  // (including patient records and drafts, pinned here so a .gitignore change
+  // can't silently publish PHI). Sourced from the shared published surface.
+  for (const p of publishedSurface.eleventyIgnores) {
+    eleventyConfig.ignores.add(p);
+  }
 
   // HTML files without frontmatter are auto-passthrough-copied (not skipped)
   // 2026-07-26: news/ and treatments/ deleted (CTR destruction, duplicate content).

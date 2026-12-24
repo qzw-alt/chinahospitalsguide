@@ -5,8 +5,9 @@ const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
+const { email } = require('../site-facts');
 const PROXY = 'http://127.0.0.1:7897';
-const UA = 'CHG-ImageLookup/1.0 (contact@chinahospitalsguide.com)';
+const UA = `CHG-ImageLookup/1.0 (${email})`;
 
 const CITIES = {
   Jinan: ['Jinan China panorama city', 'Jinan Grand Theater', 'Jinan Quancheng Road', 'Jinan skyline city view'],

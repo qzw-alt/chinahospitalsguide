@@ -1,6 +1,7 @@
 const path = require('path');
+const { url } = require('../../site-facts');
 
-const HOST = 'https://chinahospitalsguide\\.com';
+const HOST = url.replace(/\./g, '\\.');
 
 const URL_RE = new RegExp(
   '(?<![A-Za-z0-9\\-/])' +

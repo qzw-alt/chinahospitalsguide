@@ -1,4 +1,4 @@
-const SITE = 'https://chinahospitalsguide.com';
+const { url: SITE, name: SITE_NAME } = require('../../site-facts');
 const DEFAULT_IMAGE = SITE + '/og-image.webp';
 
 const attr = (s) => String(s).replace(/"/g, '&quot;');
@@ -33,7 +33,7 @@ module.exports = {
     if (!has(html, /<meta[^>]+property=["']og:type["']/i)) add.push(prop('og:type', 'website'));
     if (!has(html, /<meta[^>]+property=["']og:url["']/i)) add.push(prop('og:url', url));
     if (!has(html, /<meta[^>]+property=["']og:image["']/i)) add.push(prop('og:image', DEFAULT_IMAGE));
-    if (!has(html, /<meta[^>]+property=["']og:site_name["']/i)) add.push(prop('og:site_name', 'China Hospitals Guide'));
+    if (!has(html, /<meta[^>]+property=["']og:site_name["']/i)) add.push(prop('og:site_name', SITE_NAME));
     if (!has(html, /<meta[^>]+name=["']twitter:card["']/i)) add.push(named('twitter:card', 'summary_large_image'));
     if (title && !has(html, /<meta[^>]+name=["']twitter:title["']/i)) add.push(named('twitter:title', title));
     if (desc && !has(html, /<meta[^>]+name=["']twitter:description["']/i)) add.push(named('twitter:description', desc));

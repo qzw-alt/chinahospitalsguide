@@ -19,9 +19,9 @@
     {%- endif %}
     <link rel="canonical" href="{{ canonical or (site.url + page.url) }}">
     {%- if condition and condition.slug == 'lung-cancer' %}
-    <link rel="alternate" hreflang="en" href="https://chinahospitalsguide.com/conditions/lung-cancer/">
-    <link rel="alternate" hreflang="ru" href="https://chinahospitalsguide.com/ru/lung-cancer/">
-    <link rel="alternate" hreflang="x-default" href="https://chinahospitalsguide.com/conditions/lung-cancer/">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/conditions/lung-cancer/">
+    <link rel="alternate" hreflang="ru" href="{{ site.url }}/ru/lung-cancer/">
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}/conditions/lung-cancer/">
     {%- endif %}
     <meta property="og:title" content="{{ ogTitle or title }}">
     <meta property="og:description" content="{{ ogDescription or description }}">

@@ -17,7 +17,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const BASE = 'https://chinahospitalsguide.com';
+const { url: BASE } = require('./site-facts');
 const REDIRECTS_FILE = path.join(__dirname, '..', '_redirects');
 const OUTPUT_DIR = path.join(__dirname, '..', '_site');
 

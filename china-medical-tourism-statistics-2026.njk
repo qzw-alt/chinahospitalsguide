@@ -126,20 +126,20 @@ pageStyle: |
       "@type": "Dataset",
       "name": "China Medical Tourism Statistics 2026",
       "description": {{ "Published figures on inbound medical tourism in China — for each one, the body that published it and the definition it counts, plus the figures the published record does not contain." | dump | safe }},
-      "url": "https://chinahospitalsguide.com/china-medical-tourism-statistics/",
+      "url": "{{ site.url }}/china-medical-tourism-statistics/",
       "datePublished": "2026-09-21",
       "dateModified": {{ lastUpdated | dump | safe }},
-      "creator": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
-      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "https://chinahospitalsguide.com" },
+      "creator": { "@type": "Organization", "name": "China Hospitals Guide", "url": "{{ site.url }}" },
+      "publisher": { "@type": "Organization", "name": "China Hospitals Guide", "url": "{{ site.url }}" },
       "keywords": ["China medical tourism", "medical tourism statistics", "inbound medical tourism China", "China hospital prices", "treatment costs China"],
       "isAccessibleForFree": true,
-      "license": "https://chinahospitalsguide.com/terms.html",
+      "license": "{{ site.url }}/terms.html",
       "distribution": [
-        { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://chinahospitalsguide.com/downloads/china-medical-tourism-statistics-2026.csv" },
-        { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://chinahospitalsguide.com/downloads/china-top-hospitals-2026.csv" },
-        { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://chinahospitalsguide.com/api/v1/hospitals.json" }
+        { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "{{ site.url }}/downloads/china-medical-tourism-statistics-2026.csv" },
+        { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "{{ site.url }}/downloads/china-top-hospitals-2026.csv" },
+        { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "{{ site.url }}/api/v1/hospitals.json" }
       ],
-      "citation": "China Hospitals Guide (2026). China medical tourism statistics 2026. https://chinahospitalsguide.com/china-medical-tourism-statistics/"
+      "citation": "China Hospitals Guide (2026). China medical tourism statistics 2026. {{ site.url }}/china-medical-tourism-statistics/"
     }
   ]
 }
@@ -199,8 +199,8 @@ pageStyle: |
 
     <section class="st-cite">
         <h2>Cite this page</h2>
-        <p class="fmt"><strong>APA:</strong> China Hospitals Guide. ({{ marketStats.edition }}). <em>China medical tourism statistics {{ marketStats.edition }}: what the published data shows</em>. https://chinahospitalsguide.com/china-medical-tourism-statistics/</p>
-        <p class="fmt"><strong>MLA:</strong> "China Medical Tourism Statistics {{ marketStats.edition }}: What the Published Data Shows." <em>China Hospitals Guide</em>, {{ marketStats.edition }}, chinahospitalsguide.com/china-medical-tourism-statistics/. Accessed [date].</p>
+        <p class="fmt"><strong>APA:</strong> China Hospitals Guide. ({{ marketStats.edition }}). <em>China medical tourism statistics {{ marketStats.edition }}: what the published data shows</em>. {{ site.url }}/china-medical-tourism-statistics/</p>
+        <p class="fmt"><strong>MLA:</strong> "China Medical Tourism Statistics {{ marketStats.edition }}: What the Published Data Shows." <em>China Hospitals Guide</em>, {{ marketStats.edition }}, {{ site.url | replace("https://", "") }}/china-medical-tourism-statistics/. Accessed [date].</p>
         <p class="fmt"><strong>If you are citing a specific figure:</strong> please cite the original source named on its card, not this page. We are a map of the published data, not its author.</p>
     </section>
 
@@ -286,7 +286,7 @@ pageStyle: |
         <h3>Price ranges</h3>
         <p>China figures are the ranges published in our own condition and procedure guides, and every row links to its guide. The Singapore figures in the benchmark table are medians of actual transacted bills published by Singapore's Ministry of Health, shown in the currency MOH publishes them in and linked row by row. We do not convert currencies. We publish no US column, because no comparable published self-pay benchmark exists for the United States.</p>
         <h3>Corrections</h3>
-        <p>If a figure is wrong, or a source has moved, or you know of a published figure we have missed, write to <a href="mailto:contact@chinahospitalsguide.com">contact@chinahospitalsguide.com</a>. We would rather publish a correction than carry a stale claim.</p>
+        <p>If a figure is wrong, or a source has moved, or you know of a published figure we have missed, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>. We would rather publish a correction than carry a stale claim.</p>
     </div>
 
     <section class="st-dl">
