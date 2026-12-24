@@ -13,6 +13,7 @@ const BLOG_DIR = path.join(__dirname, '..', 'blog');
 function blogHref(slug) {
   if (fs.existsSync(path.join(BLOG_DIR, slug, 'index.html'))) return `/blog/${slug}/`;
   if (fs.existsSync(path.join(BLOG_DIR, slug + '.md'))) return `/blog/${slug}/`;
+  if (fs.existsSync(path.join(BLOG_DIR, slug + '.njk'))) return `/blog/${slug}`;
   if (fs.existsSync(path.join(BLOG_DIR, slug + '.html'))) return `/blog/${slug}`;
   return null;
 }

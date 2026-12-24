@@ -1,3 +1,5 @@
+const fs = require('fs');
+const path = require('path');
 const { name, legalName, companyNumber } = require('../../site-facts');
 
 const MARKER = 'eaat-footer';
@@ -7,7 +9,11 @@ module.exports = {
   kind: 'file',
   match: (rel) => /^blog\/[^/]+\.html$/.test(rel) && rel !== 'blog/index.html',
 
-  apply(html) {
+  apply(html, ctx) {
+    // Pages migrated to blog/<slug>.njk already render the shared E-E-A-T footer
+    // through blog-post.njk; skip them while legacy pages remain.
+    const slug = path.posix.basename(ctx.relPath, '.html');
+    if (fs.existsSync(path.join(ctx.repoRoot, 'blog', slug + '.njk'))) return null;
     if (html.includes(MARKER)) return null;
 
     let date = '';

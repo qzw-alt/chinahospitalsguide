@@ -47,13 +47,26 @@ test('inject-robots-meta: blog index noindex, others index, existing and 404 ski
 });
 
 test('inject-eaat-html injects once and reads the declared date', () => {
+  const ctx = { relPath: 'blog/post.html', repoRoot: path.resolve(__dirname, '..', '..', '..') };
   const html = '<html><body><p>Last updated: March 3, 2026</p></body></html>';
-  const out = eaat.apply(html);
+  const out = eaat.apply(html, ctx);
   assert.match(out, /eaat-footer/);
   assert.match(out, /Last verified:<\/strong> March 3, 2026/);
-  assert.equal(eaat.apply(out), null);
-  const noDate = eaat.apply('<html><body>x</body></html>');
+  assert.equal(eaat.apply(out, ctx), null);
+  const noDate = eaat.apply('<html><body>x</body></html>', ctx);
   assert.match(noDate, /Last verified:<\/strong> 2026/);
+});
+
+test('inject-eaat-html skips pages already migrated to a .njk template', () => {
+  const repo = fs.mkdtempSync(path.join(os.tmpdir(), 'chsg-repo-'));
+  try {
+    fs.mkdirSync(path.join(repo, 'blog'), { recursive: true });
+    fs.writeFileSync(path.join(repo, 'blog', 'post.njk'), '');
+    const ctx = { relPath: 'blog/post.html', repoRoot: repo };
+    assert.equal(eaat.apply('<html><body>x</body></html>', ctx), null);
+  } finally {
+    fs.rmSync(repo, { recursive: true, force: true });
+  }
 });
 
 test('normalize-urls strips .html and adds suffixless redirect twins', () => {
