@@ -27,7 +27,7 @@ schema: |
         "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" }
       },
       "datePublished": "2026-09-14",
-      "dateModified": "2026-09-14",
+      "dateModified": "2026-09-29",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://chinahospitalsguide.com/blog/heart-failure-treatment-china-2026/"

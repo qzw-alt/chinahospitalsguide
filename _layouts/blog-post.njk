@@ -23,8 +23,8 @@ layout: base.njk
 </div>
 <footer class="article-footer">
     {%- if updated %}
-    <p>Last verified: {{ updated | dateDisplay }}. First published: {{ date | dateDisplay }}.</p>
-    {%- else %}
+    <p>Last verified: {{ updated | dateDisplay }}{% if date %}. First published: {{ date | dateDisplay }}{% endif %}.</p>
+    {%- elif date %}
     <p>Last updated: {{ date | dateDisplay }}.</p>
     {%- endif %}
     {%- if sources %}

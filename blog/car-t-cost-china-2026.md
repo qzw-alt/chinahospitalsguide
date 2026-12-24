@@ -26,7 +26,7 @@ schema: |
         "logo": { "@type": "ImageObject", "url": "https://chinahospitalsguide.com/og-image.webp" }
       },
       "datePublished": "2026-07-10",
-      "dateModified": "2026-07-10",
+      "dateModified": "2026-08-15",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://chinahospitalsguide.com/blog/car-t-cost-china-2026/"
