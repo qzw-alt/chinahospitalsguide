@@ -1,4 +1,5 @@
 const CONFIG = require('../../../_data/reviewers.js');
+const { createBlogUrlResolver } = require('../../urls');
 
 const MARKER = 'reviewer-note';
 
@@ -10,11 +11,12 @@ const esc = (s) =>
     .replace(/"/g, '&quot;');
 
 function locate(site, slug) {
-  const dirForm = `blog/${slug}/index.html`;
-  if (site.exists(dirForm)) return dirForm;
-  const flat = `blog/${slug}.html`;
-  if (site.exists(flat)) return flat;
-  return null;
+  const href = createBlogUrlResolver({
+    exists: (rel) => site.exists(`blog/${rel}`),
+    read: (rel) => site.read(`blog/${rel}`),
+  }).href(slug);
+  if (!href) return null;
+  return href.endsWith('/') ? `blog/${slug}/index.html` : `blog/${slug}.html`;
 }
 
 function noteHtml(person, date) {

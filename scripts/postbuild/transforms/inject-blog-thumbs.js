@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { slugFromBlogHref } = require('../../urls');
 
 const imageBlock = /<div class="blog-image"[^>]*>[\s\S]*?<\/div>/g;
 
@@ -23,11 +24,7 @@ module.exports = {
       const link = after.match(/<a href="([^"]+)"[^>]*class="read-more"/) ||
                    after.match(/<a[^>]*class="read-more"[^>]*href="([^"]+)"/);
       if (!link) return block;
-      const slug = link[1]
-        .replace(/^\.?\//, '')
-        .replace(/\/$/, '')
-        .replace(/\.html$/, '')
-        .replace(/^\d{4}-\d{2}-\d{2}-/, '');
+      const slug = slugFromBlogHref(link[1]);
       if (!available.has(slug)) return block;
       const titleM = after.match(/<h3 class="blog-title"[^>]*>([\s\S]*?)<\/h3>/);
       const alt = titleM ? titleM[1].replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim() : '';

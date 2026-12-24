@@ -1,5 +1,6 @@
 const path = require('path');
 const { url } = require('../../site-facts');
+const { toPublicPath } = require('../../urls');
 
 const HOST = url.replace(/\./g, '\\.');
 
@@ -12,9 +13,7 @@ const URL_RE = new RegExp(
 );
 
 function toClean(_match, host, p) {
-  const prefix = host || '';
-  if (p.endsWith('/index')) return prefix + p.slice(0, -'index'.length);
-  return prefix + p;
+  return (host || '') + toPublicPath(p + '.html');
 }
 
 const TEXT_EXT = ['.html', '.txt', '.xml'];
@@ -38,8 +37,7 @@ function cleanRelative(site, relFile, original) {
   return { out, count };
 }
 
-const stripHtml = (p) =>
-  p.endsWith('/index.html') ? p.slice(0, -'index.html'.length) : p.slice(0, -'.html'.length);
+const stripHtml = (p) => toPublicPath(p);
 
 module.exports = {
   name: 'normalize-urls',

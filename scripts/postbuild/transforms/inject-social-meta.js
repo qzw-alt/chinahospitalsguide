@@ -1,4 +1,5 @@
 const { url: SITE, name: SITE_NAME } = require('../../site-facts');
+const { toPublicPath } = require('../../urls');
 const DEFAULT_IMAGE = SITE + '/og-image.webp';
 
 const attr = (s) => String(s).replace(/"/g, '&quot;');
@@ -25,7 +26,7 @@ module.exports = {
     const desc = extract(html, /<meta[^>]+name=["']description["'][^>]+content=["']([^"']*)["']/i);
     const canonical = extract(html, /<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']*)["']/i);
 
-    const url = canonical || SITE + '/' + rel.replace(/(^|\/)index\.html$/, '$1');
+    const url = canonical || SITE + toPublicPath(rel);
 
     const add = [];
     if (title && !has(html, /<meta[^>]+property=["']og:title["']/i)) add.push(prop('og:title', title));

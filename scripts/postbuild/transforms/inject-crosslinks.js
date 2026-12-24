@@ -1,4 +1,5 @@
 const path = require('path');
+const { createBlogUrlResolver } = require('../../urls');
 
 // ── Topic groups (slug → group). Same-group articles interlink. ──
 const blogGroups = {
@@ -217,7 +218,7 @@ function pillarLinkHTML(slug) {
 
 // ── Deep visa guide: every article, treatment and condition page links to it ──
 const VISA_SLUG = 'china-medical-visa-guide-2026';
-const VISA_HREF = `/blog/${VISA_SLUG}.html`;
+const VISA_HREF = `/blog/${VISA_SLUG}`;
 const VISA_ANCHORS = [
   'Which Visa Do You Need for Treatment in China?',
   'China Visa for Treatment: M, S2 and Visa-Free Explained',
@@ -262,13 +263,11 @@ function isRedirectFile(site, rel) {
 }
 
 function resolveBlogHref(site, slug) {
-  const dirIdx = `blog/${slug}/index.html`;
-  if (site.exists(dirIdx) && !isRedirectFile(site, dirIdx)) return `/blog/${slug}/`;
-  const htmlFile = `blog/${slug}.html`;
-  if (site.exists(htmlFile) && !isRedirectFile(site, htmlFile)) return `/blog/${slug}.html`;
-  if (site.exists(dirIdx)) return `/blog/${slug}/`;
-  if (site.exists(htmlFile)) return `/blog/${slug}.html`;
-  return `/blog/${slug}.html`;
+  const resolver = createBlogUrlResolver({
+    exists: (rel) => site.exists(`blog/${rel}`),
+    read: (rel) => site.read(`blog/${rel}`),
+  });
+  return resolver.href(slug) || `/blog/${slug}`;
 }
 
 function makeRelatedLinkHTML(site, slug) {

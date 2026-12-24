@@ -7,15 +7,13 @@
 // source file is missing, so this file can never emit a dead link.
 const fs = require('fs');
 const path = require('path');
+const { createBlogUrlResolver } = require('../scripts/urls');
 
 const BLOG_DIR = path.join(__dirname, '..', 'blog');
+const blogUrls = createBlogUrlResolver({ exists: (rel) => fs.existsSync(path.join(BLOG_DIR, rel)) });
 
 function blogHref(slug) {
-  if (fs.existsSync(path.join(BLOG_DIR, slug, 'index.html'))) return `/blog/${slug}/`;
-  if (fs.existsSync(path.join(BLOG_DIR, slug + '.md'))) return `/blog/${slug}/`;
-  if (fs.existsSync(path.join(BLOG_DIR, slug + '.njk'))) return `/blog/${slug}`;
-  if (fs.existsSync(path.join(BLOG_DIR, slug + '.html'))) return `/blog/${slug}`;
-  return null;
+  return blogUrls.href(slug);
 }
 
 const CLUSTERS = {

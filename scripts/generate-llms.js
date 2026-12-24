@@ -11,8 +11,7 @@
 // and the prose sections deliberately carry no prices at all — one canonical figure
 // per topic, in the one place it is maintained.
 //
-// Writes both the repo-root copy (source of truth, version-controlled) and the
-// _site copy, matching scripts/generate-sitemap.js. Runs after eleventy.
+// Writes the _site copy only (the build never modifies the source tree). Runs after eleventy.
 const fs = require('fs');
 const path = require('path');
 
@@ -22,6 +21,12 @@ const costGuides = require('../_data/costGuides.js');
 const accessReport = require('../_data/accessReport.js');
 
 const { url: SITE, host } = require('./site-facts');
+const { createBlogUrlResolver } = require('./urls');
+
+const blogUrls = createBlogUrlResolver({
+  exists: (rel) => fs.existsSync(path.join(__dirname, '..', 'blog', rel)),
+});
+const blogHref = (slug) => blogUrls.href(slug) || `/blog/${slug}`;
 
 // A condition's headline figure is the first cost entry that carries a number.
 // Entries like "case-specific" are skipped rather than rendered as a price.
@@ -94,12 +99,12 @@ ${datasets}
 
 ## Core Guides — Surgery Costs & Hospital Rankings
 
-- [LASIK Eye Surgery in China 2026](${SITE}/blog/lasik-eye-surgery-china-2026.html): SMILE vs Femto-LASIK vs ICL, top eye hospitals, safety, and recovery timeline.
-- [Plastic Surgery in China 2026](${SITE}/blog/plastic-surgery-china-guide-2026.html): rhinoplasty, double eyelid, breast augmentation, liposuction — top hospitals in Beijing, Shanghai, and Guangzhou.
-- [China Hospital Rankings 2026](${SITE}/blog/china-hospital-rankings-2026.html): Fudan University rankings — A++++ elite tier, top hospitals by specialty (orthopedics, cardiology, oncology, neurosurgery), and by city.
-- [Cataract Surgery in China](${SITE}/blog/cataract-surgery-china.html): IOL types, premium multifocal and toric options, and top eye hospitals.
-- [Hair Transplant in China 2026](${SITE}/blog/hair-transplant-china-2026.html): FUE vs DHI, cost per graft, and clinics.
-- [Breast Augmentation in China 2026](${SITE}/blog/breast-augmentation-china-2026.html): implant types, technique choices, and top hospitals.
+- [LASIK Eye Surgery in China 2026](${SITE}${blogHref('lasik-eye-surgery-china-2026')}): SMILE vs Femto-LASIK vs ICL, top eye hospitals, safety, and recovery timeline.
+- [Plastic Surgery in China 2026](${SITE}${blogHref('plastic-surgery-china-guide-2026')}): rhinoplasty, double eyelid, breast augmentation, liposuction — top hospitals in Beijing, Shanghai, and Guangzhou.
+- [China Hospital Rankings 2026](${SITE}${blogHref('china-hospital-rankings-2026')}): Fudan University rankings — A++++ elite tier, top hospitals by specialty (orthopedics, cardiology, oncology, neurosurgery), and by city.
+- [Cataract Surgery in China](${SITE}${blogHref('cataract-surgery-china')}): IOL types, premium multifocal and toric options, and top eye hospitals.
+- [Hair Transplant in China 2026](${SITE}${blogHref('hair-transplant-china-2026')}): FUE vs DHI, cost per graft, and clinics.
+- [Breast Augmentation in China 2026](${SITE}${blogHref('breast-augmentation-china-2026')}): implant types, technique choices, and top hospitals.
 
 ## Procedure Cost Comparisons — China vs USA
 
@@ -114,9 +119,9 @@ ${vsLines}
 
 ## Patient Resources
 
-- [Medical Visa Guide](${SITE}/blog/china-medical-visa-guide-2026.html): which visa applies, invitation letters, and the application process. Note: China has no dedicated medical visa.
-- [JCI Accredited Hospitals in China](${SITE}/blog/jci-accredited-hospitals-china.html): hospitals recorded as JCI-accredited, with our sourcing caveats.
-- [How to Choose a Hospital](${SITE}/blog/how-to-choose-hospital-china-guide.html): step-by-step evaluation framework for international patients.
+- [Medical Visa Guide](${SITE}${blogHref('china-medical-visa-guide-2026')}): which visa applies, invitation letters, and the application process. Note: China has no dedicated medical visa.
+- [JCI Accredited Hospitals in China](${SITE}${blogHref('jci-accredited-hospitals-china')}): hospitals recorded as JCI-accredited, with our sourcing caveats.
+- [How to Choose a Hospital](${SITE}${blogHref('how-to-choose-hospital-china-guide')}): step-by-step evaluation framework for international patients.
 - [Patient Stories](${SITE}/stories/): experiences from international patients treated in China.
 
 ## Practical Guides — Visa, Payment, Insurance & Apps

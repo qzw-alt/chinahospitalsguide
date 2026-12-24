@@ -18,6 +18,7 @@ const fs = require('fs');
 const path = require('path');
 
 const { url: BASE } = require('./site-facts');
+const { redirectOutputRel } = require('./urls');
 const REDIRECTS_FILE = path.join(__dirname, '..', '_redirects');
 const OUTPUT_DIR = path.join(__dirname, '..', '_site');
 
@@ -39,11 +40,8 @@ function parseRules(content) {
 //   /foo/bar (no extension) -> _site/foo/bar/index.html (pretty URL)
 //   /                      -> null (can't materialize root)
 function resolveOutputPath(source) {
-  let s = source.startsWith('/') ? source.slice(1) : source;
-  if (s === '') return null;
-  if (s.endsWith('/')) return path.join(OUTPUT_DIR, s, 'index.html');
-  if (path.extname(s) !== '') return path.join(OUTPUT_DIR, s);
-  return path.join(OUTPUT_DIR, s, 'index.html');
+  const rel = redirectOutputRel(source);
+  return rel === null ? null : path.join(OUTPUT_DIR, ...rel.split('/'));
 }
 
 function buildHtml(dest) {

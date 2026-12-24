@@ -1,6 +1,15 @@
+const fs = require("fs");
+const path = require("path");
 const { publishedSurface } = require("./scripts/site-facts.js");
+const { createBlogUrlResolver } = require("./scripts/urls.js");
+
+const sourceBlogUrls = createBlogUrlResolver({
+  exists: (rel) => fs.existsSync(path.join(__dirname, "blog", rel)),
+});
 
 module.exports = function(eleventyConfig) {
+  // Public URL for a blog slug (flat or folder), resolved from the source files.
+  eleventyConfig.addFilter("blogUrl", (slug) => sourceBlogUrls.href(slug) || `/blog/${slug}`);
   // Sources are plain strings in front matter. A few carry a markdown link
   // ("WHO — [report](https://...)"); render those as anchors so a reader can
   // actually check the citation instead of being told to trust a title.

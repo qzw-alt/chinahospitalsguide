@@ -1,5 +1,6 @@
 const path = require('path');
 const { url: BASE, company: COMPANY, phone, email } = require('../../site-facts');
+const { toPublicPath } = require('../../urls');
 
 function medicalBusinessSchema() {
   return {
@@ -122,7 +123,7 @@ module.exports = {
   apply(html, ctx) {
     const relPath = ctx.relPath;
     const pageType = classifyPage(relPath);
-    const pageUrl = `${BASE}/${relPath}`.replace('/index.html', '/');
+    const pageUrl = `${BASE}${toPublicPath(relPath)}`;
 
     const titleMatch = html.match(/<title>([^<]+)<\/title>/);
     const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["']([^"']+)["']/i);

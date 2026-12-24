@@ -12,6 +12,7 @@
 // network calls would slow the build and fail it on transient outages.
 const fs = require('fs');
 const path = require('path');
+const { requestPathCandidates } = require('./urls');
 
 const ROOT = path.join(__dirname, '..', '_site');
 const ORIGIN = 'http://site.invalid';
@@ -48,27 +49,13 @@ function exactPath(sitePath) {
 // 这里要顺带试一次 .html，否则整站链接会被误判成死链。
 // 大小写仍然严格匹配 —— 那是本脚本存在的意义。
 function targetExists(sitePath) {
-  const asDir = sitePath.endsWith('/');
-  const candidates = asDir
-    ? [sitePath + 'index.html']
-    : [sitePath, sitePath + '.html'];
-
-  for (const candidate of candidates) {
+  for (const candidate of requestPathCandidates(sitePath)) {
     const p = exactPath(candidate);
-    if (p) {
-      try {
-        if (fs.statSync(p).isFile()) return true;
-      } catch (err) {
-        // 继续试下一个候选
-      }
-    }
-    const index = exactPath(candidate.replace(/\/?$/, '/') + 'index.html');
-    if (index) {
-      try {
-        if (fs.statSync(index).isFile()) return true;
-      } catch (err) {
-        // 继续试下一个候选
-      }
+    if (!p) continue;
+    try {
+      if (fs.statSync(p).isFile()) return true;
+    } catch (err) {
+      // 继续试下一个候选
     }
   }
   return false;

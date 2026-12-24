@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const { url: BASE, publishedSurface } = require('./site-facts');
+const { toPublicPath } = require('./urls');
 
 
 // Pages produced by a paginated template have no source file of their own.
@@ -210,7 +211,7 @@ for (const { url, lastmod } of urls) {
   // Cloudflare Pages 用 /foo 提供 foo.html 的内容，并且会把 .html 形式 308 掉。
   // sitemap 里直接写无后缀版本，Google 抓取时就不必先吃一次重定向。
   // 只在输出这一步转换：上面的去重和 priority/changefreq 判断都依赖原始的 .html 形式。
-  const locUrl = url.endsWith('.html') ? url.slice(0, -'.html'.length) : url;
+  const locUrl = toPublicPath(url);
   xml += '  <url>\n';
   xml += `    <loc>${BASE}${locUrl}</loc>\n`;
   xml += `    <lastmod>${lastmod}</lastmod>\n`;
