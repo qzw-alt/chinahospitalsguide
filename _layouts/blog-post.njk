@@ -4,7 +4,7 @@ layout: base.njk
 
 <main class="article-shell">
 <article class="article-card">
-{%- set _coverSlug = page.fileSlug %}
+{%- set _coverSlug = coverSlug or page.fileSlug %}
 {%- if blogCovers.has(_coverSlug) %}
 <figure class="article-cover">
     <img src="{{ '/images/covers/hero/' + _coverSlug + '.webp' }}" alt="{{ title }}"

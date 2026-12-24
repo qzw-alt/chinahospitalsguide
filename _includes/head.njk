@@ -29,7 +29,7 @@
     <meta property="og:url" content="{{ canonical or (site.url + page.url) }}">
     {#- Blog articles share their own cover card instead of the site-wide image, so a
         link posted to social/AI chat shows what the article is about. #}
-    {%- set _slug = page.fileSlug %}
+    {%- set _slug = coverSlug or page.fileSlug %}
     {%- set _hasCover = (page.url and page.url.indexOf('/blog/') == 0 and _slug and blogCovers.has(_slug)) %}
     {%- set _shareImage = ogImage or ((_hasCover and (site.url + '/images/covers/' + _slug + '.webp')) or (site.url + '/og-image.webp')) %}
     <meta property="og:image" content="{{ _shareImage }}">

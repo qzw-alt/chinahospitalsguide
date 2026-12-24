@@ -20,7 +20,7 @@ function sourceCandidates(sitePath) {
   const out = [];
   if (rel.endsWith('/index.html')) {
     const dir = rel.slice(0, -'/index.html'.length);
-    out.push(`${dir}/index.html`, `${dir}.njk`, `${dir}.md`, `${dir}.html`);
+    out.push(`${dir}/index.html`, `${dir}.md`, `${dir}.njk`, `${dir}.html`);
   } else {
     out.push(rel, rel.replace(/\.html$/, '.njk'), rel.replace(/\.html$/, '.md'));
   }

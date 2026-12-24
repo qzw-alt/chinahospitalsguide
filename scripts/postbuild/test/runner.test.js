@@ -80,7 +80,6 @@ test('runner rejects invalid steps and unknown kinds', () => {
 
 test('registry is one ordered list of transforms and opaque steps', () => {
   assert.deepEqual(registry.map((s) => s.name), [
-    'inject-hints',
     'fix-webp',
     'inject-enhancements',
     'gate-tracking-consent',
@@ -90,10 +89,7 @@ test('registry is one ordered list of transforms and opaque steps', () => {
     'inject-schema',
     'inject-crosslinks',
     'inject-blog-thumbs',
-    'inject-article-covers',
     'paginate-blog',
-    'inject-eaat-html',
-    'inject-article-sources',
     'inject-reviewer',
     'fix-author-identity',
     'inject-nav',

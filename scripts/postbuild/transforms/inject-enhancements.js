@@ -67,15 +67,6 @@ const riskBannerHTML = `
 </div>
 `;
 
-const leadMagnetHTML = `
-<div class="lead-magnet">
-  <div class="lead-magnet-icon">📋</div>
-  <h3 class="lead-magnet-title">Get Your Free Case Review</h3>
-  <p class="lead-magnet-desc">We'll read your case and tell you honestly whether China is the right choice — and which hospital we'd point you to. Free, no commitment.</p>
-  <a href="/contact.html" class="lead-magnet-btn">Start Free Case Review</a>
-</div>
-`;
-
 module.exports = {
   name: 'inject-enhancements',
   kind: 'file',
@@ -112,8 +103,6 @@ module.exports = {
     }
 
     const isKeyPage = /(index|about|services|pricing|contact|how-it-works|hospitals)\.html/.test(full);
-    const isBlogArticle = /blog\/[^/]+\.html/.test(full) && !/blog\/(index\.html|index$)/.test(full);
-    const isTreatment = /treatments\/[^/]+\.html/.test(full);
 
     if (isKeyPage && !out.includes('class="risk-banner"')) {
       const target = out.includes('</section>') ? '</section>' : '</main>';
@@ -121,26 +110,6 @@ module.exports = {
       if (parts.length >= 2) {
         const lastIdx = out.lastIndexOf(target);
         out = out.substring(0, lastIdx) + riskBannerHTML + '\n' + target + out.substring(lastIdx + target.length);
-      }
-    }
-
-    if (isBlogArticle && !out.includes('class="lead-magnet"')) {
-      if (out.includes('</article>')) {
-        out = out.replace('</article>', leadMagnetHTML + '\n</article>');
-      } else if (out.includes('class="article-content"')) {
-        out = out.replace(/(<div class="article-content"[^>]*>[\s\S]*?)(<\/div>\s*(?:<div class="related|<\/div>\s*$))/m,
-          '$1' + leadMagnetHTML + '\n$2');
-      }
-    }
-
-    if (isTreatment && !out.includes('class="lead-magnet"')) {
-      if (out.includes('</article>')) {
-        out = out.replace('</article>', leadMagnetHTML + '\n</article>');
-      } else if (out.includes('faq-item') && !out.includes('class="lead-magnet"')) {
-        const lastFaq = out.lastIndexOf('</div>\n');
-        if (lastFaq > 0) {
-          out = out.substring(0, lastFaq) + leadMagnetHTML + '\n' + out.substring(lastFaq);
-        }
       }
     }
 

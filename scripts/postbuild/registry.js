@@ -1,5 +1,4 @@
 module.exports = [
-  require('./transforms/inject-hints'),
   require('./transforms/fix-webp'),
   require('./transforms/inject-enhancements'),
   require('./transforms/gate-tracking-consent'),
@@ -9,10 +8,7 @@ module.exports = [
   require('./transforms/inject-schema'),
   require('./transforms/inject-crosslinks'),
   require('./transforms/inject-blog-thumbs'),
-  require('./transforms/inject-article-covers'),
   require('./transforms/paginate-blog'),
-  require('./transforms/inject-eaat-html'),
-  require('./transforms/inject-article-sources'),
   require('./transforms/inject-reviewer'),
   require('./transforms/fix-author-identity'),
   require('./transforms/inject-nav'),
